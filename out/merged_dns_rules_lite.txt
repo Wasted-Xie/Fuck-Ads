@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-11-29 12:50:44
-! Block rules: 159016
+! Generated: 2026-11-29 21:04:17
+! Block rules: 159026
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 99961 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5891 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5892 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2255 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2264 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -1067,6 +1067,7 @@
 ||177o.com^
 ||177tvbxs.com^
 ||178-83-121-204.cprapid.com^
+||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
 ||179.248.3.202.ll.sta.mana.pf^
@@ -16138,7 +16139,6 @@
 ||agbfgatnhzdeb.online^
 ||agbmkhorbeeqf.space^
 ||agcdn.com^
-||agcestksa.com^
 ||agcjee.sklep-nasiona.pl^
 ||agcmtb.nameit.com^
 ||agcs-knowledge.allianz.com^
@@ -34490,7 +34490,6 @@
 ||cloudylemon.pro^
 ||cloudylinen.biz^
 ||cloudysoil.com^
-||cloudzsoft.com^
 ||cloureddueller.cfd^
 ||clousesacehardware.screenconnect.com^
 ||cloutyflappet.cyou^
@@ -44010,6 +44009,7 @@
 ||disinheritguilewallow.com^
 ||disintegratehesitate.com^
 ||disipxnziqeql.website^
+||disk.360.yandex.ru^
 ||disk.accord1key.cn^
 ||diskaa.com^
 ||diskdem.cfd^
@@ -45280,7 +45280,6 @@
 ||download-direct.opik.net^
 ||download-featherwallet.org^
 ||download-juui-plugin.hismarttv.com^
-||download-sougou.com.cn^
 ||download-staging.planify.io^
 ||download-stats.mozilla.org^
 ||download-upgrade.hismarttv.com^
@@ -49582,6 +49581,7 @@
 ||elwd3duunc.com^
 ||elwebmx21.com^
 ||elwfmbqrgrlse.website^
+||elwqelwqele.duckdns.org^
 ||elxfxkrslholc.online^
 ||elxyjydgedvka.site^
 ||elydkznpltm.com^
@@ -53449,6 +53449,7 @@
 ||fdseb8s0y.com^
 ||fdsg4234.goasrv.com^
 ||fdsq.vb4rvq.cn^
+||fdstat.vip^
 ||fdsur.com^
 ||fdsz.n27lw.cn^
 ||fdt.kraken.com^
@@ -60413,7 +60414,6 @@
 ||goodmeasure.io^
 ||goodmenapioidmanist.cyou^
 ||goodnesstamper.com^
-||goododeqvip.com^
 ||goodreviews.io^
 ||goods.tudou.com^
 ||goodsdunelocated.com^
@@ -60614,6 +60614,7 @@
 ||gowofhdmdtdhi.online^
 ||gowtkqcxftzkp.online^
 ||gowwtsfqlwyfxn.com^
+||goxlr.live^
 ||goxsvozfwjktk.space^
 ||goxuptilts.cyou^
 ||goylecalmy.com^
@@ -64603,7 +64604,6 @@
 ||hotelembuguacu.blob.core.windows.net^
 ||hotelhungry.com^
 ||hoteljune2026.blogspot.com^
-||hotelmate.asia^
 ||hotels-rates.goaserv.com^
 ||hotelsalamander.pl^
 ||hotelscombined.com.au^
@@ -71264,6 +71264,7 @@
 ||javtvnow.xyz^
 ||javvso.newone-shop.com^
 ||javyvkzwwsf.com^
+||jawaratekno.com^
 ||jawfallsalvesdodlet.cfd^
 ||jawigcqrumbez.space^
 ||jawlessacing.qpon^
@@ -80616,6 +80617,7 @@
 ||lominglaes.com^
 ||lomvmz5ze3.com^
 ||lonarzelq.com^
+||londonairportstransfer.co.uk^
 ||londreschetahs.cyou^
 ||loneday.com^
 ||lonelyerror.com^
@@ -80884,7 +80886,6 @@
 ||lp-eq.mitsuichemicals.com^
 ||lp-preview.net^
 ||lp.adp.com^
-||lp.afonsonobreadv.com.br^
 ||lp.americas.business.samsung.com^
 ||lp.antalis.com^
 ||lp.apac.business.samsung.com^
@@ -94163,6 +94164,7 @@
 ||northbeam.io^
 ||northbridgeads.com^
 ||northcoolingdiving.com^
+||northernvirginiaeyeassociates.com^
 ||northplains.actonservice.com^
 ||northsidemediagroup.actonservice.com^
 ||northstar.cr^
@@ -98145,6 +98147,7 @@
 ||our.sunshinecoast.qld.gov.au^
 ||ouraidream.com^
 ||ourangboomlet.cfd^
+||ourbeam.tv^
 ||ourblogthing.com^
 ||ourcqhoharjex.website^
 ||ourdreamersai1.com^
@@ -104000,7 +104003,6 @@
 ||promisecresyls.qpon^
 ||promisespreepanic.com^
 ||promkinic.shop^
-||promnet.jp^
 ||promo-bc.com^
 ||promo-reklama.ru^
 ||promo.alfaromeo.it^
@@ -112509,7 +112511,6 @@
 ||ryxpsssrmbhzl.site^
 ||ryytqnbvuclhd.com^
 ||ryyw55wzjqrvh2v6obvo.e19tgpeowj9otr5h.cfd^
-||ryzhe.com^
 ||rz0f7uxv9.com^
 ||rz261.cn^
 ||rz2xtcvuy.com^
@@ -113738,7 +113739,6 @@
 ||safecoprograms.com^
 ||safeglimmerlongitude.com^
 ||safeguardemergency.com^
-||safeifm.com^
 ||safeken.com^
 ||safelinktracker.com^
 ||safelistextreme.com^
@@ -118063,6 +118063,7 @@
 ||simplyjusts.cyou^
 ||simplymeasured.com^
 ||simplyradon.com^
+||simpol.info^
 ||simscale.actonservice.com^
 ||simsivwfaaf.com^
 ||simulatelab-datasink.fzzixun.com^
@@ -118141,6 +118142,7 @@
 ||sioa.chewy.com^
 ||siouanswamispurin.cyou^
 ||siozsbrddxofg.online^
+||sip-exciting-maximum-assurance.trycloudflare.com^
 ||sip2.notifysrv.com^
 ||sipesglug.com^
 ||sipingdustmen.cyou^
@@ -118463,6 +118465,7 @@
 ||skilletperonei.com^
 ||skillfuldrop.com^
 ||skillfullyfrugal.com^
+||skillnorequired.cc^
 ||skillprogeny.com^
 ||skillpuppy.com^
 ||skillshouse.actonservice.com^
@@ -122498,6 +122501,7 @@
 ||soft.data.weather.360.cn^
 ||soft.jiegeng.com^
 ||soft.tbs.imtt.qq.com^
+||soft.wsyhn.com^
 ||soft.zhidian3g.cn^
 ||softballabnegatemailman.com^
 ||softballpeckrobust.com^
@@ -125749,6 +125753,7 @@
 ||static.fast-bid.com^
 ||static.felixads.com^
 ||static.fidgiant.com^
+||static.filecr.com^
 ||static.filmamo.com^
 ||static.flv.uuzuonline.com^
 ||static.fmlabsonline.com^
@@ -128409,6 +128414,7 @@
 ||support-v2.sweetwaternow.com^
 ||support.adriver.ru^
 ||support.agobill.com^
+||support.clz.kr^
 ||support.connectuser.store^
 ||support.exoclick.com^
 ||support.flex.com^
@@ -130462,7 +130468,6 @@
 ||tairgerdobos.com^
 ||taisi666.top^
 ||taiverturena.com^
-||taizi.fdstat.vip^
 ||taj1.ebis.ne.jp^
 ||taj2.ebis.ne.jp^
 ||tajdmtszoslff.site^
@@ -138566,6 +138571,7 @@
 ||tunkergiglot.cfd^
 ||tunketdocker.qpon^
 ||tunnel-activation.cc^
+||tunnel-latest.cc^
 ||tunnel-release.cc^
 ||tunnelstatu.cfd^
 ||tunningcajun.com^
@@ -142960,6 +142966,7 @@
 ||vampirebat.febolos.es^
 ||vampirebat.git-tower.com^
 ||vampirebat.tinamrak.com^
+||vampstlr.xyz^
 ||vampyrejibmen.com^
 ||vamureblimy.com^
 ||vanblssvdxsth.space^
@@ -156063,6 +156070,7 @@
 ||yourchain.info^
 ||yourdatelink.com^
 ||yourdestinationlink.com^
+||youreonlymassive.com^
 ||yourerc.actonservice.com^
 ||yourfirstfunnelchallenge.com^
 ||yourfuture.walsh.edu^
@@ -157565,6 +157573,7 @@
 ||zh.jktopia.com^
 ||zh.superchat.live^
 ||zh4qnnf63.com^
+||zh8h597h9.com^
 ||zhads.com^
 ||zhaf-akumenulis.go-static.info^
 ||zhaner.xyz^
@@ -157616,6 +157625,7 @@
 ||zhichangwo.com^
 ||zhidian3g.cn^
 ||zhifupaypay.com^
+||zhigao5191.com^
 ||zhigweuezkmqp.website^
 ||zhihu-web-analytics.zhihu.com^
 ||zhihu-web-analytics.zhihu.com.eo.dnse0.com^
