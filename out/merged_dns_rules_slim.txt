@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-11-29 03:52:08
-! Block rules: 143019
+! Generated: 2026-11-29 12:50:45
+! Block rules: 143024
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 99961
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5886
+!   - easylistchina [w=3] block 5891
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -1076,6 +1076,7 @@
 ||1betandgonow.com^
 ||1bliq.io^
 ||1bm3n8sld.de^
+||1boicxhlf.com^
 ||1bots.top^
 ||1bpmtrvkqkj.pettoonies.com^
 ||1bsb5sic0.com^
@@ -2465,6 +2466,7 @@
 ||4ef55c331f.6dca8ddc4d.com^
 ||4ef8c1bbed.223001ca2c.com^
 ||4eyn3s9wj.com^
+||4f1z98lfk.com^
 ||4f2sm1y1ss.com^
 ||4f8g9foqwy.com^
 ||4fc5b72523.com^
@@ -4134,6 +4136,7 @@
 ||95558000.com^
 ||9565365.com^
 ||9566180.com^
+||956uhpwsk.com^
 ||9582004f6b.com^
 ||959fffdae3.com^
 ||95bfbe548450b30c.clicknplay.to^
@@ -6469,6 +6472,7 @@
 ||a9d4750f56.com^
 ||a9d8e7b6i5s.andgino.jp^
 ||a9f3k7z2m1.com^
+||a9i8pbrx1.com^
 ||a9o.youlikeboys.com^
 ||a9td5xslu.com^
 ||a9v8.cn^
@@ -70111,6 +70115,7 @@
 ||llbquucai.com^
 ||llbsj.hqbang.com^
 ||llbtqlrqrfhjc.space^
+||llc9tfy4r.com^
 ||llckaohcaitsy.online^
 ||lldmuevvzmefo.space^
 ||lldurjwqquqbk.site^
