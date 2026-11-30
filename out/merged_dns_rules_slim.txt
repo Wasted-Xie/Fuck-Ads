@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-11-29 21:04:18
-! Block rules: 143025
+! Generated: 2026-11-30 02:49:33
+! Block rules: 143029
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 99961
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5892
+!   - easylistchina [w=3] block 5896
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -2787,6 +2787,7 @@
 ||58lm.vip^
 ||58mingri.cn^
 ||58mingtian.cn^
+||58nr3b795t.com^
 ||58rfnch2yq.com^
 ||58tg.com^
 ||58xiao.cn^
@@ -87199,6 +87200,7 @@
 ||operationintelligence7.com^
 ||operationnail.com^
 ||operativebreeder.com^
+||operator65.com^
 ||operatorhighsnake.com^
 ||operawise.com^
 ||operetta17.com^
@@ -96691,6 +96693,7 @@
 ||r30vhf31sv.com^
 ||r324842te63wnm3y9c7cf.rest^
 ||r3n3cy9l4wi6k7.cfd^
+||r3qyp7j9t4.com^
 ||r40xff8q48.com^
 ||r42tag.com^
 ||r44r4l5na1.com^
@@ -98897,6 +98900,7 @@
 ||rfeqcdggqwuww.online^
 ||rffsds.fsastore.com^
 ||rfgsajvbqvrjb.space^
+||rfi50ystf0.com^
 ||rfihub.com^
 ||rfihub.net^
 ||rfiimntrbauqn.website^
