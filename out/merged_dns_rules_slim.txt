@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-11-30 02:49:33
-! Block rules: 143029
+! Generated: 2026-11-30 12:45:27
+! Block rules: 143033
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 99961
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5896
+!   - easylistchina [w=3] block 5900
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -40651,6 +40651,7 @@
 ||e910e94be7.com^
 ||e91a3a5039.0737ebd153.com^
 ||e92c130c8b.com^
+||e9569c4ylc.com^
 ||e958252147.com^
 ||e98fe.luytr.com^
 ||e993.wlky.com^
@@ -55057,6 +55058,7 @@
 ||hgzqyoxssozyp.space^
 ||hh.jiankang.com^
 ||hh0020.cc^
+||hh0vv1yh7i.com^
 ||hh55268.com^
 ||hh6666.com^
 ||hh788.com^
@@ -60536,6 +60538,7 @@
 ||injbwbtfrzbmy.website^
 ||injectbriers.cyou^
 ||injectoften.com^
+||injsbwqug6.com^
 ||injunarerola.cfd^
 ||injuredripplegentleman.com^
 ||injusthurlock.cfd^
@@ -131214,6 +131217,7 @@
 ||vpsgu.cn^
 ||vpsvxhdzxnahs.website^
 ||vptbn.com^
+||vptosc3zro.com^
 ||vptxmdgwwqotz.store^
 ||vpuonpcwtjgwe.online^
 ||vpuuzj.schnullireich.de^
