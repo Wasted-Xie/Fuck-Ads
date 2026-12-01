@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-11-30 12:45:27
-! Block rules: 143033
+! Generated: 2026-12-01 03:25:54
+! Block rules: 143036
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 99961
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5900
+!   - easylistchina [w=3] block 5903
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -4316,6 +4316,7 @@
 ||9gau3j8x7.com^
 ||9ge9rc85r.com^
 ||9gg33gxuvvw4q9o.cfd^
+||9gq160veo.com^
 ||9gr5k374w9x8keg5.pzheb6rjp9k67g.cyou^
 ||9h1111.com^
 ||9h3s1ew2qn.com^
@@ -17022,6 +17023,7 @@
 ||aqtatiupixndy.space^
 ||aqtetrwhcthre.website^
 ||aqtracker.com^
+||aqu61vxb4.com^
 ||aqua-adserver.com^
 ||aquaticowl.com^
 ||aquaticsulpho.com^
@@ -81440,6 +81442,7 @@
 ||multiplication29.top^
 ||multiplicator98.com^
 ||multiplier47.top^
+||multiply06.com^
 ||multiply5.top^
 ||multirackaffability.com^
 ||multisetup.pro^

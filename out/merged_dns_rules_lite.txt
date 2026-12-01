@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-11-30 12:45:26
-! Block rules: 159056
+! Generated: 2026-12-01 03:25:52
+! Block rules: 159062
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 99961 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5900 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5903 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2283 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2284 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -3629,6 +3629,7 @@
 ||4rw6x0b.cn^
 ||4rzph5ytr.com^
 ||4rzt1z5kgj21c6oznw.rest^
+||4seasonsfloor.screenconnect.com^
 ||4sqt6jq.de^
 ||4stats.de^
 ||4tdmwljd.xyz^
@@ -5489,7 +5490,6 @@
 ||92sales.com^
 ||92x.tumblr.com^
 ||92yp.com^
-||93-152-221-234.plesk.page^
 ||93.105.205.92.host.secureserver.net^
 ||930.dragonparking.com^
 ||930cn.top^
@@ -5752,6 +5752,7 @@
 ||9gau3j8x7.com^
 ||9ge9rc85r.com^
 ||9gg33gxuvvw4q9o.cfd^
+||9gq160veo.com^
 ||9gr5k374w9x8keg5.pzheb6rjp9k67g.cyou^
 ||9h1111.com^
 ||9h3s1ew2qn.com^
@@ -21766,6 +21767,7 @@
 ||aqtatiupixndy.space^
 ||aqtetrwhcthre.website^
 ||aqtracker.com^
+||aqu61vxb4.com^
 ||aqua-adserver.com^
 ||aquaticowl.com^
 ||aquaticsulpho.com^
@@ -25394,7 +25396,6 @@
 ||beacon.klm.com^
 ||beacon.kmi-us.com^
 ||beacon.krxd.net^
-||beacon.ltdglobal.co.uk^
 ||beacon.nc-net.or.jp^
 ||beacon.necotracks.jp^
 ||beacon.netflix.com^
@@ -42572,7 +42573,6 @@
 ||delightlintlunatic.com^
 ||delightpowerful.com^
 ||deliginess.pro^
-||delii.icu^
 ||delikoko.openapp.link^
 ||delilahlocklet.com^
 ||deliman.net^
@@ -64717,6 +64717,7 @@
 ||hp.gcafe.vn^
 ||hp.hubs.vn^
 ||hp.hyperseqk.icu^
+||hp.kiptip.icu^
 ||hp.mergeps.icu^
 ||hp.myway.com^
 ||hp.smiler-ad.com^
@@ -74862,6 +74863,7 @@
 ||kittletopcoat.cyou^
 ||kittoolhogo.com^
 ||kittycatking.com^
+||kittycraftplugins.net^
 ||kiuee8.com^
 ||kiumqkkamhgeq.online^
 ||kivatweest.qpon^
@@ -91303,6 +91305,7 @@
 ||multiplication29.top^
 ||multiplicator98.com^
 ||multiplier47.top^
+||multiply06.com^
 ||multiply5.top^
 ||multirackaffability.com^
 ||multisetup.pro^
@@ -93590,6 +93593,7 @@
 ||nimblermysosts.com^
 ||nimbleswan.io^
 ||nimbus-90.com^
+||nimbusanchor2.com^
 ||nimbuswatersystem.com^
 ||nimhuemark.com^
 ||nimiousfaraonmetusia.cfd^
@@ -101318,9 +101322,6 @@
 ||pingsurvey.com^
 ||pingtas.qq.com^
 ||pingtcss.qq.com^
-||pingu.business^
-||pingu.ltd^
-||pingu.surf^
 ||pinierfriths.qpon^
 ||pink-high.pro^
 ||pinkedanoxic.com^
@@ -117216,6 +117217,7 @@
 ||shackfillingcommittee.com^
 ||shacklerocklet.com^
 ||shacreyysietg.website^
+||shaderzne.b-cdn.net^
 ||shadeship.com^
 ||shadowbot-dih.pages.dev^
 ||shadowmade.com^
@@ -122527,6 +122529,7 @@
 ||soft.data.weather.360.cn^
 ||soft.jiegeng.com^
 ||soft.tbs.imtt.qq.com^
+||soft.wsyhn.com^
 ||soft.zhidian3g.cn^
 ||softballabnegatemailman.com^
 ||softballpeckrobust.com^
@@ -125818,6 +125821,7 @@
 ||static.i-bidder.com^
 ||static.i.mediav.com^
 ||static.ichehome.com^
+||static.ilclock.com^
 ||static.imagineobx.com^
 ||static.img.imagecdn.cn^
 ||static.imprexis.biz^
@@ -131090,6 +131094,7 @@
 ||tazlo.cloud^
 ||taznfx.renters.pl^
 ||tb.code.twyxi.com^
+||tb.mm298.top^
 ||tb.mybb.ru^
 ||tb.turbocap.net^
 ||tb1mdkeni.com^
@@ -133273,6 +133278,7 @@
 ||tls.dxsvr.com^
 ||tls.thelibrarystore.com^
 ||tlsalw.platypusshoes.co.nz^
+||tlschssl22read.cc^
 ||tlsgq.cn^
 ||tltftozhercmx.website^
 ||tltkpu.jagran.com^
@@ -133300,6 +133306,7 @@
 ||tm-gta5-prod.ros.rockstargames.com^
 ||tm-marketing.wolterskluwer.com^
 ||tm-offers.gamingadult.com^
+||tm-women.ca^
 ||tm.ad-srv.net^
 ||tm.msgs.jp^
 ||tm.swp.de^
@@ -138929,7 +138936,6 @@
 ||twsojsbhalcbn.online^
 ||twspfzmzxlcyp.website^
 ||twstat.lifenewsjr.com^
-||twu-hwt.org^
 ||twudrvgrahopo.online^
 ||twvgoaewdmluf.online^
 ||twvoyaztpksnp.site^
@@ -140372,7 +140378,6 @@
 ||umugyqcmcuzhk.space^
 ||umuoekkwazn.com^
 ||umuraaajkrkxl.space^
-||umutlukoop.com^
 ||umv0.com^
 ||umv5.com^
 ||umvgtzcfnbbmv.space^
@@ -146181,6 +146186,7 @@
 ||watchthecradle.j8inn1zektoe.com^
 ||watchtimes.com.cn^
 ||watchtower.graindata.com^
+||watchwithme.io^
 ||water.tetrapak.com^
 ||waterbill.go-static.info^
 ||waterboa.midu.dev^
