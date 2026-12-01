@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-01 03:25:54
-! Block rules: 143036
+! Generated: 2026-12-01 21:44:23
+! Block rules: 143043
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 99961
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5903
+!   - easylistchina [w=3] block 5910
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -3324,6 +3324,7 @@
 ||6who4to62x56k6.w16flzftb66fmilzr1y7b.cyou^
 ||6wiv9qrwyqb4o2t4p4.cfd^
 ||6wu76ymne6gxq15.cfd^
+||6x0gmnmz4.com^
 ||6x6iyrnym5uqpi.rest^
 ||6xfgu9vzgwfvvh.cfd^
 ||6xhhygpw2z8bnp2x1h26m4k762qyuy4pt.cfd^
@@ -3590,6 +3591,7 @@
 ||7gp33kffg6.com^
 ||7hc5zpcv6.com^
 ||7hdl8dlfjm4g.www.cybernetman.com^
+||7hls4nizt.com^
 ||7ho8oc3svg.com^
 ||7il3v8owuzvo4cb987lzn2ygiii5t8m.rest^
 ||7imgl76f9cgpbgnh7ik.fxc5fklv2b43juz3hr35h.cyou^
@@ -47457,6 +47459,7 @@
 ||fnqykpnonwjc.com^
 ||fnrrvyypkcckq.online^
 ||fnrvva9u4z.com^
+||fnrx51ueo.com^
 ||fnsdycspg.com^
 ||fnsuorqgbtkqqt.com^
 ||fntkjylnahujh.space^
@@ -56608,6 +56611,7 @@
 ||htqfxh.vuch.cz^
 ||htrace.wetvinfo.com^
 ||hts2.de^
+||htsqbw.com^
 ||htstyrpfhmdhp.site^
 ||htsyesqrcfwvl.online^
 ||http.52dsj.com^
@@ -57410,6 +57414,7 @@
 ||i7mfm1hl44.com^
 ||i7xkqmhjw.com^
 ||i8.chinanews.com^
+||i82jic36v.com^
 ||i83.mp5wyw11hyuzx82.cyou^
 ||i867.journal-advocate.com^
 ||i8kplh5mihj6ij1tlki16zj5c5ur.rest^
@@ -105474,6 +105479,7 @@
 ||shjwhv.falsepeti.com^
 ||shke.kuuad.com^
 ||shkunjia.com.cn^
+||shkxmeeweunguz.com^
 ||shkywh.com^
 ||shlilfelzoelt.space^
 ||shllhz.net^
@@ -139844,6 +139850,7 @@
 ||ykdqqskuziadx.site^
 ||ykegbarxgojoe.online^
 ||ykemtastozpwb.space^
+||ykevhhz9x.com^
 ||ykfckycskdhlx.space^
 ||ykfqztvfj.com^
 ||ykfrpx.kapten-son.com^
