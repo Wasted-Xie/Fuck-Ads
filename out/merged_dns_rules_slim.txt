@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-02 17:10:26
-! Block rules: 143530
+! Generated: 2026-12-03 18:57:56
+! Block rules: 143540
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 99983
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5921
+!   - easylistchina [w=3] block 5931
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -2365,6 +2365,7 @@
 ||459b6951ca.com^
 ||45b58980d0.com^
 ||45eijvhgj2.com^
+||45myi5mxf.com^
 ||45z5vr7tzn95693xbnu8.cfd^
 ||460c0f8786.57fafe08ba.com^
 ||460clarero.net^
@@ -2569,6 +2570,7 @@
 ||4yn25x8hkchwczkzvt.rest^
 ||4z48fqo12n.com^
 ||4z50jczq2.com^
+||4z6d2u4uu.com^
 ||4zb5xl3twol78b.cfd^
 ||4zm6p17ppr.com^
 ||5.1tb588z5f5o1bwjp6ok9ym29r7i.cyou^
@@ -6680,6 +6682,7 @@
 ||aaqrvt.thefryecompany.com^
 ||aaqryhueblhms.site^
 ||aaqzvhtajrveg.online^
+||aar2axdd3.com^
 ||aardvark.considerable.cx^
 ||aardvark.mission-austria.at^
 ||aardvark.revolana.rs^
@@ -79452,6 +79455,7 @@
 ||mhuzsmkbekzrk.site^
 ||mhvgzqdmtecnc.site^
 ||mhvvhwnusnqir.site^
+||mhw00qjpn.com^
 ||mhwbhn.tohapi.fr^
 ||mhwnlmindermr.space^
 ||mhwozc.cn^
@@ -79473,6 +79477,7 @@
 ||mi1.cc^
 ||mi1804pen.com^
 ||mi1pbnrk8d.com^
+||mi2zs39i1.com^
 ||mi82ltk3veb7.com^
 ||miadates.com^
 ||mialbj6.com^
@@ -88992,6 +88997,7 @@
 ||p66-ad.adkwai.com.v1.kwaiselfcdn.com^
 ||p66jed4iv.com^
 ||p6c8ggg8lu8r8o7ynijbp.cfd^
+||p6kw8oizo.com^
 ||p6n0g0ia.xyz^
 ||p6p5.ej8ngv9zu2x7vb56bq.cyou^
 ||p6q6qpze3f.com^
@@ -95480,6 +95486,7 @@
 ||qfaofgurgui.com^
 ||qfbles.elefant.ro^
 ||qfc4ac1f6.com^
+||qfc8iw6zn.com^
 ||qfcdgy.cn^
 ||qfceeyiupaqww.site^
 ||qfcxpa.dreamcloudsleep.com^
@@ -106965,6 +106972,7 @@
 ||slowlyfocuseddose.com^
 ||slowupsacrist.com^
 ||slpineexyksjm.website^
+||slprwfs5k.com^
 ||slqcfosyuqqsj.site^
 ||slqdkguiypxzu.online^
 ||slqhoitusidsr.site^
@@ -132482,6 +132490,7 @@
 ||wacagomeles.cyou^
 ||waceggtwvsqoz.online^
 ||wacimltzklfmg.online^
+||wackighuqaposf.com^
 ||wackpaysage.cfd^
 ||wackysketch.com^
 ||wacmidday.cyou^
@@ -135058,6 +135067,7 @@
 ||wonderful-sector.pro^
 ||wonderfulborder.com^
 ||wonderfulyesterday.com^
+||wondering12.com^
 ||wonderingaffront.com^
 ||wonderingtipmortify.com^
 ||wondermakings.com^
