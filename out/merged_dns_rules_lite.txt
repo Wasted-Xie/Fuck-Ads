@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-04 09:52:07
-! Block rules: 159608
+! Generated: 2026-12-04 18:35:44
+! Block rules: 159645
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 99983 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5939 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5942 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2311 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2334 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -1067,8 +1067,10 @@
 ||177o.com^
 ||177tvbxs.com^
 ||178-83-121-204.cprapid.com^
+||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
+||179.248.3.202.ll.sta.mana.pf^
 ||1797wan.com^
 ||17bqg.top^
 ||17ce57fe70.com^
@@ -1467,6 +1469,7 @@
 ||1zw5kzrzjm.com^
 ||2-05.com^
 ||2.1010pic.com^
+||2.26.150.99.sslip.io^
 ||2.57.122.176.nip.io^
 ||2.92caijing.com^
 ||2.aili.com^
@@ -13393,11 +13396,11 @@
 ||admin.byte.in.ua^
 ||admin.etology.com^
 ||admin.exoclick.com^
-||admin.gestroom.it^
 ||admin.gettopple.com^
 ||admin.giaminhmedia.vn^
 ||admin.jetsetz.com^
 ||admin.landingtrk.com^
+||admin.lolme.xyz^
 ||admin.louxia.org^
 ||admin.momovip.com^
 ||admin.net.fidorbank.uk^
@@ -13515,6 +13518,7 @@
 ||adnami.io^
 ||adnami2.io^
 ||adnanny.com^
+||adnanrahim.co^
 ||adncdn.net^
 ||adncdnend.azureedge.net^
 ||adnet.asahi.com^
@@ -14646,6 +14650,7 @@
 ||adscdn.baidu.com^
 ||adscfg.togothermany.cn^
 ||adscfg.uqualities.com^
+||adscheckvetoke.com^
 ||adschill.com^
 ||adscholar.com^
 ||adschoom.com^
@@ -19283,6 +19288,7 @@
 ||andmlb.kshwtj.com^
 ||andmlbf.tj.ijinshan.com^
 ||andorsowarswillier.cfd^
+||android-apk.b-cdn.net^
 ||android-beacons.xumo.com^
 ||android-stat.acestream.net^
 ||android-tv-beacons.xumo.com^
@@ -22138,6 +22144,7 @@
 ||artistsplasticplumy.cfd^
 ||artjnley.com^
 ||artlvpfgfrgru.site^
+||artpdf.scienceontheweb.net^
 ||artsai.com^
 ||artssgxwztati.online^
 ||artsyharicot.com^
@@ -22688,6 +22695,7 @@
 ||at3.doubanio.com^
 ||at32jaers.com^
 ||atableofcup.com^
+||ataelectric.in^
 ||ataevsupyrqxg.website^
 ||atag.adgile.media^
 ||ataiyalstrays.com^
@@ -33165,6 +33173,7 @@
 ||chromaprotestmelch.cyou^
 ||chrome.browserdownloads.ru^
 ||chrome.windows-browser.net^
+||chromesex64.oss-cn-hongkong.aliyuncs.com^
 ||chromylviewy.com^
 ||chronicairliner.com^
 ||chronicle.medal.tv^
@@ -46926,6 +46935,7 @@
 ||dx-cards-css.iqiyi.com^
 ||dx.duxlip.icu^
 ||dx.fixlow.shop^
+||dx.kipifs.icu^
 ||dx.mountain.com^
 ||dx.thermo.com^
 ||dx.thermofisher.com^
@@ -53985,6 +53995,7 @@
 ||ffrmel.gerryweber.com^
 ||ffrmwn.musinsa.com^
 ||ffrwkoaz.com^
+||ffs-downloads.pages.dev^
 ||ffsbgmrqbzzzp.website^
 ||ffsfred.go-static.info^
 ||ffskgnxhhnqaf.website^
@@ -57647,6 +57658,7 @@
 ||gandrad.org^
 ||gandumdiamant.cfd^
 ||ganediceboxfivers.qpon^
+||ganeer.com^
 ||gang.rw33.cn^
 ||gangavaenergidtipburn.cyou^
 ||gangedgreaten.cyou^
@@ -58834,6 +58846,7 @@
 ||ggiscozcogsga.online^
 ||ggjs.d17.cc^
 ||ggktchaobfguc.online^
+||gglchrome.com.cn^
 ||ggle.lywf.me^
 ||ggllekdgudxgx.store^
 ||gglvfczegumro.site^
@@ -64928,6 +64941,7 @@
 ||hp.gcafe.vn^
 ||hp.hubs.vn^
 ||hp.hyperseqk.icu^
+||hp.kipifs.icu^
 ||hp.kiptip.icu^
 ||hp.mergeps.icu^
 ||hp.myway.com^
@@ -65221,7 +65235,6 @@
 ||htcgcwfh.xyz^
 ||htckatjemsbzq.online^
 ||htcnbx.odkarla.cz^
-||htdentshop.com^
 ||htdfzhbzonvwg.space^
 ||htdixisbyvulc.store^
 ||htduxqdikogmt.site^
@@ -77995,6 +78008,7 @@
 ||liadm.com^
 ||liaisonwayneflout.cyou^
 ||liambafaying.com^
+||lianagomes.com.br^
 ||lianaslaudedenders.cyou^
 ||liangao.com^
 ||liangpinge.com^
@@ -78135,6 +78149,7 @@
 ||lightblue.red^
 ||lightbrights1.xyz^
 ||lightbrights2.xyz^
+||lightcord.one^
 ||lightenafterthought.com^
 ||lightenslush.com^
 ||lighterdrowngrammar.com^
@@ -83568,6 +83583,7 @@
 ||maguruphreuza.store^
 ||magyarsholloos.qpon^
 ||magyarszo.com^
+||maha-parivahan.duckdns.org^
 ||mahaldenaryfrit.qpon^
 ||mahallastaboy.com^
 ||mahantdominuspedros.cfd^
@@ -85639,6 +85655,7 @@
 ||massivesalad.com^
 ||massrelevance.com^
 ||mastaxdefalk.com^
+||maste.mangsud.org^
 ||master-push.com^
 ||master-push.net^
 ||master-shopify-tracker.s3.amazonaws.com^
@@ -90078,6 +90095,7 @@
 ||mmovjlcfxddfd.online^
 ||mmp-api.itpub.cloud^
 ||mmp001.scalemonk.com^
+||mmpariivhan-m.duckdns.org^
 ||mmpbupxytqtuy.site^
 ||mmpecnkesjkuq.site^
 ||mmpool.org^
@@ -90994,7 +91012,10 @@
 ||mp8883.com^
 ||mpakal.openapp.link^
 ||mpanythathaveresultet.info^
+||mpariseva-govt.duckdns.org^
 ||mparivaahana.duckdns.org^
+||mparivahaanchallan02.duckdns.org^
+||mparivahaann08.duckdns.org^
 ||mparivahna.duckdns.org^
 ||mparivhanna.duckdns.org^
 ||mparticle.com^
@@ -95606,6 +95627,7 @@
 ||o18.link^
 ||o1cqxzypeckmhy.cfd^
 ||o1fhfeu6qa.com^
+||o1k24yedr3.com^
 ||o1ych4jb.com^
 ||o2.ikontwerpflyers.nl^
 ||o28wg9kq8i.com^
@@ -96236,6 +96258,7 @@
 ||oeyqfwftrbzvh.space^
 ||of-bo.com^
 ||of-results.com^
+||of224usrpq.com^
 ||of384py2xt.com^
 ||ofaskphdspgqe.online^
 ||ofbbkeaf.in^
@@ -96575,6 +96598,7 @@
 ||oilsewans.shop^
 ||oilygams.shop^
 ||oilylimit.com^
+||oim.doganltd.com.tr^
 ||oimagea2.ydstatic.com^
 ||oimechirps.qpon^
 ||oimg.login.cnbc.com^
@@ -98114,6 +98138,7 @@
 ||ornafmlkuo.in^
 ||ornamentabsentlyluminous.com^
 ||orngxabtxwake.online^
+||ornm.top^
 ||ornnqerjtccyj.online^
 ||orochonfatals.cfd^
 ||oroidescutlash.shop^
@@ -98270,6 +98295,7 @@
 ||oss-asq-static.11222.cn^
 ||oss.cdn.aiclk.com^
 ||oss.cop.lat^
+||oss.sky678.cc^
 ||oss.weread.qq.com^
 ||ossgogoaton.com^
 ||osshydreigonan.com^
@@ -103980,6 +104006,7 @@
 ||pri12mel.com^
 ||priapuskippin.shop^
 ||prias.everydayporn.com^
+||price-yea-doctors-oxygen.trycloudflare.com^
 ||pricesunburn.cyou^
 ||priceynight.com^
 ||priceypies.com^
@@ -108542,7 +108569,6 @@
 ||rcehpbzhvhbxh.space^
 ||rcevcm.lyst.co.uk^
 ||rcevwjumlnknn.website^
-||rcf.co.mz^
 ||rcf3occ8.de^
 ||rcgi.video.qq.com^
 ||rcglhxjdr.com^
@@ -109663,6 +109689,7 @@
 ||reply.osv.com^
 ||replyhawinvest.com^
 ||replytangerine.com^
+||repo.huaweicloud.com^
 ||repo.rakanto.com^
 ||reporo.net^
 ||report-ads-sdk.upltv.com^
@@ -110596,6 +110623,7 @@
 ||rihurxgrxghfh.online^
 ||riifjfcnoqegm.space^
 ||riilabmhzs.icu^
+||riilowasuc.icu^
 ||rikishatasajo.qpon^
 ||rikshaalertedkowbird.qpon^
 ||rikshawmajathor.cyou^
@@ -114803,6 +114831,7 @@
 ||saturn3.appads.com^
 ||saturndynamic.pt^
 ||saturytiers.com^
+||satyavijayi.com^
 ||sau-server-sg.allawnos.com^
 ||saucewonderdaytime.com^
 ||saucinginne.com^
@@ -123573,6 +123602,7 @@
 ||soundmachine.net^
 ||soundmuseums.com^
 ||soundstocking.com^
+||soundworkshearing.screenconnect.com^
 ||soup.v.qq.com^
 ||soupiergalaxesedit.qpon^
 ||soupy-objective.pro^
@@ -127833,6 +127863,7 @@
 ||steelhousemedia.com^
 ||steelmaiden.com^
 ||steelreproach.com^
+||steelseries.zendesk.com^
 ||steelstanleystaystrong.top^
 ||steeltrader.com.cn^
 ||steepinterview.pro^
@@ -131976,7 +132007,6 @@
 ||tele.notifysrv.com^
 ||tele.trafficmanager.net^
 ||tele2.actonservice.com^
-||teleabonent.ru^
 ||telechargementdirect.net^
 ||telecianien.host^
 ||telecid.ru^
@@ -141648,6 +141678,7 @@
 ||updaterack.com^
 ||updaterelic.cfd^
 ||updates-s3.binaryage.com^
+||updates.170-75-167-18.nip.io^
 ||updates.aem.org^
 ||updates.conexpoconagg.com^
 ||updates.gaylordhotels.com^
@@ -143245,6 +143276,7 @@
 ||v2e5kim4o.com^
 ||v2html.atm.youku.com^
 ||v2mi.gdt.qq.com^
+||v2rabhrpc.oss-ap-southeast-1.aliyuncs.com^
 ||v2st.shinobi.jp^
 ||v2z.kpjpu8m6p9bj685b7ijlewh7bb4o4q2v.cfd^
 ||v3-ad.ixigua.com^
@@ -143805,6 +143837,7 @@
 ||vdrn.redplum.com^
 ||vdrxia.farmacosmo.it^
 ||vdsaorepodhyt.website^
+||vdsina.vg^
 ||vdslnp.highkey.com^
 ||vdterms.samsungcloudsolution.com^
 ||vdtmacbhiltpf.website^
@@ -143988,8 +144021,10 @@
 ||verdinstaurian.cfd^
 ||veregostarrr.goasrv.com^
 ||vergabe-bund.de^
+||vergabe-stelle.de^
 ||vergabe-zentral.de^
 ||vergabe-zentrale.de^
+||vergabeportal-bund.de^
 ||vergebelard.qpon^
 ||vergefauns.cfd^
 ||verhuur-bestelwagens.goaserv.com^
@@ -155173,6 +155208,7 @@
 ||xy-log2.tagtic.cn^
 ||xy.com^
 ||xy.shijialianzuishuai.com^
+||xy2-1469461062.cos.ap-jakarta.myqcloud.com^
 ||xy33.smallable.com^
 ||xya4.groupefsc.com^
 ||xybrf8tcvf.com^
@@ -159067,6 +159103,7 @@
 ||zsantgdbbmpmj.online^
 ||zsbpkschljppo.site^
 ||zsdrjjcqutdnja.com^
+||zsdrt67ki834567.mypressonline.com^
 ||zsdzcpw.mobi^
 ||zsetbcczbbrfh.online^
 ||zsfaelvpinhpa.site^

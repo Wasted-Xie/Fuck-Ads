@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-04 09:52:08
-! Block rules: 143548
+! Generated: 2026-12-04 18:35:46
+! Block rules: 143551
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 99983
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5939
+!   - easylistchina [w=3] block 5942
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -85491,6 +85491,7 @@
 ||o18.link^
 ||o1cqxzypeckmhy.cfd^
 ||o1fhfeu6qa.com^
+||o1k24yedr3.com^
 ||o1ych4jb.com^
 ||o2.ikontwerpflyers.nl^
 ||o28wg9kq8i.com^
@@ -86088,6 +86089,7 @@
 ||oeyqfwftrbzvh.space^
 ||of-bo.com^
 ||of-results.com^
+||of224usrpq.com^
 ||of384py2xt.com^
 ||ofaskphdspgqe.online^
 ||ofbbkeaf.in^
@@ -99546,6 +99548,7 @@
 ||rihurxgrxghfh.online^
 ||riifjfcnoqegm.space^
 ||riilabmhzs.icu^
+||riilowasuc.icu^
 ||rikishatasajo.qpon^
 ||rikshaalertedkowbird.qpon^
 ||rikshawmajathor.cyou^
