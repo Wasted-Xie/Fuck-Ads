@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-06 00:42:31
-! Block rules: 144217
+! Generated: 2026-12-06 08:26:22
+! Block rules: 144221
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 100621
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5958
+!   - easylistchina [w=3] block 5962
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -1307,6 +1307,7 @@
 ||1umg3i5h83hiqqxem8v15536il8ory4.rest^
 ||1urjtp1t6.com^
 ||1v.5vfk9hllh6jbkiylrlu.cyou^
+||1v8s1md377.com^
 ||1vd2esrss.com^
 ||1ve7m9brbf78g2c2pt.rest^
 ||1vtkmu16.xyz^
@@ -3287,6 +3288,7 @@
 ||6opo.com^
 ||6ovgrmfz8y9voqzjg.vxti515h6fjnfcpbv.cyou^
 ||6ovzwbq4o.com^
+||6oyp8fdhex.com^
 ||6p2g1kk03.com^
 ||6p6vcukqz.com^
 ||6p7.gy2ur1wmquh2cinw914xbwvi119714m.cyou^
@@ -39835,6 +39837,7 @@
 ||duresborrelstaved.qpon^
 ||duresspanful.cfd^
 ||durezzakobieddaic.qpon^
+||durh8bqy5e.com^
 ||durhbvlfkhnln.store^
 ||durianbishops.qpon^
 ||duringcereal.com^
@@ -49647,6 +49650,7 @@
 ||g8tor.com^
 ||g9111879410.co^
 ||g944xcrw.o6cbjty2gb4jcfpv3698.cyou^
+||g94qqcmsqw.com^
 ||g9508048080.co^
 ||g9706132415.co^
 ||g986.themorningsun.com^

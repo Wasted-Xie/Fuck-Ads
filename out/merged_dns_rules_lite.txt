@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-06 00:42:30
-! Block rules: 160343
+! Generated: 2026-12-06 08:26:20
+! Block rules: 160358
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 100621 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5958 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5962 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2365 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2379 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -359,7 +359,6 @@
 ||0qry58i9es.com^
 ||0qxfxqif0.com^
 ||0r5e0xvwes.com^
-||0rder-ver1f2345.com^
 ||0s1wclct6.com^
 ||0s5qb3rfz.com^
 ||0sbm.consobaby.co.uk^
@@ -962,7 +961,6 @@
 ||13p76nnir.de^
 ||13tohng.h7fz84h7m2wmign5.cfd^
 ||13yg.cn^
-||14-0-204-188.static.pccw-hkt.com^
 ||1414.hexa.su^
 ||142801df41.ca2865fb41.com^
 ||142904.com^
@@ -1070,6 +1068,7 @@
 ||178-83-121-204.cprapid.com^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
+||179.248.3.202.ll.sta.mana.pf^
 ||1797wan.com^
 ||17bqg.top^
 ||17ce57fe70.com^
@@ -1134,6 +1133,7 @@
 ||1933000.com^
 ||194e1b9846.06f864e06a.com^
 ||194ko.i57eokfjiwoqxzlmetc.cyou^
+||195.178.110.200.sslip.io^
 ||19515bia.de^
 ||19706903.xyz^
 ||1978fa25f3.9715e7fea4.com^
@@ -1438,6 +1438,7 @@
 ||1umg3i5h83hiqqxem8v15536il8ory4.rest^
 ||1urjtp1t6.com^
 ||1v.5vfk9hllh6jbkiylrlu.cyou^
+||1v8s1md377.com^
 ||1vd2esrss.com^
 ||1ve7m9brbf78g2c2pt.rest^
 ||1vtkmu16.xyz^
@@ -1571,6 +1572,7 @@
 ||22-trk-srv.com^
 ||221.37.167.72.host.secureserver.net^
 ||22153974.branch.rocks^
+||222.164.194.35.bc.googleusercontent.com^
 ||2222.ro^
 ||22222jsc.com^
 ||222627.com^
@@ -4527,6 +4529,7 @@
 ||6opo.com^
 ||6ovgrmfz8y9voqzjg.vxti515h6fjnfcpbv.cyou^
 ||6ovzwbq4o.com^
+||6oyp8fdhex.com^
 ||6p2g1kk03.com^
 ||6p6vcukqz.com^
 ||6p7.gy2ur1wmquh2cinw914xbwvi119714m.cyou^
@@ -16725,6 +16728,7 @@
 ||aishang.bid^
 ||aishowbger.com^
 ||aisiteanalytics.com^
+||aisizhushouaisl.oss-cn-hongkong.aliyuncs.com^
 ||aisleovershoe.com^
 ||aisletowelreasoning.com^
 ||aisnj.cn^
@@ -22312,6 +22316,7 @@
 ||asd.sincetrade.com^
 ||asd.yhzbjz.com^
 ||asd.zuhaowan8.com^
+||asd123456-1511914515.cos.ap-shanghai.myqcloud.com^
 ||asdasdad.net^
 ||asdccxpbkxzme.space^
 ||asdf.eldos.xyz^
@@ -30305,6 +30310,7 @@
 ||c2.gdt.qq.com^
 ||c2.l.qq.com^
 ||c2.popads.net^
+||c2.reg3ork.bond^
 ||c2.statcounter.com^
 ||c2.taboola.com^
 ||c2.teamzeroday.net^
@@ -45636,6 +45642,7 @@
 ||downloadpdfonline.goasrv.com^
 ||downloads.advancedtech.com^
 ||downloads.coface.com^
+||downloads.getmonero.org^
 ||downloads.go-xlr.com^
 ||downloads.goaserv.com^
 ||downloads.mcgladrey.com^
@@ -46892,6 +46899,7 @@
 ||duresborrelstaved.qpon^
 ||duresspanful.cfd^
 ||durezzakobieddaic.qpon^
+||durh8bqy5e.com^
 ||durhbvlfkhnln.store^
 ||durianbishops.qpon^
 ||duringcereal.com^
@@ -48280,6 +48288,7 @@
 ||eastsac.goaserv.com^
 ||eastus.cloudapp.go-static.info^
 ||easy-ads.com^
+||easy-chat-168.oss-cn-hongkong.aliyuncs.com^
 ||easy-contact-club.com^
 ||easy-dating.org^
 ||easy-hit-counter.com^
@@ -57629,6 +57638,7 @@
 ||g8tor.com^
 ||g9111879410.co^
 ||g944xcrw.o6cbjty2gb4jcfpv3698.cyou^
+||g94qqcmsqw.com^
 ||g9508048080.co^
 ||g9706132415.co^
 ||g986.themorningsun.com^
@@ -61881,6 +61891,7 @@
 ||guanjia.qq.com^
 ||guanjiabo.net^
 ||guanoo.net^
+||guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz^
 ||guanyitanggy.com^
 ||guaolassikyshachly.qpon^
 ||guapenarestore.click^
@@ -62677,7 +62688,9 @@
 ||haitaoad.nosdn.127.net^
 ||haiversirkar.cfd^
 ||haiwai-ic.ksosoft.com^
+||haiwangapps.com^
 ||haiwangguibinhuiyulecheng.go-static.info^
+||haiwnagsapp.com^
 ||haiwvszcsfrfu.website^
 ||haixiutv.com^
 ||haizhangs.com^
@@ -77094,6 +77107,7 @@
 ||lahwsusoarmbk.site^
 ||lai-1451610695.cos.ap-guangzhou.myqcloud.com^
 ||lai.windows22.help^
+||lai.windowss.help^
 ||laiciselobbers.qpon^
 ||laidgreens.com^
 ||laihtsfmbrmog.site^
@@ -105430,6 +105444,7 @@
 ||pub-9edd485f8a3c4fb1942935530b075a5d.r2.dev^
 ||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^
 ||pub-a06eb79f0ebe4a6999bcc71a2227d8e3.r2.dev^
+||pub-a121c9aa9e054ea6a31b31d07c673025.r2.dev^
 ||pub-a224f807124742f6bd3e49da8fe762a5.r2.dev^
 ||pub-a327f9d03def4b07b51dba5303fc3620.r2.dev^
 ||pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev^
@@ -115209,6 +115224,7 @@
 ||sanynouncem.org^
 ||sanywnnlhmual.space^
 ||saoazftijjigm.online^
+||saomaibt.com^
 ||saon6harz.com^
 ||saooykasbxdts.space^
 ||sape.ru^
@@ -131518,7 +131534,6 @@
 ||tairgerdobos.com^
 ||taisi666.top^
 ||taiverturena.com^
-||taizi.fdstat.vip^
 ||taj1.ebis.ne.jp^
 ||taj2.ebis.ne.jp^
 ||tajdmtszoslff.site^
@@ -144943,6 +144958,7 @@
 ||via.ssl.holdmybeerconsulting.com^
 ||viaanswerwillow.com^
 ||viabeldumchan.com^
+||viabogados.com^
 ||viadata.store^
 ||viads.com^
 ||viads.net^
@@ -147425,7 +147441,6 @@
 ||waveetiquette.com^
 ||waveinverter.com^
 ||waveoffprolegs.shop^
-||waveplus.mediabyte.be^
 ||wavermiddayboundary.com^
 ||waverybatts.cfd^
 ||waves.retentionscience.com^
