@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-06 08:26:20
-! Block rules: 160358
+! Generated: 2026-12-06 17:21:17
+! Block rules: 160353
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 100621 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5962 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5965 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2379 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2363 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -961,6 +961,7 @@
 ||13p76nnir.de^
 ||13tohng.h7fz84h7m2wmign5.cfd^
 ||13yg.cn^
+||14-0-204-188.static.pccw-hkt.com^
 ||1414.hexa.su^
 ||142801df41.ca2865fb41.com^
 ||142904.com^
@@ -1066,9 +1067,9 @@
 ||177o.com^
 ||177tvbxs.com^
 ||178-83-121-204.cprapid.com^
+||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
-||179.248.3.202.ll.sta.mana.pf^
 ||1797wan.com^
 ||17bqg.top^
 ||17ce57fe70.com^
@@ -3251,6 +3252,7 @@
 ||41terraen.net^
 ||41v9m8nu42hm9l.cfd^
 ||41vtzzt0s.com^
+||41y6xq3e4i.com^
 ||42.by31x2o62bknl6996wv.cyou^
 ||42017531ea.811b27ab9f.com^
 ||4207008.com^
@@ -13410,7 +13412,6 @@
 ||admin.byte.in.ua^
 ||admin.etology.com^
 ||admin.exoclick.com^
-||admin.gestroom.it^
 ||admin.gettopple.com^
 ||admin.giaminhmedia.vn^
 ||admin.jetsetz.com^
@@ -13811,7 +13812,6 @@
 ||adprotected.com^
 ||adproxy.autohome.com.cn^
 ||adproxy.tf1.fr^
-||adps.pro^
 ||adpub.yaolan.com^
 ||adpublish.ydstatic.com^
 ||adpublisher.s3.amazonaws.com^
@@ -23195,7 +23195,6 @@
 ||authedwebmine.cz^
 ||authentic3d.actonservice.com^
 ||authenticflirtatious.com^
-||authgen.deals^
 ||authguild.net^
 ||author.bloggerads.net^
 ||author279.net^
@@ -30308,6 +30307,7 @@
 ||c1u.hir4povo2ez1miczl3plnrbef.cyou^
 ||c2.58toto.net^
 ||c2.gdt.qq.com^
+||c2.hostcon.st^
 ||c2.l.qq.com^
 ||c2.popads.net^
 ||c2.reg3ork.bond^
@@ -38586,7 +38586,6 @@
 ||ctzzirfslkvcv.website^
 ||cu-cn-north00001.gala.convection.cn^
 ||cu-cn-north00002.gala.convection.cn^
-||cu.srijanajha.com.np^
 ||cu2tz56q4i.iom7zehwzmq7rvzfz.cyou^
 ||cu9epqwr6.com^
 ||cuba7tilt.com^
@@ -44273,6 +44272,7 @@
 ||disinheritguilewallow.com^
 ||disintegratehesitate.com^
 ||disipxnziqeql.website^
+||disk.360.yandex.ru^
 ||disk.accord1key.cn^
 ||diskaa.com^
 ||diskdem.cfd^
@@ -45560,6 +45560,7 @@
 ||download-azhioss.space^
 ||download-direct.opik.net^
 ||download-featherwallet.org^
+||download-files.wixmp.com^
 ||download-juui-plugin.hismarttv.com^
 ||download-staging.planify.io^
 ||download-stats.mozilla.org^
@@ -81898,6 +81899,7 @@
 ||lsxymknlbwhfi.site^
 ||lt.bloggerads.net^
 ||lt3f9p5ox2.com^
+||lt51ysm6y7.com^
 ||ltackvyticqaq.online^
 ||ltahudax.in^
 ||ltam2.secureforms.mcafee.com^
@@ -84057,6 +84059,7 @@
 ||mail.wondery.com^
 ||mail1.371.net^
 ||mail1.happ.social^
+||mail1.mycollege.com.my^
 ||mail17.notifysrv.com^
 ||mail2.carte-gr.total.fr^
 ||mail2.happ.social^
@@ -98548,7 +98551,6 @@
 ||orillontorero.cyou^
 ||oringo-client.com^
 ||oringoclient.online^
-||oringosmod.com^
 ||orion.bendingspoons.com^
 ||orion.gerhodd.com^
 ||orion83.gerhodd.com^
@@ -100928,11 +100930,9 @@
 ||pdebfoicutkdt.site^
 ||pdeedlkcbdqxbi.com^
 ||pdeoebbbqpjdv.space^
-||pdf-editore.com^
 ||pdf.didgigo.com^
 ||pdfdoyrcfev.com^
 ||pdfexpert.cc^
-||pdfmun.software^
 ||pdfonlineinvoi745.icu^
 ||pdfsearchhq.com^
 ||pdftfe.thekooples.com^
@@ -105411,7 +105411,6 @@
 ||pub-0bf4d4ca8a6e426ea7d3d00ec3ecd192.r2.dev^
 ||pub-1614932a526c40d79fe5bf23e71e3ff7.r2.dev^
 ||pub-16981d679a944b08a8bdb8d808cba6ee.r2.dev^
-||pub-17ab5f90ca394fc2a98a106eb938ff35.r2.dev^
 ||pub-1900be17f2994b5580d602f23eb7fb93.r2.dev^
 ||pub-1c4ef2a315ec4b89b9dfad9472afee69.r2.dev^
 ||pub-309aaffb1a3643d58aaa9c444941fef3.r2.dev^
@@ -105457,7 +105456,6 @@
 ||pub-c3947f4f3f2947e680cbf4cd2a18055d.r2.dev^
 ||pub-c6d653e19fd545129fdfd7d6f8cd8b17.r2.dev^
 ||pub-c9f0444b6f604c8d8f64366bb87d456d.r2.dev^
-||pub-cbeeb81b1c2d40df823a412f702451a3.r2.dev^
 ||pub-cdd0dd27ae6a4aee9841d397e0496374.r2.dev^
 ||pub-ce02802067934e0eb072f69bf6427bf6.r2.dev^
 ||pub-d21b4190a47f45628c828456f23dd66e.r2.dev^
@@ -108376,6 +108374,7 @@
 ||r.kleertjes.com^
 ||r.l.youku.com^
 ||r.lafamo.com^
+||r.lolololololpopop.com^
 ||r.lr-hv-in.com^
 ||r.m.duyidu.net^
 ||r.mail.163.com^
@@ -115224,7 +115223,6 @@
 ||sanynouncem.org^
 ||sanywnnlhmual.space^
 ||saoazftijjigm.online^
-||saomaibt.com^
 ||saon6harz.com^
 ||saooykasbxdts.space^
 ||sape.ru^
@@ -118898,7 +118896,6 @@
 ||signaly.co^
 ||signamentswithd.com^
 ||signatu.com^
-||signaturenib.rest^
 ||signaturepod.com^
 ||signaturewoundedgraduation.com^
 ||signedquick.com^
@@ -126830,7 +126827,6 @@
 ||static.i-bidder.com^
 ||static.i.mediav.com^
 ||static.ichehome.com^
-||static.ilclock.com^
 ||static.imagineobx.com^
 ||static.img.imagecdn.cn^
 ||static.imprexis.biz^
@@ -135237,7 +135233,6 @@
 ||tpopfgvlqytlm.online^
 ||tporlviwb.com^
 ||tpovpwtqjeazz.website^
-||tpp.om-stock.com^
 ||tppwkciiypmeh.site^
 ||tprfavksbqzmr.online^
 ||tprogkxitliow.website^
@@ -140031,7 +140026,6 @@
 ||twsojsbhalcbn.online^
 ||twspfzmzxlcyp.website^
 ||twstat.lifenewsjr.com^
-||twu-hwt.org^
 ||twudrvgrahopo.online^
 ||twvgoaewdmluf.online^
 ||twvoyaztpksnp.site^
@@ -146870,6 +146864,7 @@
 ||w4h5ae.ru^
 ||w4nw434j7n.com^
 ||w4o7aea80ss3-a.akamaihd.net^
+||w4p6yyta9s.com^
 ||w4pma.cn^
 ||w4vecl1cks.com^
 ||w505cb.cc^
