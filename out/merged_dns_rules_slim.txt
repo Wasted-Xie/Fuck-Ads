@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-06 17:21:18
-! Block rules: 144224
+! Generated: 2026-12-07 04:28:46
+! Block rules: 144229
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 100621
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5965
+!   - easylistchina [w=3] block 5970
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -1245,6 +1245,7 @@
 ||1pb6rq.7937mkij8nh2yl.cyou^
 ||1pel.com^
 ||1phads.com^
+||1phnr4w78.com^
 ||1phyxws373.com^
 ||1pnnywe3rmoz3z1wlw9v5vh.cfd^
 ||1pop.online^
@@ -42224,6 +42225,7 @@
 ||ekmpinpoint.com^
 ||ekmwghvquysrt.site^
 ||eknnygiotrgnb.site^
+||eknpl8bhz.com^
 ||ekocdokfmzwnz.site^
 ||ekogulzaxpito.site^
 ||ekpaftmexlnus.online^
@@ -103756,6 +103758,7 @@
 ||sbiwxwegeswrr.site^
 ||sbiyegajkasmy.online^
 ||sbjfoagerucue.space^
+||sbjwi560s.com^
 ||sbkgxdiiaxtgx.space^
 ||sbkqhnmzamynib.com^
 ||sbkzujohszxzh.site^
@@ -119999,6 +120002,7 @@
 ||textad.fc2.com^
 ||textads.biz^
 ||textads.lv^
+||textbook98.com^
 ||textbookenvious.com^
 ||textbookextremelycivic.com^
 ||textlink.simba.taobao.com^
@@ -120561,6 +120565,7 @@
 ||tibacta.com^
 ||tibbietitheseroding.cfd^
 ||tibicencoelect.click^
+||tibjkdhsma.icu^
 ||tibjwishrj.icu^
 ||tibloathed.cyou^
 ||tibsalimjrhdl.space^
