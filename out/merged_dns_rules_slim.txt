@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-07 04:28:46
-! Block rules: 144229
+! Generated: 2026-12-07 15:59:48
+! Block rules: 144235
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 100621
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5970
+!   - easylistchina [w=3] block 5976
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -300,6 +300,7 @@
 ||0lluihle.xyz^
 ||0mkeb9vth.com^
 ||0n6h.cn^
+||0nbwsbpng.com^
 ||0network.com^
 ||0nh9bt6v6a.com^
 ||0nyzdw2maq.com^
@@ -4258,6 +4259,7 @@
 ||99f7022009.com^
 ||99fb9570e4.com^
 ||99fkw4w8.com^
+||99mh2epeb.com^
 ||99stats.com^
 ||99wfzh2p2iqn8w84ui.cfd^
 ||99youmeng.com^
@@ -15336,6 +15338,7 @@
 ||apbowmogh.in^
 ||apbrum.com^
 ||apbrumavwr.in^
+||apbt38tex.com^
 ||apbvtaxfigjsj.online^
 ||apcauf.com^
 ||apcdoxiqxiote.space^
@@ -92664,6 +92667,7 @@
 ||pmzer.com^
 ||pn.vg^
 ||pn36.cn^
+||pn42gxzur.com^
 ||pn9f3utrxu.com^
 ||pnaagn.haekplanter-heijnen.dk^
 ||pnajcjelrjxnm.website^
@@ -130255,6 +130259,7 @@
 ||v476.reporterherald.com^
 ||v4dwkcv.com^
 ||v4g.cn^
+||v4hxv1tw0.com^
 ||v4ox630nia.com^
 ||v5-bd-daily-reading-ad.qznovelvod.com^
 ||v5-daily-cm-reading-ad.qznovelvod.com^
@@ -137178,6 +137183,7 @@
 ||wzutebvjpxwwu.site^
 ||wzvqgevepjmwi.online^
 ||wzwhvquciwzsst.com^
+||wzwkckcqfmpmil.com^
 ||wzwndbifflvvw.website^
 ||wzxxconhwowni.space^
 ||wzyjup.patch.com^
