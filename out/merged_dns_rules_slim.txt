@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-09 01:59:11
-! Block rules: 145166
+! Generated: 2026-12-09 14:27:01
+! Block rules: 145172
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 101874
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5991
+!   - easylistchina [w=3] block 5997
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -202,6 +202,7 @@
 ||0880559526.com^
 ||08d59ed715.com^
 ||08e4efb6b8.com^
+||08heb61d3.com^
 ||08pkgxft0u.com^
 ||08su45co5x.com^
 ||09241190c8.com^
@@ -3029,6 +3030,7 @@
 ||609999.xyz^
 ||60ah.com^
 ||60cxjeiyq.com^
+||610ci4yu5.com^
 ||61165.com^
 ||612.com^
 ||612fc22a02.com^
@@ -38472,6 +38474,7 @@
 ||dof9zd9l290mz.cloudfront.net^
 ||doffscrumps.shop^
 ||doffsmofette.cfd^
+||dofmwousyu.icu^
 ||dog.christinamoore.us^
 ||dog.justsketch.me^
 ||dog.orbit.love^
@@ -130099,6 +130102,7 @@
 ||usuhvoxongdjn.website^
 ||usurv.com^
 ||usuxodfefavbm.space^
+||usv1go6q0.com^
 ||usvrkrkqfnzbh.online^
 ||usvslqoguid.com^
 ||usw18-268-pdb.net.mydays.de^
@@ -138116,6 +138120,7 @@
 ||x57772.com^
 ||x5hw82.3kfymtch6e1x7c8pxtr.cyou^
 ||x5qfmuzyeftep8n3wmmbc3n8.cfd^
+||x5tvs1t32.com^
 ||x5x.uxf6gkki26h8hx8p49885e.cyou^
 ||x6.yakiuchi.com^
 ||x680.sgvtribune.com^
@@ -140201,6 +140206,7 @@
 ||xp.26vz1uwr3qgfotgk9vuu.cyou^
 ||xp.allianz.de^
 ||xp.atlassian.com^
+||xp1k3ntqj.com^
 ||xp2023-pix.s3.amazonaws.com^
 ||xp308.cn^
 ||xp3366.com^
