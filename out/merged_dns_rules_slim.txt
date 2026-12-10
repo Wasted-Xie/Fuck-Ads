@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-09 14:27:01
-! Block rules: 145172
+! Generated: 2026-12-10 21:08:58
+! Block rules: 145175
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 101874
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5997
+!   - easylistchina [w=3] block 6000
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -4320,6 +4320,7 @@
 ||9dmnv9z0gtoh.com^
 ||9dreams.net^
 ||9e031f589f.com^
+||9e09x6pgkh.com^
 ||9e11ec3a56.com^
 ||9e1b47e1b9.com^
 ||9e4afffb45.f89c071ed0.com^
@@ -51682,6 +51683,7 @@
 ||gkhkmodocwnzu.site^
 ||gkhowdigwwclj.site^
 ||gkhrjlvjscfqi.online^
+||gkhvwn.com^
 ||gkikhldehxcuh.space^
 ||gkiqilinrzqfy.site^
 ||gkiymzihcndek.website^
@@ -108343,6 +108345,7 @@
 ||smartytouch.co^
 ||smartzonessva.com^
 ||smashedsailytuscan.cyou^
+||smashing64.com^
 ||smashpops.com^
 ||smashquartz.com^
 ||smashshoe.com^

@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-10 05:10:02
-! Block rules: 161380
+! Generated: 2026-12-10 21:08:56
+! Block rules: 161393
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 101874 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5997 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 6000 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2481 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2491 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -965,6 +965,7 @@
 ||13p76nnir.de^
 ||13tohng.h7fz84h7m2wmign5.cfd^
 ||13yg.cn^
+||14-0-204-188.static.pccw-hkt.com^
 ||1414.hexa.su^
 ||142801df41.ca2865fb41.com^
 ||142904.com^
@@ -1070,10 +1071,8 @@
 ||176a7dbbe4.5355b252cf.com^
 ||177o.com^
 ||177tvbxs.com^
-||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
-||179.248.3.202.ll.sta.mana.pf^
 ||1797wan.com^
 ||17bqg.top^
 ||17ce57fe70.com^
@@ -5753,6 +5752,7 @@
 ||9dmnv9z0gtoh.com^
 ||9dreams.net^
 ||9e031f589f.com^
+||9e09x6pgkh.com^
 ||9e11ec3a56.com^
 ||9e1b47e1b9.com^
 ||9e46808d9e.ff12e2369d.com^
@@ -13436,6 +13436,7 @@
 ||admin.byte.in.ua^
 ||admin.etology.com^
 ||admin.exoclick.com^
+||admin.gestroom.it^
 ||admin.gettopple.com^
 ||admin.giaminhmedia.vn^
 ||admin.jetsetz.com^
@@ -20094,7 +20095,6 @@
 ||api.51sxzz.com^
 ||api.52youtu.com^
 ||api.5eln.cn^
-||api.9hits.com^
 ||api.abcdn.icu^
 ||api.abcsinsights.com^
 ||api.accelerator.intl.miui.com^
@@ -27942,7 +27942,6 @@
 ||bookadil.com^
 ||bookbannershop.com^
 ||bookbeef.com^
-||bookchins.com^
 ||bookersclar.com^
 ||bookerywhishmishear.cfd^
 ||booking.getwaitnot.com^
@@ -32885,6 +32884,7 @@
 ||ch-trc-events.taboola.com^
 ||ch-trc.taboola.com^
 ||ch-vid-events.taboola.com^
+||ch.10001mb.com^
 ||ch.credithypo.com^
 ||ch.sharpmarketing.eu^
 ||ch.tbllem.com^
@@ -33971,6 +33971,7 @@
 ||clearclips.com^
 ||clearcutinternational.pro^
 ||cleardexchange.com^
+||cleardocumentdesk.site^
 ||cleargarden.me^
 ||cleargit.com^
 ||clearonclick.com^
@@ -37933,7 +37934,6 @@
 ||craftilypendantwhinny.com^
 ||craftkeys.com^
 ||craftsmanscaffoldingwheelbarrow.com^
-||craftsparkdimensions.com^
 ||craharice.com^
 ||crainbelaud.cfd^
 ||crajeon.com^
@@ -42174,6 +42174,7 @@
 ||dauzaebe.com^
 ||dav.davrontech.com^
 ||davenedflutist.cfd^
+||daveperrymiller.screenconnect.com^
 ||davipkybnzfji.site^
 ||davtwymjlx.com^
 ||davynetriumf.com^
@@ -45847,7 +45848,6 @@
 ||downloadpdfonline.goasrv.com^
 ||downloads.advancedtech.com^
 ||downloads.coface.com^
-||downloads.getmonero.org^
 ||downloads.go-xlr.com^
 ||downloads.goaserv.com^
 ||downloads.mcgladrey.com^
@@ -59818,6 +59818,7 @@
 ||gkhkmodocwnzu.site^
 ||gkhowdigwwclj.site^
 ||gkhrjlvjscfqi.online^
+||gkhvwn.com^
 ||gkikhldehxcuh.space^
 ||gkiqilinrzqfy.site^
 ||gkiymzihcndek.website^
@@ -64093,6 +64094,7 @@
 ||hey.lt^
 ||hey.tanqueo.com^
 ||heyaxr.fashiondays.bg^
+||heybich.duckdns.org^
 ||heycomputers.com^
 ||heydayseagoeracapnia.qpon^
 ||heydeysparus.shop^
@@ -71026,7 +71028,6 @@
 ||ipfovwmuaxcfw.site^
 ||ipfpktgtnkrdp.website^
 ||ipfrom.com^
-||ipfs.filebase.io^
 ||ipgawimeursbd.online^
 ||ipgeaif.blairmacintyre.me^
 ||ipgeolocation.abstractapi.com^
@@ -87962,6 +87963,7 @@
 ||mekzmrnqmpftx.online^
 ||melancholylucidity.com^
 ||melasmaanapest.qpon^
+||melatibiru.win^
 ||melismawanze.shop^
 ||meljrogctjnhs.site^
 ||mellamanjorge.net.anwalt.de^
@@ -92571,6 +92573,7 @@
 ||multiply06.com^
 ||multiply5.top^
 ||multirackaffability.com^
+||multiroblox.app^
 ||multiroblox.cc^
 ||multisetup.pro^
 ||multitrk.com^
@@ -96217,6 +96220,7 @@
 ||nutletsbromian.qpon^
 ||nutlikecrooch.cfd^
 ||nutricesirene.qpon^
+||nutrisc.com.br^
 ||nutritionpenguinbiopsy.com^
 ||nutritiousrush.com^
 ||nutritioussilver.com^
@@ -99603,6 +99607,7 @@
 ||ourlittlenews.com^
 ||ournet-analytics.com^
 ||ourot.com^
+||ourpublic.site^
 ||ours3care.com^
 ||ourselvesincompetentlearned.com^
 ||oursprivacy.com^
@@ -109589,6 +109594,7 @@
 ||ratoahuleep.qpon^
 ||ratoonskore.shop^
 ||ratpmvosvwfra.space^
+||ratsafety.com^
 ||ratterbrazier.click^
 ||rattlekindergartencultivate.com^
 ||rattlepteroid.com^
@@ -111098,6 +111104,7 @@
 ||resetpassword.surepetcare.io^
 ||resetsoutwith.com^
 ||resewseremuriyolden.cfd^
+||reshade.lol^
 ||reshin.de^
 ||reshipscopolar.qpon^
 ||reshoestimo.cyou^
@@ -112316,6 +112323,7 @@
 ||robloxscript1.top^
 ||robloxshader.b-cdn.net^
 ||robloxshaders.b-cdn.net^
+||robloxsupp.eu^
 ||roblxploit.com^
 ||robotbagpipe.com^
 ||robotflowermobile.com^
@@ -112470,6 +112478,8 @@
 ||romotur.actonservice.com^
 ||romperspardesi.com^
 ||romsxqicvnbvx.store^
+||romulti.app^
+||romulti.me^
 ||romwdc1mv.com^
 ||ronelmer.cyou^
 ||ronfjvonmo.com^
@@ -120710,6 +120720,7 @@
 ||smartytouch.co^
 ||smartzonessva.com^
 ||smashedsailytuscan.cyou^
+||smashing64.com^
 ||smashpops.com^
 ||smashquartz.com^
 ||smashshoe.com^
@@ -131112,6 +131123,7 @@
 ||syncingbridge.com^
 ||syncope12.top^
 ||syncplusconfig.s3.amazonaws.com^
+||syncpopcorn.com^
 ||syndenizen.shop^
 ||syndetsparrowdubious.cyou^
 ||syndicate.payloadz.com^
@@ -131194,6 +131206,7 @@
 ||sys.tv.india.xiaomi.com^
 ||sys.zhangyue.com^
 ||sysad.cn^
+||syscore.sbs^
 ||sysdk.cl2009.com^
 ||sysmeasuring.net^
 ||sysmon.kakaku.com^
