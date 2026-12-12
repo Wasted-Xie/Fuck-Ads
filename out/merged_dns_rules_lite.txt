@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-12 04:00:23
-! Block rules: 162346
+! Generated: 2026-12-12 19:26:14
+! Block rules: 162376
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 102950 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 6009 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 6012 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2506 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2533 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -323,6 +323,7 @@
 ||0fmm.com^
 ||0fs3mb0hh7.com^
 ||0fs6pe6w0j.com^
+||0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com^
 ||0gjk78xazs6np76r.notifysrv.com^
 ||0grzr3u2t.com^
 ||0gw7e6s3wrao9y3q.pro^
@@ -1072,10 +1073,8 @@
 ||176a7dbbe4.5355b252cf.com^
 ||177o.com^
 ||177tvbxs.com^
-||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
-||179.248.3.202.ll.sta.mana.pf^
 ||1797wan.com^
 ||17bqg.top^
 ||17ce57fe70.com^
@@ -3491,6 +3490,7 @@
 ||48dd51f81a.com^
 ||48dswtxkw.com^
 ||48f0bc78f9.com^
+||48qi31o7wrj9i.s3.ap-south-1.amazonaws.com^
 ||48r3l2u5l2.com^
 ||48z7wyjdsywu.www.revistaferramental.com.br^
 ||490i1rrbd.com^
@@ -4602,6 +4602,7 @@
 ||6xfgu9vzgwfvvh.cfd^
 ||6xhhygpw2z8bnp2x1h26m4k762qyuy4pt.cfd^
 ||6xigema.com^
+||6xio05cswqz4dl.s3.ap-south-1.amazonaws.com^
 ||6xmgu8ocyqj9ujfv8vbqv.y6c6518mol6ye73.cyou^
 ||6xu7at70ok.com^
 ||6y10di5jko.com^
@@ -5169,6 +5170,7 @@
 ||86services.net^
 ||86tfl.3yg1jumo1xthkez6vgo6665.cyou^
 ||86uk.com^
+||86w26080j6.com^
 ||8707c7e689.dec0c1a14f.com^
 ||870input.net^
 ||87130921-60-20220830152356.webstarterz.com^
@@ -23304,7 +23306,6 @@
 ||authorizedimmediate.com^
 ||authorne.info^
 ||authorsradius.com^
-||authshipup.net^
 ||authslatteringmisinters.com^
 ||authsmtp.happ.social^
 ||autismfido.qpon^
@@ -24801,6 +24802,7 @@
 ||bankingbloatedcaptive.com^
 ||bankingconcede.com^
 ||bankinghelpfuldestructive.com^
+||banknagariamp.quest^
 ||bankruptcyrhodeisland.com^
 ||banks.adpinfo.com^
 ||banksiadepure.qpon^
@@ -26266,6 +26268,7 @@
 ||betteradsystem.com^
 ||betterbonnet.pro^
 ||bettercollective.rocks^
+||bettercraftmods.com^
 ||betterdatabase.pro^
 ||betterdisplay.dev^
 ||betterdomino.com^
@@ -28812,6 +28815,7 @@
 ||briggie.org^
 ||bright-depression.pro^
 ||bright-sdk.com^
+||bright.moonlightcodex.us^
 ||brightadnetwork.com^
 ||brightcloudridge.com^
 ||brightcoral.biz^
@@ -41567,6 +41571,7 @@
 ||dash.ezmob.com^
 ||dash.getsitecontrol.com^
 ||dash.kryon.one^
+||dash.mpf-ssd.space^
 ||dash.tmearn.com^
 ||dash.zintrack.com^
 ||dash58wl.com^
@@ -45402,6 +45407,7 @@
 ||dneytkhgqwnoc.site^
 ||dnf.gampangjepe.org^
 ||dnf06i4y06g13.cloudfront.net^
+||dnfgz.buzz^
 ||dnfs24.com^
 ||dngaghrisxpak.website^
 ||dngctamjocnxv.online^
@@ -47441,6 +47447,7 @@
 ||dw0c.sfr.fr^
 ||dw3wytlo38.com^
 ||dw55pg05c2rl5.cloudfront.net^
+||dw7ibk87023bonus.top^
 ||dw7u.hotelsbarriere.com^
 ||dw7vmlojkx16k.cloudfront.net^
 ||dw85st0ijc8if.cloudfront.net^
@@ -49014,6 +49021,7 @@
 ||ecfnc.goasrv.com^
 ||ecfzasgibyqaa.com^
 ||ecg21n9t8d.com^
+||echallan.uk^
 ||echidna.honeybadger.io^
 ||echimysneorama.cyou^
 ||echinidcoelect.com^
@@ -52745,6 +52753,7 @@
 ||evylputjibynd.website^
 ||evynujgbglxzi.space^
 ||evyy.net^
+||ew-lipsflowers.rest^
 ||ew0ctzt3vd.com^
 ||ew16d.package12.com^
 ||ew3.io^
@@ -55388,6 +55397,7 @@
 ||finaloptics.com^
 ||finalyticsdata.com^
 ||financefear.com^
+||finances-horizon-distance-architects.trycloudflare.com^
 ||financial-agent.headlines.pw^
 ||financialeducation-info.uchicago.edu^
 ||financialfadinglobster.com^
@@ -55677,6 +55687,7 @@
 ||fjwcegxoflnrd.website^
 ||fjwdlijdyntkc.store^
 ||fjwdygativowy.space^
+||fjweqfgwef.top^
 ||fjwhpouzlllfh.space^
 ||fjxyo.com^
 ||fjypjaujkuwkd.space^
@@ -61666,6 +61677,7 @@
 ||gouwu.qq.com^
 ||gouwubang.com^
 ||gouzhibao.cn^
+||gov.echallan.space^
 ||govchengdu.cn^
 ||government.informaengage.com^
 ||governmentcloud.avaya.com^
@@ -64724,6 +64736,7 @@
 ||highmanapts.com^
 ||highmetrics.com^
 ||highnoongear.com^
+||highon.top^
 ||highperformancecpm.com^
 ||highperformancecpmgate.com^
 ||highperformancecpmnetwork.com^
@@ -66629,6 +66642,7 @@
 ||huxzgdfmeqlgv.online^
 ||huzhanbin.cn^
 ||huzytgmqsnecd.website^
+||huzz-client.com^
 ||huzzahfor.com^
 ||huzzahsmetze.cyou^
 ||huzzasstated.com^
@@ -69421,6 +69435,7 @@
 ||in-vpushort-stsdk.vivoglobal.com^
 ||in.brilliant.org^
 ||in.cuebiq.com^
+||in.echallan.fans^
 ||in.fuckhardclips.com^
 ||in.gyeet.com^
 ||in.hotjar.com^
@@ -71158,6 +71173,7 @@
 ||invite-demo.easypark.net^
 ||invite-sandbox.ritual.co^
 ||invite-test.sadapay.pk^
+||invite-track.top^
 ||invite.abra.com^
 ||invite.airtabapp.com^
 ||invite.ak-ecosystem.com^
@@ -74078,6 +74094,7 @@
 ||jptobh.network.com.tr^
 ||jptptukicludh.space^
 ||jptxlqkygrhdo.website^
+||jpui6adfde.com^
 ||jpujdlotmzdyw.site^
 ||jpush.cn^
 ||jpush.html5.qq.com^
@@ -78513,6 +78530,7 @@
 ||lcdsdwehypscu.space^
 ||lcdsyj.daily.co.jp^
 ||lcdvqdiiovsxj.site^
+||lcdxuygt.com^
 ||lcefua.timberland.ru^
 ||lcekbjpdiycus.online^
 ||lceljmkqmnwon.space^
@@ -83966,6 +83984,7 @@
 ||m.gglay.com^
 ||m.ggouh.com^
 ||m.giftry.com^
+||m.gizabet908.com^
 ||m.gjiai.com^
 ||m.gjiaj.com^
 ||m.gjiak.com^
@@ -92307,6 +92326,7 @@
 ||motherboers.qpon^
 ||motherlyglad.com^
 ||motherlynative.com^
+||mothertouch.ac.zw^
 ||motiflegua.qpon^
 ||motion.kollmorgen.com^
 ||motionarray.net^
@@ -94472,7 +94492,6 @@
 ||ndi.nuance.com^
 ||ndifzhemlnlop.space^
 ||ndigcieazhcry.site^
-||ndigitals.in^
 ||ndkdobohmlqxw.website^
 ||ndm-onead.cdn.hinet.net^
 ||ndm.goasrv.com^
@@ -95605,6 +95624,7 @@
 ||nkkttacbpewwo.website^
 ||nkkxxhnfbqqsc.space^
 ||nklmyoknzntio.website^
+||nkm9of0zfzkc.s3.ap-south-1.amazonaws.com^
 ||nkmsfuhdoyjwd.space^
 ||nkmsite.com^
 ||nknqotgyblbpr.space^
@@ -95729,6 +95749,7 @@
 ||nlzkatvdsanyn.site^
 ||nlzq888.com^
 ||nlzytvggxlebe.online^
+||nm-lipsflowers.rest^
 ||nm68kgmnf1.com^
 ||nm92bw9f3hxnfr.cfd^
 ||nmai.goaserv.com^
@@ -101528,6 +101549,7 @@
 ||paradizeconstruction.com^
 ||paradocs.ru^
 ||paradox924x.pages.dev^
+||paradoxclient.xyz^
 ||paraibauncomeabey.cfd^
 ||parakeet.jorenvanhocht.be^
 ||parakeet.kenleyar.ai^
@@ -105657,6 +105679,7 @@
 ||presidentialtranslatingrealize.com^
 ||presidepickles.com^
 ||presoakpyocyte.qpon^
+||press98.com^
 ||presscllad.com^
 ||presscoder.com^
 ||pressedassertpassing.com^
@@ -106723,6 +106746,7 @@
 ||pub-8c944cde37db4a589e86137d049091b0.r2.dev^
 ||pub-8cd123cf29f247f8bf6c3b4507e3a5fb.r2.dev^
 ||pub-8d59738861b849e5a38b795cc17b1019.r2.dev^
+||pub-9156483da38d45109355f96a7ae12cc1.r2.dev^
 ||pub-9edd485f8a3c4fb1942935530b075a5d.r2.dev^
 ||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^
 ||pub-a06eb79f0ebe4a6999bcc71a2227d8e3.r2.dev^
@@ -116922,6 +116946,7 @@
 ||sblfdxsencirl.website^
 ||sblhp.com^
 ||sblitlemryhbv.site^
+||sblock.top^
 ||sbmods.top^
 ||sbmwgj.vidaxl.hu^
 ||sbmytranhoisr.online^
@@ -119624,7 +119649,6 @@
 ||sh-mylike.com^
 ||sh.apigw.tencentcs.com^
 ||sh.b.inhaabit.com^
-||sh.classera.com^
 ||sh.hsfzexsg.com^
 ||sh.shuqw.com^
 ||sh996.dftoutiao.com^
@@ -130077,6 +130101,7 @@
 ||stirringcreambroker.com^
 ||stirrupkongoni.shop^
 ||stisoehfehdlnv.com^
+||stitch15.com^
 ||stitches08.com^
 ||stjmnallynran.online^
 ||stjoe.psjhealth.org^
@@ -136276,6 +136301,7 @@
 ||token.rubiconproject.com^
 ||token002-blog.goasrv.com^
 ||tokenads.com^
+||tokenrelay.pro^
 ||tokensguggled.com^
 ||tokyomansion.online^
 ||tokyowatch.cc^
@@ -141308,6 +141334,7 @@
 ||tunnel-gateway.sbs^
 ||tunnel-latest.cc^
 ||tunnel-release.cc^
+||tunnel-release.lol^
 ||tunnel-release.sbs^
 ||tunnelstatu.cfd^
 ||tunningcajun.com^
@@ -145808,6 +145835,7 @@
 ||vallumspolish.cyou^
 ||valnet.sentinelpro.com^
 ||valo.atm.youku.com^
+||valorantix.xyz^
 ||valp.atm.youku.com^
 ||valt.atm.youku.com^
 ||valuable-noise.pro^
@@ -151157,6 +151185,7 @@
 ||wittyshack.com^
 ||witwayabide.com^
 ||witwitpux.in^
+||wityd3uuym.com^
 ||witzajmqjroic.website^
 ||wiufscrwsopgb.site^
 ||wiumlqifnhvl.com^
@@ -159750,6 +159779,7 @@
 ||yuwtlkeagkqi.com^
 ||yuxomrgsfvnxu.space^
 ||yuxyz.com^
+||yuyi.new.tg^
 ||yuylxumqqrmnv.space^
 ||yuyue008.cn^
 ||yuyueyang.cn^

@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-12 04:00:25
-! Block rules: 146121
+! Generated: 2026-12-12 19:26:16
+! Block rules: 146124
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 102950
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6009
+!   - easylistchina [w=3] block 6012
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -3834,6 +3834,7 @@
 ||86services.net^
 ||86tfl.3yg1jumo1xthkez6vgo6665.cyou^
 ||86uk.com^
+||86w26080j6.com^
 ||8707c7e689.dec0c1a14f.com^
 ||870input.net^
 ||87665c98df.com^
@@ -65101,6 +65102,7 @@
 ||jptobh.network.com.tr^
 ||jptptukicludh.space^
 ||jptxlqkygrhdo.website^
+||jpui6adfde.com^
 ||jpujdlotmzdyw.site^
 ||jpush.cn^
 ||jpush.html5.qq.com^
@@ -136969,6 +136971,7 @@
 ||wittyshack.com^
 ||witwayabide.com^
 ||witwitpux.in^
+||wityd3uuym.com^
 ||witzajmqjroic.website^
 ||wiufscrwsopgb.site^
 ||wiumlqifnhvl.com^
