@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-11 10:59:53
-! Block rules: 162325
+! Generated: 2026-12-12 04:00:23
+! Block rules: 162346
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 102950 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 6004 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 6009 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2495 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2506 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -1072,8 +1072,10 @@
 ||176a7dbbe4.5355b252cf.com^
 ||177o.com^
 ||177tvbxs.com^
+||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
+||179.248.3.202.ll.sta.mana.pf^
 ||1797wan.com^
 ||17bqg.top^
 ||17ce57fe70.com^
@@ -1972,6 +1974,7 @@
 ||2performant.com^
 ||2pqma2nuv.com^
 ||2puv6kvgycjmnqbic.cfd^
+||2q09zlupl7.com^
 ||2qgk3qi3p65.bjxoyrb4rouvtuiqk.cfd^
 ||2qiqu4i14i24m4.cfd^
 ||2qj7mq3w4uxe.com^
@@ -16961,6 +16964,7 @@
 ||akfydyrsrflxo.space^
 ||akfzziowsd.in^
 ||akgnwd.tocris.com^
+||akh4js54f.com^
 ||akhaldqp.in^
 ||akhflmskoecmk.site^
 ||akhghskywdfoz.website^
@@ -20126,6 +20130,7 @@
 ||api.51sxzz.com^
 ||api.52youtu.com^
 ||api.5eln.cn^
+||api.9hits.com^
 ||api.abcdn.icu^
 ||api.abcsinsights.com^
 ||api.accelerator.intl.miui.com^
@@ -28150,7 +28155,6 @@
 ||bot.agerun.jp^
 ||bot.asksyllable.com^
 ||bot.cdn.adeo.cloud^
-||bot.devnguvcl.dev^
 ||bot.lithium.zone^
 ||bot.stackbots.com^
 ||bot.streaktrivia.com^
@@ -30472,6 +30476,7 @@
 ||c0n.tubestash.com^
 ||c0nmelm3y2.com^
 ||c0p.cepsum.umontreal.ca^
+||c0udfslov.com^
 ||c0xz0b2dy.com^
 ||c0zwsdryg.com^
 ||c1.4qx.net^
@@ -40544,6 +40549,7 @@
 ||d2lkw9p1eo8fp2.cloudfront.net^
 ||d2lmura4qilvko.cloudfront.net^
 ||d2lmzq02n8ij7j.cloudfront.net^
+||d2logistics.screenconnect.com^
 ||d2lp70uu6oz7vk.cloudfront.net^
 ||d2ltukojvgbso5.cloudfront.net^
 ||d2lxammzjarx1n.cloudfront.net^
@@ -45130,6 +45136,7 @@
 ||dljdgn.e-lens.com.br^
 ||dljqaefvxcyrz.space^
 ||dlk457skl57zp.cloudfront.net^
+||dlk7m2xq.0dp.workers.dev^
 ||dlkliqrxt2.com^
 ||dlljdeyjgojxf.website^
 ||dlmqollvcjktz.online^
@@ -45298,6 +45305,7 @@
 ||dmmyamvrjsbws.site^
 ||dmmzkfd82wayn.cloudfront.net^
 ||dmndfrcstng.com^
+||dmoneii.com^
 ||dmozazelsojos.website^
 ||dmp.citynews.ovh^
 ||dmp.eland-tech.com^
@@ -59206,6 +59214,7 @@
 ||gestordeconfort.com^
 ||gestpileata.com^
 ||gestrauss.shop^
+||gestroom.it^
 ||gesundheit.go-static.info^
 ||gesupdfknxzae.website^
 ||get-auvorax.cyou^
@@ -65551,6 +65560,7 @@
 ||holxlriacffphq.com^
 ||holymodos.top^
 ||hom.mq6ropmunwzeog5k1kbqrvlxgi6l4.cyou^
+||home-client-stetament.online^
 ||home-garden-wood.j8inn1zektoe.com^
 ||home.edm.globalsources.com^
 ||home.throne.ink^
@@ -70552,6 +70562,7 @@
 ||ini.litingxin.cn^
 ||ini.update.360safe.com^
 ||inimbus.com.au^
+||inini.kesug.com^
 ||ininmacerad.pro^
 ||iniomiunbiastermin.cfd^
 ||inistrack.net^
@@ -72803,6 +72814,7 @@
 ||jcyjly.com^
 ||jcyy3wifq.com^
 ||jcyzlyknjdmuz.website^
+||jd-forever.com^
 ||jd-mail.co.uk^
 ||jd.btmeifeng.cn^
 ||jd.c-ptsp.com.cn^
@@ -77385,6 +77397,7 @@
 ||kuqgnpzskjukc.site^
 ||kuqi.com^
 ||kurnhiafb.in^
+||kurocat.net^
 ||kurogames-ads.com^
 ||kurpjriycgiff.site^
 ||kurtasdemarch.com^
@@ -79364,6 +79377,7 @@
 ||libstat.com^
 ||libtl.com^
 ||license-gateway.cc^
+||license-gateway.sbs^
 ||license.bluesoleil.com^
 ||license.brandnewapp.pro^
 ||license.lumion3d.com^
@@ -88079,6 +88093,7 @@
 ||measuremap.com^
 ||measurementapi.com^
 ||measurenotepersonal.com^
+||measuring-highlight-weeks-close.trycloudflare.com^
 ||measuring-pixel-service.alza.cz^
 ||measuringrules.com^
 ||meat.midanmarketing.com^
@@ -99902,7 +99917,6 @@
 ||osrsnwutvwstg.site^
 ||oss-asq-static.11222.cn^
 ||oss.cdn.aiclk.com^
-||oss.cop.lat^
 ||oss.sky678.cc^
 ||oss.weread.qq.com^
 ||ossgogoaton.com^
@@ -106730,7 +106744,6 @@
 ||pub-d21b4190a47f45628c828456f23dd66e.r2.dev^
 ||pub-dafab31d7caf48478302d333de660bc3.r2.dev^
 ||pub-deebd68623a947eebf94757bdf8f090b.r2.dev^
-||pub-e10d56052d2542d0b2f74abed3691951.r2.dev^
 ||pub-e33c72ad3ac74028914da0187313eeb3.r2.dev^
 ||pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev^
 ||pub-e95a23a0e3944ef49a26647f1ec168e0.r2.dev^
@@ -111417,6 +111430,7 @@
 ||remorseoblivionnations.com^
 ||remorsetrumpet.com^
 ||remote-helpdesk.com^
+||remote.apcsolutions.tech^
 ||remote.carte-gr.total.fr^
 ||remote4350.net^
 ||remote88.com^
@@ -111936,6 +111950,7 @@
 ||restorepushed.com^
 ||restrainfannylimb.com^
 ||restrainstorm.com^
+||restroom23.com^
 ||restroomwildlifetactical.com^
 ||restructureinvention.com^
 ||restudyfocoids.shop^
@@ -116997,6 +117012,7 @@
 ||sc.shayugg.com^
 ||sc.sonystyle.com.cn^
 ||sc.supertv.it^
+||sc.syiml.com^
 ||sc.ulsterbank.co.uk^
 ||sc.ulsterbank.ie^
 ||sc.unitymedia.de^
@@ -119135,6 +119151,7 @@
 ||server.mz30.cn^
 ||server.olliehorn.com^
 ||server.sgtm-legacy.kleinanzeigen.de^
+||server.toeicswt.co.kr^
 ||server.zmedia.vn^
 ||server.zombie-tv.org^
 ||server2.www1.dr.goldenserviceawards.net.jumia.co.ke^
@@ -119530,6 +119547,7 @@
 ||sghbvhktcomrn.online^
 ||sgisncwuxuiij.site^
 ||sgiujfja.com^
+||sgivertise.xyz^
 ||sgjewpnite.com^
 ||sgjobzsseszke.site^
 ||sgldbctiiqnaa.online^
@@ -119606,6 +119624,7 @@
 ||sh-mylike.com^
 ||sh.apigw.tencentcs.com^
 ||sh.b.inhaabit.com^
+||sh.classera.com^
 ||sh.hsfzexsg.com^
 ||sh.shuqw.com^
 ||sh996.dftoutiao.com^
@@ -128524,6 +128543,7 @@
 ||static.zctx8.com^
 ||static.zeusadx.com^
 ||static.zng.com^
+||static.zongheng.com^
 ||static.zorka.agency^
 ||static.zqwmedia.com^
 ||static0.exoclick.com^
@@ -135385,7 +135405,6 @@
 ||tinystat.ir^
 ||tinyswans.com^
 ||tinytendency.com^
-||tinyurls.in^
 ||tionkghwvsomc.space^
 ||tiotezbvkfggq.space^
 ||tiozgrrarbzlg.website^
@@ -140772,7 +140791,6 @@
 ||trudgerexcused.com^
 ||trudigo.com^
 ||trudysklate.shop^
-||true-soft.su^
 ||trueanthem.com^
 ||truebackpack.com^
 ||trueconsist.pro^
@@ -143620,6 +143638,7 @@
 ||unostroagesdeel.cc^
 ||unovertkiths.qpon^
 ||unownluluai.cfd^
+||unoworldplay.com^
 ||unpackelasticlens.com^
 ||unpackstaleintended.com^
 ||unpalerfb.cfd^
@@ -145647,7 +145666,6 @@
 ||v700rtlhd.com^
 ||v7lz1r586rh7eur3guthbj.cfd^
 ||v7mf6q1mx.com^
-||v7yp4wts.fourstarcampground.com^
 ||v8.cnzz.com^
 ||v812.lakecountystar.com^
 ||v83766654.goasrv.com^
@@ -147748,6 +147766,7 @@
 ||vortex.data.microsoft.com^
 ||vortex.hulu.com^
 ||vorylvcrvqfkz.online^
+||vorza.top^
 ||vorzeevqtmhwm.site^
 ||vosdgzthzejqr.website^
 ||voselskqvlkxy.online^
@@ -158247,6 +158266,7 @@
 ||ycqurwvvwgjvi.site^
 ||ycreateam.cn^
 ||ycruqyvxvsijm.site^
+||ycrzo5n1vj.com^
 ||ycsdfxnxmcehm.website^
 ||ycsixagtzyhs.com^
 ||ycsshb.cn^
@@ -158380,6 +158400,7 @@
 ||yeinirborvbzc.website^
 ||yejvecidmfuqe.space^
 ||yekavcxlkbejc.online^
+||yektamehr.com^
 ||yektanet.com^
 ||yekyahora.com^
 ||yelahaye.surf^
