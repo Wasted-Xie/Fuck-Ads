@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-13 08:03:54
-! Block rules: 146127
+! Generated: 2026-12-13 23:58:13
+! Block rules: 146132
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 102950
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6015
+!   - easylistchina [w=3] block 6020
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -27023,6 +27023,7 @@
 ||cfphzvdymxipz.online^
 ||cfpisltkhedst.online^
 ||cfpushsdevpw.com^
+||cfq892pkj.com^
 ||cfqrooirsgecg.space^
 ||cfredh.cn^
 ||cfrmnwscdcsfz.online^
@@ -42438,6 +42439,7 @@
 ||ehiakjopnzwcc.online^
 ||ehicdgehflpdct.com^
 ||ehiyxlnuujkps.store^
+||ehkyqsuth.com^
 ||ehmgtreajjlof.site^
 ||ehncfgawzaafw.website^
 ||ehousewife.net^
@@ -49434,6 +49436,7 @@
 ||fsz1.franziskasager.de^
 ||fszelmalzhjn.com^
 ||ft.groc.press^
+||ft114i56v.com^
 ||ft8wc5lywzb9r8.cfd^
 ||ftaysn.meinekette.de^
 ||ftblltrck.com^
@@ -90585,6 +90588,7 @@
 ||p78vz5tcho.com^
 ||p7cloud.net^
 ||p7h1silo3f.app.cainthus.com^
+||p7kgoxrho.com^
 ||p7pw9x11fronifcgn3292r5wc675f7.rest^
 ||p7tycr5jcw42r2pflvo7.cfd^
 ||p7w3bmhmns.com^
@@ -101766,6 +101770,7 @@
 ||rnybul.gismeteo.md^
 ||rnyhid.pepperfry.com^
 ||rnywgmiidmivb.online^
+||rnzmwexic.com^
 ||ro-go.experian.com^
 ||ro-shade.top^
 ||roachesagistorzizzle.qpon^
