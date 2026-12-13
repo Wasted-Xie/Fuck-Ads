@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-12 19:26:14
-! Block rules: 162376
+! Generated: 2026-12-13 08:03:52
+! Block rules: 162375
 ! Whitelist rules: 388
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 102950 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 6012 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 6015 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2533 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2523 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -1073,6 +1073,7 @@
 ||176a7dbbe4.5355b252cf.com^
 ||177o.com^
 ||177tvbxs.com^
+||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
 ||1797wan.com^
@@ -5992,6 +5993,7 @@
 ||a.arbadah.com^
 ||a.aribo.xyz^
 ||a.armystar.com^
+||a.asdwq8.top^
 ||a.aspnet.tech^
 ||a.asvsm.com^
 ||a.audi.fr^
@@ -11373,6 +11375,7 @@
 ||accessoryreflections.com^
 ||accessoutrageousimpetuous.com^
 ||accessplug.com^
+||accesstelematics.com^
 ||accesstrade.net^
 ||accessv.org^
 ||accidentalcrownincredible.com^
@@ -37339,6 +37342,7 @@
 ||corylseculum.qpon^
 ||coryphstoma.com^
 ||coryzarescue.cfd^
+||corzclient.cc^
 ||corzclient.net^
 ||cos1999.top^
 ||cosecant36.com^
@@ -48432,6 +48436,7 @@
 ||e59x4phq3a.com^
 ||e5ce73abf6.com^
 ||e5efd04248.ea5336970a.com^
+||e5er9tfyh.com^
 ||e5obq1v261.www.lurkit.com^
 ||e5vwkiixtzrntv5yiwwq3.cfd^
 ||e608df03d6.com^
@@ -52952,7 +52957,6 @@
 ||executeknowledge.com^
 ||execution-ci360.rai.it^
 ||executivehoroscope.com^
-||executorhub.space^
 ||executors110.net^
 ||executorswith620.net^
 ||exelator.com^
@@ -53607,6 +53611,7 @@
 ||fa5.dn4.it^
 ||fa5hnea2f.com^
 ||fa618f17f4.f3e1df5eea.com^
+||fa736.xyz^
 ||fa7e69f2d7.com^
 ||fa7z99cnam.com^
 ||fa85cadfb0.com^
@@ -59225,7 +59230,6 @@
 ||gestordeconfort.com^
 ||gestpileata.com^
 ||gestrauss.shop^
-||gestroom.it^
 ||gesundheit.go-static.info^
 ||gesupdfknxzae.website^
 ||get-auvorax.cyou^
@@ -92326,7 +92330,6 @@
 ||motherboers.qpon^
 ||motherlyglad.com^
 ||motherlynative.com^
-||mothertouch.ac.zw^
 ||motiflegua.qpon^
 ||motion.kollmorgen.com^
 ||motionarray.net^
@@ -106739,7 +106742,6 @@
 ||pub-5e5552f9629e4e2eadd17bbb2d62cd4a.r2.dev^
 ||pub-6a90252f6d70443d960d6ac029dbd446.r2.dev^
 ||pub-720ec92112d749e2a923776fab99461d.r2.dev^
-||pub-72295f71e45d431995028c79cf261dae.r2.dev^
 ||pub-7e21bf5022574a289ca67b5509e84015.r2.dev^
 ||pub-81f2b77f5bc841c5ae64221394d67f53.r2.dev^
 ||pub-86c95a2c899a422ebe1c96f17984252f.r2.dev^
@@ -106761,7 +106763,6 @@
 ||pub-bfc34934a91a4893817098f73415917a.r2.dev^
 ||pub-c2333fd98ad04e31be785553c40467a4.r2.dev^
 ||pub-c3947f4f3f2947e680cbf4cd2a18055d.r2.dev^
-||pub-c6d653e19fd545129fdfd7d6f8cd8b17.r2.dev^
 ||pub-c9f0444b6f604c8d8f64366bb87d456d.r2.dev^
 ||pub-cdd0dd27ae6a4aee9841d397e0496374.r2.dev^
 ||pub-ce02802067934e0eb072f69bf6427bf6.r2.dev^
@@ -111666,6 +111667,7 @@
 ||repost.us^
 ||repoundbey.qpon^
 ||reppify.actonservice.com^
+||represent27.com^
 ||representationenterprise.com^
 ||representationevaluationdescription.com^
 ||representationhairchain.com^
@@ -119172,7 +119174,6 @@
 ||server.japanbyrivercruise.com^
 ||server.m.pp.cn^
 ||server.megabrain.co^
-||server.miranarts-top.cc^
 ||server.mz30.cn^
 ||server.olliehorn.com^
 ||server.sgtm-legacy.kleinanzeigen.de^
@@ -119572,7 +119573,6 @@
 ||sghbvhktcomrn.online^
 ||sgisncwuxuiij.site^
 ||sgiujfja.com^
-||sgivertise.xyz^
 ||sgjewpnite.com^
 ||sgjobzsseszke.site^
 ||sgldbctiiqnaa.online^
@@ -127808,7 +127808,6 @@
 ||startup-mobile.ap.yandex-net.ru^
 ||startup.mobile.webvisor.com^
 ||startup.oupeng.com^
-||startvsgame.com^
 ||startwebpromo.com^
 ||starvationcalibergrid.com^
 ||starvedesolatesaturday.com^
@@ -130357,6 +130356,7 @@
 ||strawberryryerum.com^
 ||strawburn.com^
 ||strawroute.com^
+||straydogsinmyass.duckdns.org^
 ||strayedcourtly.cfd^
 ||strdmm.cc^
 ||stream-all.com^
@@ -133311,7 +133311,6 @@
 ||taposaupbend.com^
 ||tapoutmusic.com^
 ||tapozzchozi.in^
-||tapped.top^
 ||tappersrotte.com^
 ||tappx.com^
 ||taproot44.com^
@@ -143962,7 +143961,6 @@
 ||updartsstob.cyou^
 ||update-acrobatdc.shop^
 ||update-macosx.com^
-||update-notif.com^
 ||update.123juzi.net^
 ||update.360safe.com^
 ||update.avlyun.sec.miui.com^
@@ -157727,6 +157725,7 @@
 ||xxp4ky6u1ng1tt6.rest^
 ||xxpnnq.sklepmartes.pl^
 ||xxqfcncvtvplm.space^
+||xxrcueex1.com^
 ||xxrvhvgqksptg.online^
 ||xxrxmqryrzeon.site^
 ||xxsdtb.edreams.com^
