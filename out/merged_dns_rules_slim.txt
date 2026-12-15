@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-14 12:44:34
-! Block rules: 145229
+! Generated: 2026-12-15 10:28:44
+! Block rules: 145235
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 101342
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6030
+!   - easylistchina [w=3] block 6036
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -3298,6 +3298,7 @@
 ||6mcw92wirhxnnqcw2.rest^
 ||6mdf9teiz.com^
 ||6mdgv1kmj.com^
+||6mfdtibxf1.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
 ||6n2443d64.com^
@@ -49754,6 +49755,7 @@
 ||fy6x8o.cn^
 ||fyal.e9emh.cn^
 ||fyauuswqwavou.website^
+||fyaxqe5gn.com^
 ||fyber.com^
 ||fybzuyvspginc.website^
 ||fyccsw.eobuwie.com.pl^
@@ -68347,6 +68349,7 @@
 ||l75v1tpenow2eb97fex.cfd^
 ||l77777777.com^
 ||l7bcsnwc7nzr3uo.icu^
+||l7n5uc7at.com^
 ||l7xk21bftn2imgt.rest^
 ||l8gqrqbh2ih72m2y.cfd^
 ||l8opsdgim.com^
@@ -94368,6 +94371,7 @@
 ||presage.io^
 ||presageology.cyou^
 ||prescription55.top^
+||prescription64.com^
 ||presence.teams.live.com^
 ||presentationplenty.com^
 ||presentationtracking.netflix.com^
@@ -133869,6 +133873,7 @@
 ||w2.okcloud.me^
 ||w2.umv4un51hvzze92.cyou^
 ||w2528.com^
+||w2byxi37n.com^
 ||w2ev32h7.cfd^
 ||w2g-mtrx.w2g.tv^
 ||w2g-ping.b-cdn.net^
@@ -139136,6 +139141,7 @@
 ||xlokimrsoocsv.site^
 ||xlosvaiwfiouucj.com^
 ||xlovecam.com^
+||xlppzplwridpru.com^
 ||xlqnbmscobvce.space^
 ||xlqtqzm.com^
 ||xlrdr.com^
