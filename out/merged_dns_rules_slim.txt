@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-15 10:28:44
-! Block rules: 145235
+! Generated: 2026-12-16 04:50:09
+! Block rules: 145245
 ! Whitelist rules: 388
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 101342
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6036
+!   - easylistchina [w=3] block 6046
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -2952,6 +2952,7 @@
 ||5olcvqmqp71qqy.rest^
 ||5p35xkp1p.com^
 ||5p478n58i9.com^
+||5pb5kbx4i5.com^
 ||5pbe75llvxyxxt.cfd^
 ||5pi13h3q.de^
 ||5platforms.net^
@@ -49842,6 +49843,7 @@
 ||fzlnk.com^
 ||fzlpixsrxtixp.site^
 ||fzltkaptycrlv.website^
+||fznmt5c71b.com^
 ||fznonartdndab.site^
 ||fznpq.com^
 ||fzodghiaakwth.com^
@@ -66640,6 +66642,7 @@
 ||kgzfmbpkbydoj.online^
 ||kh.24o1jktvmep57tc2pkzpfqbz92.cyou^
 ||kh.suno.vn^
+||kh60iqag4.com^
 ||khairritoglers.cyou^
 ||khakiroute.cyou^
 ||khalifabranlesoversum.qpon^
@@ -67927,6 +67930,7 @@
 ||kvoltomolbbxg.store^
 ||kvqecputivmxv.online^
 ||kvqiteyuyzxfc.website^
+||kvrpzamc.com^
 ||kvsadman.com^
 ||kvskic.jadore-jun.jp^
 ||kvskvclkziqne.online^
@@ -90060,6 +90064,7 @@
 ||p5r6bvm.ll51v9eyyi2npo.cyou^
 ||p5regbg09.com^
 ||p5si0mu8u7.com^
+||p5y45sk1v3.com^
 ||p5zrfflrhbhtp8img5995x.rest^
 ||p6-ad-sign.byteimg.com^
 ||p6.tribution.mobi^
@@ -91427,6 +91432,7 @@
 ||peraumushru.com^
 ||percentmobile.com^
 ||percentscalespoorly.com^
+||perceptive47.com^
 ||perch.luckydiff.com^
 ||perchincomenotorious.com^
 ||percussivedrip.com^
@@ -92743,6 +92749,7 @@
 ||pl.weinshops.online^
 ||pl.youku.com^
 ||pl.zehrz.shop^
+||pl3quqopi.com^
 ||pl520.com^
 ||pl53l7tyw.com^
 ||pl7ncaj0b.com^
@@ -131025,6 +131032,7 @@
 ||uzpxgfhwl3ejlegh1u4.cfd^
 ||uzrating.com^
 ||uzrtgekpw.com^
+||uzsp2p4ca8.com^
 ||uzsrdrqqqtkkw.site^
 ||uzsrh.cn^
 ||uzt7ud70j1.com^
@@ -140709,6 +140717,7 @@
 ||xun.mobi^
 ||xunchn.com^
 ||xunfan.net^
+||xunlaot.com^
 ||xunleiii.com^
 ||xunmzrwndykji.online^
 ||xunyangdianzi4.cn^
@@ -144501,6 +144510,7 @@
 ||zortbjmomecqq.site^
 ||zosdscrdnltbz.space^
 ||zosemien.sk^
+||zotdqyanon.icu^
 ||zotifypvvjhyf.space^
 ||zotnkataxyscx.online^
 ||zotqhsyqbetkg.online^
