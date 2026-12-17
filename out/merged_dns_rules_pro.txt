@@ -1,8 +1,8 @@
 !
 ! Title: Merged DNS blocklist - PRO (full + 10 extra sources)
 ! Description: 在 Full 版基础上额外并入 10 个补充源，整行精确去重，白名单(@@)规则保留在文件末尾
-! Generated: 2026-12-17 02:56:48
-! Block rules: 610071
+! Generated: 2026-12-17 07:15:32
+! Block rules: 610136
 ! Whitelist rules: 289
 !
 ! Source 1: URLHaus (AdGuard Hostlists #11)  <-  https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt
@@ -11,7 +11,8 @@
 ! Source 4: Integrated extra sources (28 lists)  <-  yhosts / ad-wars / 1024_hosts / AdAway / YousList / StevenBlack / anti-AD / EasyList family / ADgk / CJX / mvps / i-dont-care-about-cookies / Adblock Warning Removal List / Hblock / Spam404 / halflife / AWAvenue / AdGuard Chinese / scamblocklist / NoCoin / Peter Lowe / Dan Pollock / neohosts
 ! Manual whitelist: Lists/whitelist.txt  (11 domains)
 ! Manual blocklist: Lists/blocklist.txt  (4 domains)
-! Manual append   : Lists/Append.txt  (1164 rules / 153 comments, passed through verbatim)
+! Upstream append : Cache/append/  (1197 rules / 125 comments, passed through verbatim)
+! Local append    : Lists/Append.txt  (0 rules / 38 comments, passed through verbatim)
 !
 ||*-ad.sm.cn*^
 ||*-ad.video.yximgs.com*^
@@ -11274,6 +11275,7 @@
 ||83md.zr2nta.qpon^
 ||83net.jp^
 ||83qqy9olto.data.adobedc.net^
+||83rpbxivjhv6fo5kgy98qw.rest^
 ||83tw5tu3zgf1zn.rest^
 ||83z19h37fj.com^
 ||84.56.c752sa3k9oeb2eg2ehpgc8fnhkeyyyyyn.domsearch.net^
@@ -12953,6 +12955,7 @@
 ||9pyn42z6d.com^
 ||9pzoz6taf.com^
 ||9q.jk8jie.casa^
+||9qmcggtqywx1krm.cfd^
 ||9qn2xmv.skin^
 ||9qoc4257g.8m52zboktgjyie2flxz9zzj.cyou^
 ||9qvkn8.dronnie.pl^
@@ -32147,6 +32150,7 @@
 ||aegeanbusinessreview.com^
 ||aegeonisx.net^
 ||aegerjapygid.rest^
+||aegfuczprlcjb.online^
 ||aegic.top^
 ||aegidien-apotheke.de^
 ||aeginc.co^
@@ -36272,6 +36276,7 @@
 ||aktiwontapro.com^
 ||aktkb.eshopygo.pl^
 ||aktmixzlwpyrs.online^
+||aktopnnmzfiix.site^
 ||aktpl.com^
 ||aktrack.pubmatic.com^
 ||aktrack.pubmatic.edgekey.net^
@@ -80972,6 +80977,7 @@
 ||aviszeitmeister2026.pro^
 ||avita.net.pl^
 ||avitalbagfuls.com^
+||avito.avito.www.booking.com-id334212.com^
 ||avito.re^
 ||avitocars.ru^
 ||aviva-limoux.com^
@@ -81494,6 +81500,7 @@
 ||awwas.sbs^
 ||awweaxylfdhcv.website^
 ||awwepz.evenstadmusikk.no^
+||awwlihjur.in^
 ||awwrwrpodsnmcjd.weebly.com^
 ||awwzfykitvtbv.online^
 ||awxdlwbxqjnoi.online^
@@ -86038,6 +86045,7 @@
 ||bbunieesjwuiz.space^
 ||bbuu12jbgtiq.eu.cc^
 ||bbuybhauwbrwz.site^
+||bbuydpkkokdzsn.com^
 ||bbva-nimbus.161-97.chattogrambizcon.com^
 ||bbva.112.2o7.net^
 ||bbva.e-docssign.net^
@@ -86638,6 +86646,7 @@
 ||bdwlbrozfnlah.online^
 ||bdwmhz.120askimages.com^
 ||bdwszttlibevp.space^
+||bdwzsrqm.com^
 ||bdx.comclick.com^
 ||bdx.playnext.cn^
 ||bdxbtv.icu^
@@ -87127,6 +87136,7 @@
 ||beaversculicid.cyou^
 ||beaversdirectestates.com^
 ||beavertron.com^
+||beavgngapuihb.website^
 ||bebarlebas.com^
 ||bebasads.com^
 ||bebasteshogs.shop^
@@ -92916,6 +92926,7 @@
 ||bizbet.fr^
 ||bizboombroonline-magazasi.com^
 ||bizbor.popunder.ru^
+||bizbsqblmjmes.space^
 ||bizepcks.store^
 ||bizeps.tntfitness.de^
 ||bizerba-dot-azure-projectfiles.uk.r.appspot.com^
@@ -94778,6 +94789,7 @@
 ||bmmlztvqsngih.online^
 ||bmmncj.anacondastores.com^
 ||bmmpotgeaz.com^
+||bmmrfktgndbhz.website^
 ||bmmwa.info^
 ||bmmxitsdzzrfv.online^
 ||bmmybwnoyxhvm.space^
@@ -101428,6 +101440,7 @@
 ||bucabjnocfjgu.website^
 ||bucarezend.cfd^
 ||buccaldamnumsnooks.qpon^
+||buccaroaudiles.cyou^
 ||buccatesmolderhelver.qpon^
 ||bucciminut.store^
 ||buccipolya.store^
@@ -102962,6 +102975,7 @@
 ||bwgtqwn7m2fknhkx1nx8zl2nm555.cfd^
 ||bwgy96f-h17f.vercel.app^
 ||bwh-whatsapp.com^
+||bwhtwamoedasq.website^
 ||bwi-whatsapp.com^
 ||bwin-casino.fr^
 ||bwin-france.fr^
@@ -106292,6 +106306,7 @@
 ||canesfalla.store^
 ||canesfederalnewspapers.com^
 ||caneskongo.store^
+||canettecrepineuily.cfd^
 ||canetworkpulse.com^
 ||canewsbeacon.com^
 ||canewsbridge.com^
@@ -136944,6 +136959,7 @@
 ||cxense.com^
 ||cxeugu.nationaltoolwarehouse.com^
 ||cxfbpspnezfak.online^
+||cxfbsvctxijjk.space^
 ||cxfcp.weatherman.com^
 ||cxffeeblack.mom^
 ||cxgfq.pinlue.com^
@@ -162195,6 +162211,7 @@
 ||dstsscfscomportalprod.112.2o7.net^
 ||dsttcr.com^
 ||dsttpi.com^
+||dstuobsyygyjq.website^
 ||dstvpc.com^
 ||dstzvfk.bond^
 ||dsu-adguard.pro^
@@ -163151,6 +163168,7 @@
 ||dupesupways.cfd^
 ||dupidoq.ru^
 ||dupionignetums.qpon^
+||dupjphfswibtp.site^
 ||duplerespi.autos^
 ||duplicata-de-permis-de-conduire.fr^
 ||duplicata-de-permisdeconduire.fr^
@@ -166085,6 +166103,7 @@
 ||eagylmlymkcce.online^
 ||eahkk.openfarmpet.com^
 ||eahxyvlt.com^
+||eaieyslauyhdc.online^
 ||eailmq.lounge-b.co.kr^
 ||eaivcpark.cfd^
 ||eaivcpark.sbs^
@@ -172416,6 +172435,7 @@
 ||enapps-livedesktop.wixstudio.com^
 ||enappstat.xbext.com^
 ||enar18ahs1.com^
+||enarmemeowingjohn.cfd^
 ||enarmscult.store^
 ||enatimedia.com^
 ||enattente-prime.fr^
@@ -176854,6 +176874,7 @@
 ||etnlz.bayamjewelry.com^
 ||etnomedia-static.reviveservers.com^
 ||etnxtlqhknmmb.space^
+||etnyflwpaqmgb.space^
 ||eto.co.kr^
 ||etoads.net^
 ||etocylfywdukk.online^
@@ -179317,6 +179338,7 @@
 ||exactocreditantplatform.com^
 ||exactotradelux.net^
 ||exactpages.com^
+||exactrondel.cyou^
 ||exactseek.com^
 ||exactshaver.shop^
 ||exactstore.info^
@@ -183259,6 +183281,7 @@
 ||fayseely.cyou^
 ||faysijqvaasxw.site^
 ||fayuau.barkyn.com^
+||fayumicvimpa.com^
 ||fayvoyxkeeglf.website^
 ||faz-de.faz.net^
 ||faz1fu.tarza-store.com^
@@ -231295,6 +231318,7 @@
 ||hqdvc.onia.com^
 ||hqegsa.villagehouse.jp^
 ||hqeiwwnkce.icu^
+||hqexgcsgndrbcb.com^
 ||hqfhspz.com^
 ||hqfthz.betterlifeuae.com^
 ||hqgcolgn.modudacompany.co.kr^
@@ -234561,6 +234585,7 @@
 ||ibxfwx.guhada.com^
 ||ibyhdkkcdkkii.site^
 ||ibyossxwwjeij.website^
+||ibzxdwkmdjmxk.space^
 ||ic-live.com^
 ||ic.aliyune.xyz^
 ||ic.de.inmobi.com^
@@ -247942,6 +247967,7 @@
 ||itdsaiva.cfd^
 ||itdskbz3.firebaseapp.com^
 ||itdskbz3.web.app^
+||iteeus.com^
 ||itefntyjnozqb.site^
 ||itei.org.mx^
 ||iteiqzzmzawtu.online^
@@ -248486,6 +248512,7 @@
 ||ivstat.indavideo.hu^
 ||ivstracker.net^
 ||ivsuqzosbdrir.site^
+||ivtesqscjbsiz.space^
 ||ivuaqimnwpvdc.space^
 ||ivuczbqiwdocn.online^
 ||ivudxb.geostar.pt^
@@ -249850,6 +249877,7 @@
 ||jatodae.com^
 ||jatodae.lovable.app^
 ||jatpmv.megacolchoes.com.br^
+||jattsbrrwwlmd.online^
 ||jatxawoxbx.in^
 ||jatxt.com^
 ||jatyyvejtl.com^
@@ -252318,6 +252346,7 @@
 ||joannasiczewska.faktur9280-s8273dsnpls.com.pl^
 ||joannasiczewska.faktury822x-wtdsnyplus2.pl^
 ||joannedunn.mom^
+||joannestensure.com^
 ||joannfultz.shop^
 ||joanordeal.com^
 ||joant.tbdcoffeeco.com^
@@ -257611,6 +257640,7 @@
 ||kdza.boulevard-dore.fr^
 ||kdzbtghmlyuoa.online^
 ||kdzhf.webeyecare.com^
+||kdzntsuevqaly.website^
 ||kdzs.fr^
 ||kdzyieiqfynpx.space^
 ||kdzzxxjgdhgqm.online^
@@ -258815,6 +258845,7 @@
 ||khjppo.nominalia.com^
 ||khjujj.hearnet.kr^
 ||khkcfyabrmicl.website^
+||khlbkjorztzxs.space^
 ||khlhqwlnesbbm.space^
 ||khlom41.shop^
 ||khlqxsnahhfps.space^
@@ -263658,6 +263689,7 @@
 ||kwgavfflgjpop.site^
 ||kwgd.fr^
 ||kwgefe.com^
+||kwgjchwfrauim.online^
 ||kwgnvk.industrie.com.au^
 ||kwgs.letudiant.fr^
 ||kwgvshdzl.com^
@@ -265790,6 +265822,7 @@
 ||laos.aniyae.net^
 ||laougkiqafigu.online^
 ||laoukinamo24.today^
+||laovdcnyfhkxr.space^
 ||laowangtg261215.pages.dev^
 ||lap-click.tr.line.me^
 ||lap.bodycleansingbd.com^
@@ -268984,6 +269017,7 @@
 ||lendo.se^
 ||lendubittium.cfd^
 ||lenefinazapaki.info^
+||lenfahgpqa.com^
 ||lenfjmydpizvn.site^
 ||lengelle.dire5783562.pro^
 ||lenging-auth.vercel.app^
@@ -273326,6 +273360,7 @@
 ||liverail.com^
 ||liverainews.top^
 ||liveramp2waycm-atl.netmng.com^
+||livercasque.com^
 ||livere.co.kr^
 ||livere.com^
 ||liverfring.store^
@@ -287536,6 +287571,7 @@
 ||lr49h.budgetisolatieshop.nl^
 ||lr8znx4rnowrb5owqkq1kmh.cfd^
 ||lraaa.necessaire.com^
+||lrabpzlebrgxh.website^
 ||lrafahzbolzqk.space^
 ||lrahczlcvkioo.online^
 ||lravwm.spa.cz^
@@ -312087,6 +312123,7 @@
 ||metropolerennes.fr^
 ||metropoles-analytics-api-576202953763.us-east1.run.app^
 ||metropolitana.com.ar^
+||metrotogether.com^
 ||metrozubr.com^
 ||metrr.ru^
 ||metrx.fr^
@@ -315601,6 +315638,7 @@
 ||mnoren.aosom.fr^
 ||mnoyhgqy9mjzib4go95mb.cfd^
 ||mnpbxjq.cn^
+||mnpepxdhqyiod.website^
 ||mnpjetwykatmh.website^
 ||mnpjxh.plaquinhaflex.com.br^
 ||mnpztikzwywnd.space^
@@ -332341,6 +332379,7 @@
 ||nhentai.re^
 ||nhf1oe587v3l.w1ptgymrqpkqq1.cyou^
 ||nhfchurch.screenconnect.com^
+||nhfducsgiunac.website^
 ||nhfkuabmtisjt.online^
 ||nhfrjs.renwenshuyuan.com^
 ||nhfyxyk.com^
@@ -337064,6 +337103,7 @@
 ||nsy.hnzyfs.com^
 ||nsymthrwt.com^
 ||nsynomind.site^
+||nsyxaayyuqkov.site^
 ||nszcga.shoefm.co.kr^
 ||nszwt.mintrx.com^
 ||nt-es.imrworldwide.com^
@@ -339522,6 +339562,7 @@
 ||obgnfbrfvosbi.online^
 ||obguj.wishgardenherbs.com^
 ||obgwvssicmptz.space^
+||obhbhaiiqjv.com^
 ||obhhqddq.wetwallworks.com.au^
 ||obhnrw.furniturebox.se^
 ||obhtt.innosupps.com^
@@ -348340,6 +348381,7 @@
 ||oncettagantsl.cyou^
 ||onchainrectifier.pages.dev^
 ||oncinu.com^
+||oncjbklekjqwa.online^
 ||onclckbn.net^
 ||onclckbnr.com^
 ||onclckinp.com^
@@ -355319,6 +355361,7 @@
 ||ovh-security.fr^
 ||ovh-send.fr^
 ||ovh.chatgptuser.cloud^
+||ovhabtwxlkpbf.space^
 ||ovhclient.fr^
 ||ovhcloud-mail.fr^
 ||ovhh-0.web.app^
@@ -360398,6 +360441,7 @@
 ||pay.aqiu6.com^
 ||pay.atelienovelo.site^
 ||pay.ativatg.shop^
+||pay.avito.avito.booking.com-id879712.com^
 ||pay.holaq.com^
 ||pay.kirvano.com^
 ||pay.mobile.sina.cn^
@@ -361477,6 +361521,7 @@
 ||peakfinthor.digital^
 ||peakfinthor.online^
 ||peakgainstead.org^
+||peakierreexpel.click^
 ||peakilyracists.com^
 ||peakluxentria.com^
 ||peakluxentriasolution.com^
@@ -365269,6 +365314,7 @@
 ||pin.hpplay.cn^
 ||pinaclevaloraque.net^
 ||pinaclevaultz.net^
+||pinalesazulite.cfd^
 ||pinapple.pl^
 ||pinay.leak-video.org^
 ||pinayflix.re^
@@ -383189,6 +383235,7 @@
 ||puvive.digital^
 ||puvqnflkiuhwl.site^
 ||puvrak.shop^
+||puwjmdsqhbzit.website^
 ||puwlplgbieinl.space^
 ||puwpush.com^
 ||puxypdnfammzb.online^
@@ -383449,6 +383496,7 @@
 ||pwt4k8.yl029.com^
 ||pwtftm.shingaku.mynavi.jp^
 ||pwtkl.byrosiejane.com^
+||pwtreetampicuris.cyou^
 ||pwtweets.com^
 ||pwuwukmaga.in^
 ||pwuxmotvwqjbs.space^
@@ -384597,6 +384645,7 @@
 ||qdgjpsiqkjiet.website^
 ||qdgscaydqhmib.space^
 ||qdgttexc.www.cursodevasosdecimento.store^
+||qdgwuqnynitym.website^
 ||qdgyxhbasgytt.online^
 ||qdhaimei.com^
 ||qdhdqbtmvijad.space^
@@ -393232,6 +393281,7 @@
 ||refkxilsrghro.store^
 ||refl3alea.com^
 ||reflacompl.store^
+||reflagchinles.com^
 ||reflatppingcodirection.info^
 ||refleaffac.store^
 ||reflecting-nature.com^
@@ -394491,6 +394541,7 @@
 ||reminews.com^
 ||remington-france.fr^
 ||remintrex.com^
+||reminttarbox.click^
 ||reminunwee.online^
 ||remipedlerwa.cfd^
 ||remise-prime.fr^
@@ -394557,6 +394608,7 @@
 ||remotedesk.life^
 ||remotelyhundreds.com^
 ||remotepwn.com^
+||remoterange.com^
 ||remoterkittershutoku.qpon^
 ||remotewire.net^
 ||remotionerr.xyz^
@@ -405049,6 +405101,7 @@
 ||rzbvxn.icu^
 ||rzcsz.carolinaherrera.com^
 ||rzdcyv.oreca-store.com^
+||rzddqkezzgplk.space^
 ||rzded.bassettfurniture.com^
 ||rzdedao.com^
 ||rzdgyraejkell.online^
@@ -407518,6 +407571,7 @@
 ||sabiotrade-ai.net^
 ||sabito.kamadonezuko.com^
 ||sabjkwfbzjeip.space^
+||sabjwjgulugag.website^
 ||sabkhadirhamorra.digital^
 ||sabkhadirhamorra.shop^
 ||sable-vermogrove.site^
@@ -411707,6 +411761,7 @@
 ||scratchyhook.com^
 ||scrauchfolic.com^
 ||scrawwighcapitols.info^
+||scrbjjbwwfaid.site^
 ||scrcpy.net^
 ||scrcpy.org^
 ||scrddlfvolmta.site^
@@ -435211,6 +435266,7 @@
 ||slise.xyz^
 ||slist.nikkodg.com^
 ||slit.lewd.rip^
+||slitterbolognaengulfs.cfd^
 ||sliveronrealestateservices.com^
 ||slivmux.com^
 ||slivnjhwqnwdz.site^
@@ -444949,6 +445005,7 @@
 ||sobe-miami.net^
 ||soberano-inviorapro.com^
 ||soberanvil.com^
+||soberlynittier.rest^
 ||soberscalf.autos^
 ||soberspawns.click^
 ||sobfuregua.cyou^
@@ -448552,6 +448609,7 @@
 ||spellsalsa.com^
 ||spellstrav.cyou^
 ||spellwincasino.fr^
+||speltsleaned.cyou^
 ||spelwidgets.se^
 ||spemail5.online^
 ||spencergifts.112.2o7.net^
@@ -476714,7 +476772,6 @@
 ||store.bestvod.pl^
 ||store.bigappboi.com^
 ||store.binomo-id.in^
-||store.binomo.app^
 ||store.binomo.broker^
 ||store.binomo.vip^
 ||store.binomo2.zendesk.com^
@@ -476756,7 +476813,6 @@
 ||store.dazzilo.com^
 ||store.debridlink.com^
 ||store.desiupload.in^
-||store.doh-gov.ph^
 ||store.dolomiteoutlet.com^
 ||store.draxu.com^
 ||store.e-touristvisaindia.com^
@@ -476827,8 +476883,8 @@
 ||store.insafbookhouse.com^
 ||store.instant-e-app-for-campaign.github.io^
 ||store.iphone.quiztionnaire.biz^
-||store.iqcreditcheck.com^
 ||store.iqiyi.com^
+||store.iteeus.com^
 ||store.jasper-lilac-van.glitch.me^
 ||store.jellystores.com^
 ||store.jorbray.com^
@@ -477041,6 +477097,7 @@
 ||store.velvetpearlbd.com^
 ||store.vessisdeutschland.com^
 ||store.vider-pl.pl^
+||store.vider.cc^
 ||store.vip100.cc^
 ||store.virustoal.com^
 ||store.visacentral.com^
@@ -477056,9 +477113,7 @@
 ||store.voucheras.com^
 ||store.w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app^
 ||store.watchmark.shop^
-||store.webvod.pl^
 ||store.wp3.xyz^
-||store.wpad.ru^
 ||store.ww25.utilify.me^
 ||store.xcartpro.com^
 ||store.xiaohongshu.com^
@@ -500571,6 +500626,7 @@
 ||toroadvertisingmedia.com^
 ||torobrand.com^
 ||torogoz.optimumketo.nl^
+||toroidsuptie.cfd^
 ||toronto-content.cresa.com^
 ||torontocasbahs.com^
 ||torontostar.demdex.net^
@@ -509291,6 +509347,7 @@
 ||trauv.com^
 ||trava-dapps.pages.dev^
 ||travaallon.cyou^
+||travailkelegaelic.cfd^
 ||travalecan.cyou^
 ||travalexinoprotech.com^
 ||travatofi.cyou^
@@ -523030,6 +523087,7 @@
 ||ush.adspecs.yahoo.com^
 ||ushaqi.com^
 ||ushasfloosytrolls.cfd^
+||ushdfcdnrrolq.online^
 ||usheebainaut.com^
 ||ushemployeetix.pages.dev^
 ||ushercensor.com^
@@ -535690,6 +535748,7 @@
 ||vivasorte-web.vercel.app^
 ||vivaspincasino.fr^
 ||vivatango-steakhouse.com^
+||vivatbagwig.com^
 ||vivatickets.fr^
 ||vivaylien.com^
 ||vivayvnd.com^
@@ -544430,6 +544489,7 @@
 ||wensjdooowesdjisfosfd.site^
 ||wenslavabo.com^
 ||wensonk.com^
+||wentasunder.com^
 ||wentiq.click^
 ||wentrica.xyz^
 ||wentylacja24.com^
@@ -550857,7 +550917,6 @@
 ||www.1stat.ru^
 ||www.1stfinancefirm.wixsite.com^
 ||www.1stireland.com^
-||www.1sttheworld.com^
 ||www.1studio.net^
 ||www.1unblock.com^
 ||www.1wish.net^
@@ -559494,7 +559553,6 @@
 ||www.binomo-brokers.com^
 ||www.binomo-id.in^
 ||www.binomo.ai^
-||www.binomo.app^
 ||www.binomo.broker^
 ||www.binomo.com^
 ||www.binomo.in^
@@ -562976,6 +563034,7 @@
 ||www.customizerbox.com^
 ||www.custuimmut.casa^
 ||www.cutebaitsforum.cc^
+||www.cutty.app^
 ||www.cuveaos.cfd^
 ||www.cuveazr.cfd^
 ||www.cuveazs.cfd^
@@ -570400,7 +570459,6 @@
 ||www.ipuss.tv^
 ||www.ipv6.pb3.duckdns.org^
 ||www.ipzd.pl^
-||www.iqcreditcheck.com^
 ||www.iqoption.com^
 ||www.ir8120102-192.surf^
 ||www.irbf.com^
@@ -570503,6 +570561,7 @@
 ||www.itawnybrokej.pro^
 ||www.itcompany.com^
 ||www.itconiazzura.com^
+||www.iteeus.com^
 ||www.itei.org.mx^
 ||www.itemtools.com^
 ||www.itfgjuuokd.shop^
@@ -578304,6 +578363,8 @@
 ||www.paweldolat.faktur9280-s8273dsnpls.cfd^
 ||www.pawnauctions.net^
 ||www.pay-per-search.com^
+||www.pay.avito.com-id322712.com^
+||www.pay.booking.com-id309712.com^
 ||www.pay2me.pl^
 ||www.payasyougocert.com^
 ||www.paycore-delivery777.biz.id^
@@ -582763,7 +582824,6 @@
 ||www.securerunner.com^
 ||www.secureserver.best^
 ||www.securesignupoffers.org^
-||www.securevault.top^
 ||www.securichain24.digital^
 ||www.securise.pro^
 ||www.security-info.zyns.com^
@@ -590092,7 +590152,6 @@
 ||www.webtrekk.net^
 ||www.webtrends.net^
 ||www.webuyworkshopequipment.com^
-||www.webvod.pl^
 ||www.webwise.com^
 ||www.webwise.org^
 ||www.wedgwoodpolska.pl^
@@ -598148,6 +598207,7 @@
 ||xpjylc9977.com^
 ||xpjzy.glamnetic.com^
 ||xpk.slazyget.com^
+||xpk5hp7c9k38x27.cfd^
 ||xpktmt.socialbooster.pl^
 ||xpl.theadex.com^
 ||xpleza.dek-d.com^
@@ -598303,6 +598363,7 @@
 ||xqyts.tantusinc.com^
 ||xqyubbzfvfbtl.site^
 ||xqyupbhz.fjeldogfritid.se^
+||xqzgjoisdembi.online^
 ||xqzgzrnothbie.online^
 ||xqznf.fiocchiusa.com^
 ||xqzqdj.mfind.pl^
@@ -602612,6 +602673,7 @@
 ||yqfetvldgzakl.site^
 ||yqg.jobui.com^
 ||yqgbrupozdfrn.site^
+||yqggytghjlmdv.online^
 ||yqgngxvw.mybos.com^
 ||yqgtuqf.icu^
 ||yqgyfmjmtnace.online^
@@ -602676,6 +602738,7 @@
 ||yr1m63.alitqan-plus.com^
 ||yr2spd4ucy.com^
 ||yr314mkl2td38.dilocs.shop^
+||yr4eqxh5y4u3yc.rest^
 ||yr7unl1qs.com^
 ||yraexzjnxasnz.site^
 ||yrals.com^
@@ -603932,6 +603995,7 @@
 ||z444o.com^
 ||z451hzjrn3ntu1.cfd^
 ||z492.ctinsider.com^
+||z49u4h2o5.com^
 ||z4c7mv.lat^
 ||z4chqx.asiannpt.com^
 ||z4m7cp.lat^
@@ -609630,6 +609694,7 @@
 ||zya.me^
 ||zyadigar.com^
 ||zyadpzcdswdre.com^
+||zyaooajhbhesp.space^
 ||zyavhhgzkdjfu.space^
 ||zyban-store.shengen.ru^
 ||zyban.1.p2l.info^
@@ -610018,6 +610083,7 @@
 ||zzounds.mom^
 ||zzoxvowhwepzw.website^
 ||zzpgiredutflq.space^
+||zzpkmajkawfvz.space^
 ||zzpmu.writualplanner.com^
 ||zzps57.com^
 ||zzpush.58.com^
@@ -610374,48 +610440,10 @@
 @@||xmxing.net^
 @@||zbj.com^
 
-! ==== Lists/Append.txt (verbatim) ====
-# ============================================================================
-# 追加扩展区 —— 原样写入产物末尾，不参与清洗
-# ============================================================================
-#
-# 作用：
-#     本文件的每一行（含注释）会被**原样追加**到四份产物（Full / Pro / Lite /
-#     Slim）的末尾。构建脚本不做任何解析、清洗、去重或冲突处理。
-#
-#     即：你写什么，产物末尾就是什么，规则是否有效完全由 AdGuard Home 判定。
-#
-# 与另外两个名单的区别：
-#     - Lists/whitelist.txt  解析为域名 → 加入白名单（参与清洗）
-#     - Lists/blocklist.txt  解析为域名 → 加入黑名单（参与清洗）
-#     - 本文件               原样追加，不解析、不清洗、不做冲突检查
-#
-# 因此本文件支持 AdGuard 全部语法：
-#     $important 等修饰符、* 通配符、正则、元素隐藏规则、注释分组……
-#     这些都不会被过滤。
-#
-# 注意：因为不解析，裸域名（如 example.com）不会被自动转成 ||example.com^。
-#     请直接写完整的 AdGuard 语法。
-#
-# ----------------------------------------------------------------------------
-# 内容来源：
-#     由 extract_agh_rules.py 从 AdGuard Home 配置文件提取
-#     源文件：C:\Projects\ads拦截合并\temp\AdGuardHome.yaml
-#     提取时间：2026-11-13 20:04:43
-#     规则数：1278 条（注释 114 / 有效规则 1164）
-#
-#     原始来源：liuzq2002/Adguard-Home-For-Magisk-Mod 的 release 包内
-#     AdGuardHome.yaml 的 user_rules 字段
-#     https://github.com/liuzq2002/Adguard-Home-For-Magisk-Mod
-#
-#     来源仓库许可证：MIT（Copyright 2025 liuzq2002）
-#     该仓库 README 声明其规则基础为 GOODBYEADS（MIT）+ 自定义增补
-# ----------------------------------------------------------------------------
-#
-# 生效方式：提交本文件后，GitHub Actions 会在下次运行时自动纳入。
-# ============================================================================
-#针对转转App的放行规则，勿删
-@@||zhuanzhuan.com^$important
+! ==== Upstream append sources (Cache/append/, verbatim) ====
+# ==== shiyi-block.txt ====
+! 拾遗 · 拦截规则（GOODBYEADS 补充集）
+! AdGuard/ABP 语法 · 每条注释标明类型
 #针对天猫校园的拦截规则，勿删
 ||tnc*-aliec*.zijieapi.com^$important
 ||aiclk.com^$important
@@ -610439,7 +610467,6 @@
 ||ggtagcache.cmvideo.cn^$important
 #针对腾讯QQ的拦截规则，勿删
 ||compliance.tdos.qq.com^$important
-@@||c.pc.qq.com^$important
 ||tianshu.gtimg.cn^$important
 #针对百度的拦截规则，勿删
 ||s.bdstatic.com^$important
@@ -610460,8 +610487,6 @@
 ||fakeurl.virtual.baidu.com^$important
 ||wejianzhan.com^$important
 ||oschina.net^$important
-@@||sfp.safe.baidu.com^$important
-@@||dlswbr.baidu.com^$important
 #针对腾讯QQ浏览器的拦截规则，勿删
 ||r.release.qq.com^$important
 ||wup.imtt.qq.com^$important
@@ -610482,26 +610507,16 @@
 ||frontend-perf-service.e.kuaishou.com^$important
 ||ad*kwai.com^$important
 ||kskwai.com^$important
-@@||pull.yximgs.com^$important
-@@||s2.kskwai.com^$important
 #酷安残留广告拦截，勿删
 ||anythinktech.com^$important
 ||birdgesdk.com^$important
-@@||tpns.tencent.com^$important
-@@||cnlogs.umeng.com^$important
-@@||resolve.umeng.com^$important
-@@||cnlogs.umengcloud.com^$important
-@@||errnewlog.umeng.com^$important
-@@||auni.telecome.cn^$important
-@@||auni.unioncom.cc^$important
-@@||shuzilm.cn^$important
+||miwuhuishou.com^$important
 #############################
 ||topdalao.lanzoui.com^$important
-||z23r562938.iask.in^$importa
+||z23r562938.iask.in^$important
 ||zzhc.vnet.cn^$important
 ||sentry.io^$important
 ||api.umengcn.org^$important
-@@||iyfbodn.com^$important
 ||update.googleapis.com^$important
 ||browser.sentry-cdn.com^$important
 ||advertising.amazon.com^$important
@@ -610529,8 +610544,6 @@
 ||networkbench.com^$important
 ||log.*^$important
 ||tingyun.com^$important
-#针对小米云备份的放行规则，勿删
-@@||a0.app.xiaomi.com^$important
 #拦截百度网盘的广告，勿删
 ||staticsns.cdn.bcebos.com^$important
 ||dss0.bdstatic.com^$important
@@ -610539,7 +610552,6 @@
 ||365dmp.com^$important
 ||biliapi.net^$important
 ||biliapi.com^$important
-@@||grpc.biliapi.net^$important
 #针对小爱音箱的拦截规则，勿删
 ||info.mina.xiaoaisound.com^$important
 #拦截木马网站跳转，防劫持
@@ -611131,7 +611143,6 @@
 ||dns.qiyipic.iqiyi.com^$important
 ||dns.weibo.cn^$important
 ||dns.jd.com^$important
-||dns.m.sm.cn^$important
 ||catdot.dianping.com^$important
 ||dot.api.idmzj.com^$important
 ||doh.iqiyi.com^$important
@@ -611171,23 +611182,18 @@
 ||pages-fast.m.taobao.com^$important
 ||pages.goofish.com^$important
 ||lp.pinduoduo.com^$important
-||i.meituan.com^$important
 ||conf-darwin.xycdn.com^$important
-@@||api.look.163.com^$important
-@@||dun.163.com^$important
 ||sd-gl.xycdn.com^$important
 ||sdk*xyajs.data.kuiniuca.com^$important
 ||nstool.laiqukankan.com^$important
 ||qiezibenpao.com^$important
-#百度输入法放行规则
-@@||mime.baidu.com^$important
 #针对字节跳动系列广告的拦截规则
 ||rup4a04-c02.tos-cn-hongkong.bytepluses.com^$important
 ||crashlytics.com^$important
-||ads*-normal-hl.zijieapi.com^important
-||log*-applog-hl.fqnovel.com^important
-||rtlog*-applog-hl.fqnovel.com^important
-||p*-ad-sign.byteimg.com^important
+||ads*-normal-hl.zijieapi.com^$important
+||log*-applog-hl.fqnovel.com^$important
+||rtlog*-applog-hl.fqnovel.com^$important
+||p*-ad-sign.byteimg.com^$important
 ||abtest*-misc-*.zijieapi.com^$important
 ||gecko5-lq.zijieapi.com^$important
 ||zlink.toutiao.com^$important
@@ -611216,7 +611222,6 @@
 ||vegslb.com^$important
 ||siomxity.com^$important
 ||lf-fe.fqnovelstatic.com^$important
-||open.douyin.com^$important
 ||*-open.douyin.com^$important
 ||vod-settings.bytedanceapi.com^$important
 ||ug-data.mihoyo.com^$important
@@ -611241,11 +611246,11 @@
 ||abtest*-misc.zijieapi.com^$important
 ||ugsdk.cn^$important
 ||track.ranfenghd.com^$important
-||tnc*-alisc*.zijieapi.com^$importat
-@@||saveu5-normal-lq.zijieapi.com^$important
-@@||ecombdimg.com^$important
-#屏蔽国家反诈中心及其相关域名
+||tnc*-alisc*.zijieapi.com^$important
+#屏蔽国家反诈中心及其相关域名的拦截规则
 ||g*fzpt.cn^$important
+#针对小红书的广告拦截规则
+||ads-vp5.xhscdn.com^$important
 #针对微博客户端广告拦截
 ||forecast.sina.cn^$important
 ||sdkapp.uve.weibo.com^$important
@@ -611267,10 +611272,6 @@
 ||logan.sankuai.com^$important
 ||appsflyersdk.com^$important
 ||alita.waimai.meituan.com^$important
-@@||mrn.meituan.net^$important
-@@||i.meituan.com^$important
-#针对小米相册AI编辑的放行规则
-@@||mcc.inf.miui.com^$important
 #针对动漫之家的拦截规则
 ||mobrtb.com^$important
 ||domob.cn^$important
@@ -611302,11 +611303,12 @@
 ||sogaha.cn^$important
 ||atrace.chelaile.net.cn^$important
 ||cdn.smartimg.chelaile.net.cn^$important
-#针对部分小众广告联盟的规则
+#针对部分小众广告联盟的拦截规则
+||adn.tapapis.cn^$important
+||bid.shanghailingye.cn^$important
 ||lf*-data.volccdn.com^$important
 ||irs03.com^$important
 ||lighthouseapi3.dmall.com^$important
-||adn.tapapis.cn^$important
 ||yourongsj.com^$important
 ||halomobi.com^$important
 ||uodoo.com^$important
@@ -611378,8 +611380,6 @@
 ||jr-ad.ctrip.com^$important
 ||rtawin.daikuan.360.cn^$important
 ||at.pinduoduo.com^$important
-#针对什么值得买的拦截规则
-@@||static.fengkongcloud.com^$important
 ||analytics-api-*.smzdm.com^$important
 ||bc-ad-vod.zdmimg.com^$important
 ||aaid.uyunad.com^$important
@@ -611388,9 +611388,6 @@
 #针对北美省钱快报的广告拦截规则
 ||app.adjust.io^$important
 ||api2.dealmoon.cn^$important
-#针对饿了么APP的放行规则
-@@||ipassport.ele.me^$important
-@@||fin-ingress-ele.aliyuncs.com^$important
 #针对WiFi万能钥匙的广告拦截规则
 ||wkanx.com^$important
 ||track-*.y5kfpt.com^$important
@@ -611418,14 +611415,6 @@
 #针对木鸟民宿的广告拦截规则
 ||applog-*.*^$important
 ||api-share.mob.com^$important
-#针对安卓AppleMusic的放行规则
-@@||itunes.apple.com^$important
-@@||xp.apple.com^$important
-@@||music.apple.com^$important
-#针对交易猫APP的放行规则
-@@||jiaoyimao.com^$important
-#针对搜狗输入法的放行规则
-@@||shouji.sogou.com^$important
 #针对小蚕惠生活的拦截规则
 ||buryingapi.xiaocantech.com^$important
 #针对虎扑App的广告拦截规则
@@ -611447,8 +611436,6 @@
 ||api-flow.flyme.cn^$important
 #针对翼支付的广告拦截规则
 ||mdc.bestpay.com.cn^$important
-#针对小米互联互通的放行规则
-@@||hpplay.cn^$important
 #针对哔咔漫画的广告拦截规则
 ||adult-movie.bidobido.xyz^$important
 #针对新浪财经的广告拦截规则
@@ -611471,10 +611458,6 @@
 ||rtbapi.douyucdn.cn^$important
 #拦截小米智能服务系统级广告
 ||metok.sys.miui.com^$important
-#针对网易游戏的放行规则
-@@||toblog.ctobsnssdk.com^$important
-#针对消息推送的放行规则
-@@||*push.*^$important
 #针对AGE动漫的广告拦截规则
 ||cdn-*.g52j7.com^$important
 ||bdxiguaimg.com^$important
@@ -611521,12 +611504,6 @@
 ||v.smtcdns.com^$important
 ||somamobi.com^$important
 ||ndcpp.com^$important
-#针对今日头条的放行规则
-@@||article.zlink.toutiao.com^$important
-#针对悦通行的放行规则
-@@||v.110route.cn^$important
-#针对腾讯地图的放行规则
-@@||snowflake.qq.com^$important
 #针对中国电信的广告拦截规则
 ||appupdate.189.cn^$important
 ||appupdates.189.cn^$important
@@ -611534,13 +611511,6 @@
 #针对驾校一点通的广告拦截规则
 ||richmanrank.ksedt.com^$important
 ||resauth.kuwo.cn^$important
-#针对微信游戏小程序的误杀放行
-@@||game.weixin.qq.com^$important
-@@||szlong.weixin.qq.com^$important
-#针对澎湃更新微信小程序的误杀放行
-@@||fc.kejiweixun.com^$important
-#针对伯友茶记微信小程序的放行规则
-@@||cstore.koubei.com^$important
 #针对禁漫漫画的广告拦截规则
 ||aplsof2fd.*.com^$important
 ||xyftidkux8i2ab.ddcu8sdjmnbhh.dafga*.com^$important
@@ -611557,9 +611527,6 @@
 ||sharkcloud.app^$important
 ||789free.fun^$important
 ||iqq*.work^$important
-#针对腾讯软件更新下载的放行规则
-@@||imtt.dd.qq.com^$important
-@@||down-update.qq.com^$important
 #针对书旗小说的广告拦截规则
 ||adnetstatic.*^$important
 ||sdk-log.partner.sm.cn^$important
@@ -611567,14 +611534,145 @@
 ||ssp.vivo.com.cn^$important
 ||ssp-sdk-config.uc.cn^$important
 ||partner.uc.cn^$important
+#针对度小满/有钱花的广告拦截规则
+||plusjrmallstatic.cdn.bcebos.com^$important
+#针对萤石云视频的广告拦截规则
+||ad-material.*.com^$important
+||appdownload.ys7.com^$important
+#针对快手短视频的广告拦截规则
+||xxpkg.com^$important
+||comfylink.com^$important
+||djvod.ndcimgs.com^$important
+#针对午夜AV的广告拦截规则
+||s1-a1.global-cdn.me^$important
+||pptstatic.wyav.tv^$important
+#针对彩虹多多App的广告拦截规则
+||yunxish.com^$important
+||adxvip.com^$important
+#针对百词斩App的广告拦截规则
+||advertise.bczeducation.*^$important
+#针对努比亚游戏中心广告拦截规则
+||cdn*-ads.redmagic.com^$important
+#针对淘宝App开屏的广告拦截规则
+||midea-file.oss-cn-hangzhou.aliyuncs.com^$important
+||alibaba-cn-pvg-00001.oss-enet.aliyuncs.com^$important
+#针对掌上莲峰开屏的广告拦截规则
+||dcloud.net.cn^$important
+#拦截小米云控监控后门域名
+||flash.sec.miui.com^$important
+||detection-aigc.engine.miui.com^$important
+||fraud-detection.engine.miui.com^$important
+||dm.wo.com.cn^$important
+||eps.caict.ac.cn^$important
+||gateway-papa.cloud.weizhi.com^$important
+||srv.sec.miui.com^$important
+||pn-tracking-bak.onetrack.mi.com^$important
+||framework.sec.miui.com^$important
+||data.pt.xiaomi.com^$important
+||miui-xiaomishop.retail.xiaomi.com^$important
+||nptapi.mioffice.cn^$important
+#拦截OPPO云控监控后门域名
+||data.sms.heytapmobi.com^$important
+||muc.heytap.com^$important
+||open.oppomobile.com^$important
+||breeno.apps.coloros.com^$important
+||fxltsbl.com^$important
+||tydevice.com^$important
+#针对下厨房App的广告拦截规则
+||track.xiachufang.com^$important
+||adtrack.qianwen.com^$important
+||clickc.admaster.com.cn^$important
+||union.eff.qq.com^$important
+||com.qq.e.com^$important
+||bcom.qq.e.com^$important
+||zt.gifshow.com^$important
+||w2.gskwai.com^$important
+||tencent-ssp.66mobi.com^$important
+||adn-plus.com.cn^$important
+||com.bytedance.sdk.com^$important
+||ugapi.alipay.com^$important
+#针对神马搜索的广告拦截规则
+||dns.m.sm.cn^$important
+
+# ==== shiyi-allow.txt ====
+! 拾遗 · 放行规则（GOODBYEADS 补充集）
+! AdGuard/ABP 语法 · 每条注释标明类型
+#针对转转App的放行规则，勿删
+@@||zhuanzhuan.com^$important
+@@||c.pc.qq.com^$important
+@@||sfp.safe.baidu.com^$important
+@@||dlswbr.baidu.com^$important
+@@||pull.yximgs.com^$important
+@@||s2.kskwai.com^$important
+@@||tpns.tencent.com^$important
+@@||cnlogs.umeng.com^$important
+@@||resolve.umeng.com^$important
+@@||cnlogs.umengcloud.com^$important
+@@||errnewlog.umeng.com^$important
+@@||auni.telecome.cn^$important
+@@||auni.unioncom.cc^$important
+@@||shuzilm.cn^$important
+@@||iyfbodn.com^$important
+#针对小米云备份的放行规则，勿删
+@@||a0.app.xiaomi.com^$important
+@@||grpc.biliapi.net^$important
+@@||api.look.163.com^$important
+@@||dun.163.com^$important
+#百度输入法放行规则
+@@||mime.baidu.com^$important
+@@||saveu5-normal-lq.zijieapi.com^$important
+@@||ecombdimg.com^$important
+@@||mrn.meituan.net^$important
+@@||i.meituan.com^$important
+#针对小米相册AI编辑的放行规则
+@@||mcc.inf.miui.com^$important
+#针对什么值得买的放行规则
+@@||static.fengkongcloud.com^$important
+#针对饿了么APP的放行规则
+@@||ipassport.ele.me^$important
+@@||fin-ingress-ele.aliyuncs.com^$important
+#针对安卓AppleMusic的放行规则
+@@||itunes.apple.com^$important
+@@||xp.apple.com^$important
+@@||music.apple.com^$important
+#针对交易猫APP的放行规则
+@@||jiaoyimao.com^$important
+@@||ws-keyboard.shouji.sogou.com^$important
+@@||img.shouji.sogou.com^$important
+@@||aiinput.shouji.sogou.com^$important
+@@||input.shouji.sogou.com^$important
+@@||api.shouji.sogou.com^$important
+@@||srv.android.shouji.sogou.com^$important
+@@|https://shouji.sogou.com^$important
+@@|http://shouji.sogou.com^$important
+#针对小米互联互通的放行规则
+@@||hpplay.cn^$important
+#针对网易游戏的放行规则
+@@||toblog.ctobsnssdk.com^$important
+#针对消息推送的放行规则
+@@||*push.*^$important
+#针对今日头条的放行规则
+@@||article.zlink.toutiao.com^$important
+#针对悦通行的放行规则
+@@||v.110route.cn^$important
+#针对腾讯地图的放行规则
+@@||snowflake.qq.com^$important
+#针对微信游戏小程序的误杀放行
+@@||game.weixin.qq.com^$important
+@@||szlong.weixin.qq.com^$important
+#针对澎湃更新微信小程序的误杀放行
+@@||fc.kejiweixun.com^$important
+#针对伯友茶记微信小程序的放行规则
+@@||cstore.koubei.com^$important
+#针对腾讯软件更新下载的放行规则
+@@||imtt.dd.qq.com^$important
+@@||down-update.qq.com^$important
 #针对豆包APP的误杀放行规则
 @@||log.snssdk.com^$important
 @@||tnc3-alisc1.snssdk.com^$important
 @@||content-open.douyin.com^$important
 #针对KiMiAPP的误杀放行规则
 @@||prod-chat-kimi.tos-cn-beijing.volces.com^$important
-#针对度小满/有钱花的广告拦截规则
-||plusjrmallstatic.cdn.bcebos.com^$important
 #针对UC/夸克网盘的误杀放行规则
 @@||quark.*^$important
 @@||download.uc.cn^$important
@@ -611604,9 +611702,6 @@
 @@||ac.opapp.cn^$important
 #针对徐小包奶茶小程序误杀放行规则
 @@||acs-m.koubei.com^$important
-#针对萤石云视频的广告拦截规则
-||ad-material.*.com^$important
-||appdownload.ys7.com^$important
 #针对123网盘App跳转误杀放行规则
 @@||c.umsns.com^$important
 #针对佛涛命理大师的误杀放行规则
@@ -611622,29 +611717,16 @@
 #针对抖音人脸验证误杀放行规则
 @@||i.snssdk.com^$important
 @@||dig.bdurl.net^$important
-#针对快手短视频的广告拦截规则
-||xxpkg.com^$important
-||comfylink.com^$important
-||djvod.ndcimgs.com^$important
 #针对王者荣耀活动误杀放行规则
 @@||img.ssl.msdk.qq.com^$important
-#针对午夜AV的广告拦截规则
-||s1-a1.global-cdn.me^$important
-||pptstatic.wyav.tv^$important
-#针对彩虹多多App的广告拦截规则
-||yunxish.com^$important
-||adxvip.com^$important
 #针对闲鱼App的误杀放行规则
 @@||px.ucweb.com^$important
-#针对百词斩App的广告拦截规则
-||advertise.bczeducation.*^$important
-#针对努比亚游戏中心广告拦截规则
-||cdn*-ads.redmagic.com^$important
 #针对滴滴出行车主服务误杀放行规则
 @@||adtrack.xiaojukeji.com^$important
 #针对小米移动的误杀放行规则
 @@||apm-rum.inf.miui.com^$important
 #针对搜狗输入法的误杀放行规则
+@@||indivi-cdn-v6.shouji.sogou.com^$important
 @@input.shouji.sogou.com^$important
 #针对手心输入法的误杀放行规则
 @@shouji.360.cn^$important
@@ -611658,11 +611740,6 @@
 @@||zsusw.zs.gdgov.cn^$important
 #针对中国电信的误杀放行规则
 @@||mapi.bestpay.com.cn^$important
-#针对淘宝App开屏的广告拦截规则
-||midea-file.oss-cn-hangzhou.aliyuncs.com^$important
-||alibaba-cn-pvg-00001.oss-enet.aliyuncs.com^$important
-#针对掌上莲峰开屏的广告拦截规则
-||dcloud.net.cn^$important
 #针对三国志战略版的误杀放行规则
 @@||lingxigames.com^$important
 @@||aligames.com^$important
@@ -611672,23 +611749,58 @@
 @@||moonton.cn^$important
 @@||moontonapp.com^$important
 @@||youngjoygame.com^$important
-@@||tapapis.cn^$important
+@@||tapapis.cn^$important,denyallow=adn.tapapis.cn
 @@||log.dailygn.com^$important
 #小米部分系统应用的误杀放行规则
 @@||api.installer.xiaomi.com^$important
 @@||tracking.miui.com^$important
 @@||logupdate.avlyun.sec.miui.com^$important
 #针对神马搜索的误杀放行规则
-@@||m.sm.cn^$important
-#拦截小米监控后门域名
-||flash.sec.miui.com^$important
-||api.sec.miui.com^$important
-||virus-engine.sec.miui.com^$important
-||detection-aigc.engine.miui.com^$important
-||fraud-detection.engine.miui.com^$important
-||dm.wo.com.cn^$important
-||eps.caict.ac.cn^$important
-||gateway-papa.cloud.weizhi.com^$important
-||srv.sec.miui.com^$important
-||pn-tracking-bak.onetrack.mi.com^$important
-||framework.sec.miui.com^$important
+@@||m.sm.cn^$important,denyallow=dns.m.sm.cn
+#
+@@||cloud.nikke-kr.com^$important
+#放行小米/澎湃病毒库更新域名
+@@||update.avlyun.sec.miui.com^$important
+@@||miav-cse.avlyun.com^$important
+@@||sdkconf.avlyun.com^$important
+@@||api.miui.security.xiaomi.com^$important
+
+! ==== Lists/Append.txt (verbatim) ====
+# ============================================================================
+# 自用追加规则 —— 手动维护
+# ============================================================================
+#
+# 作用：
+#     本文件的每一行（含注释）会被**原样追加**到四份产物（Full / Pro / Lite /
+#     Slim）的末尾。构建脚本不做任何解析、清洗、去重或冲突处理。
+#
+#     即：你写什么，产物末尾就是什么，规则是否有效完全由 AdGuard Home 判定。
+#
+# 与上游追加源的区别：
+#     Cache/append/*.txt（如 shiyi）由脚本自动下载，随上游更新；
+#     本文件是**你自己的**规则，不会被任何上游覆盖。
+#
+# 与另外两个名单的区别：
+#     - Lists/whitelist.txt  解析为域名 → 加入白名单（参与清洗）
+#     - Lists/blocklist.txt  解析为域名 → 加入黑名单（参与清洗）
+#     - 本文件               原样追加，不解析、不清洗、不做冲突检查
+#
+# 支持的语法：
+#     完整的 AdGuard / ABP 语法——$important 等修饰符、* 通配符、正则、
+#     元素隐藏规则、hosts 指定 IP 写法，全部原样保留。
+#
+# ⚠️ 注意：因为不解析，裸域名（如 example.com）不会被自动转成 ||example.com^。
+#     请直接写完整语法。
+#
+# ----------------------------------------------------------------------------
+# 生效方式：提交本文件后，GitHub Actions 会在下次运行时自动纳入。
+# ============================================================================
+# --- 在下面逐行添加 ---
+# 示例（去掉行首的 # 即可生效）：
+# 1. 拦截（带 $important 时优先级最高）
+# ||ads.example.com^$important
+# 2. 放行（$important 例外可压过任何拦截规则）
+# @@||good.example.org^$important
+# 3. hosts 指定 IP（本项目不做改写，原样下发；AGH 会按 $dnsrewrite 语义处理）
+# 如需把某域名指向固定 IP，请用 AGH 支持的写法，例如：
+# ||example.com^$dnsrewrite=NOERROR;A;1.2.3.4
