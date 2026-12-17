@@ -26,6 +26,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RAW_DIR = os.path.join(BASE_DIR, "Cache", "raw")
 EXTRA_DIR = os.path.join(BASE_DIR, "Cache", "sources")
 PRO_EXTRA_DIR = os.path.join(BASE_DIR, "Cache", "sources_pro")
+APPEND_DIR = os.path.join(BASE_DIR, "Cache", "append")
 
 UA = "Mozilla/5.0 (compatible; fuck-ads-updater/1.0)"
 TIMEOUT = 45
@@ -97,6 +98,17 @@ PRO_EXTRA_SOURCES = (
 LITE_SOURCES = (
     ("adblockdnslite.txt",
      "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt"),
+)
+
+# 追加源（append/）：原样追加到四份产物末尾，不做任何清洗。
+# shiyi 是 GOODBYEADS 的补充集（只收录上游没有的条目与误杀修复），
+# 分 block / allow 两个文件，均为 AdGuard 语法且拦截规则统一带 $important。
+# 按文件名排序后依次追加，所以 block 在前、allow 在后。
+APPEND_SOURCES = (
+    ("shiyi-block.txt",
+     "https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt"),
+    ("shiyi-allow.txt",
+     "https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt"),
 )
 
 
@@ -178,11 +190,13 @@ def main():
     os.makedirs(RAW_DIR, exist_ok=True)
     os.makedirs(EXTRA_DIR, exist_ok=True)
     os.makedirs(PRO_EXTRA_DIR, exist_ok=True)
+    os.makedirs(APPEND_DIR, exist_ok=True)
 
     # 清理各目录中的残留源，避免历史缓存影响本次构建
     prune_stale(RAW_DIR, {n for n, _ in PRIMARY_SOURCES} | {n for n, _ in LITE_SOURCES})
     prune_stale(EXTRA_DIR, {n for n, _ in EXTRA_SOURCES})
     prune_stale(PRO_EXTRA_DIR, {n for n, _ in PRO_EXTRA_SOURCES})
+    prune_stale(APPEND_DIR, {n for n, _ in APPEND_SOURCES})
 
     stats = {"updated": 0, "cached": 0, "missing": 0}
     critical_missing = []
@@ -210,6 +224,11 @@ def main():
     print("==== lite sources (raw/) ====")
     for name, url in LITE_SOURCES:
         result = fetch_one(name, with_mirrors(url), RAW_DIR, critical=False)
+        stats[result] += 1
+
+    print("==== append sources (append/) ====")
+    for name, url in APPEND_SOURCES:
+        result = fetch_one(name, with_mirrors(url), APPEND_DIR, critical=False)
         stats[result] += 1
 
     print("==== fetch summary ====")

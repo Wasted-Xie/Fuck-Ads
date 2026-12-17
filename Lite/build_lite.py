@@ -38,7 +38,8 @@ OUT_FILE = os.path.join(OUT_DIR, "merged_dns_rules_lite.txt")
 sys.path.insert(0, ROOT_DIR)
 import integrate_sources as integ                                # noqa: E402
 from integrate_sources import (                                   # noqa: E402
-    BLOCKLIST_FILE, APPEND_FILE, load_manual_list, load_verbatim_rules,
+    BLOCKLIST_FILE, APPEND_FILE, APPEND_SRC_DIR,
+    load_manual_list, load_verbatim_rules, load_append_sources,
     rule_domain, whitelist_rule,
 )
 
@@ -147,8 +148,12 @@ def main():
     for d in manual_blocks:
         candidates[d] = 0
 
-    # Append.txt 原文透传（全部行，含注释与带修饰符的规则）
-    append_vlines, append_nrules, append_ncomments = load_verbatim_rules(APPEND_FILE)
+    # 追加段原文透传（全部行，含注释与带修饰符的规则）：
+    #   1. 上游追加源 Cache/append/*.txt（如 shiyi），随上游自动更新
+    #   2. 自用规则 Lists/Append.txt，手动维护
+    append_vlines, append_nrules, append_ncomments, append_per_file = \
+        load_append_sources(APPEND_SRC_DIR)
+    local_vlines, local_nrules, local_ncomments = load_verbatim_rules(APPEND_FILE)
 
     # ---- 规模控制 ----
     truncated = 0
@@ -186,11 +191,14 @@ def main():
         # $important 例外 > $important 拦截 > 普通例外 > 普通拦截）。
         body += [whitelist_rule(d) for d in sorted_allows]
 
-    # Append.txt 原样透传（含注释分组、$ 修饰符与 * 通配符）
+    # 追加段原样透传（含注释分组、$ 修饰符与 * 通配符）
     append_section = []
     if append_vlines:
-        append_section = ["", "! ==== Lists/Append.txt (verbatim) ===="]
+        append_section = ["", "! ==== Upstream append sources (Cache/append/, verbatim) ===="]
         append_section += append_vlines
+    if local_vlines:
+        append_section += ["", "! ==== Lists/Append.txt (verbatim) ===="]
+        append_section += local_vlines
 
     new_text = "\n".join(header + body + append_section) + "\n"
 

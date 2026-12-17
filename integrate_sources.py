@@ -42,6 +42,9 @@ BLOCKLIST_FILE = os.path.join(LISTS_DIR, "blocklist.txt")
 # 原名 mixed.txt，2026-10-25 更名，语义上更贴近它的实际作用。
 APPEND_FILE = os.path.join(LISTS_DIR, "Append.txt")
 
+# 追加源目录：从上游下载的、需要原样追加到产物末尾的规则集（如 shiyi）
+APPEND_SRC_DIR = os.path.join(BASE_DIR, "Cache", "append")
+
 # $ 符号：避免在 f-string 与正则里反复转义
 DOLLAR = chr(36)
 
@@ -144,6 +147,51 @@ def load_verbatim_rules(path):
             else:
                 n_rule += 1
     return lines, n_rule, n_comment
+
+
+def load_append_sources(dir_path):
+    """读取「追加源」目录下的全部 .txt，按既定顺序拼接成一份原样透传列表。
+
+    与 load_verbatim_rules 的区别：
+        后者读单个文件；本函数读整个目录，把多个上游追加源合并成一份。
+        shiyi 就是这种形态：shiyi-block.txt（拦截）+ shiyi-allow.txt（放行）。
+
+    **排序规则**：block 类在前、allow 类在后，其余按文件名。与 AGH 惯例一致——
+    放行规则后置，便于人工阅读产物；实际判定由 $important 优先级决定，不受顺序影响。
+
+    每个文件的全部行（含注释）原样保留，仅在文件之间插入一行分隔注释，
+    便于在产物中区分来源。不做任何解析、清洗或去重。
+
+    返回 (全部行列表, 规则行数, 注释行数, 各文件统计列表)。
+    """
+    lines, n_rule, n_comment = [], 0, 0
+    per_file = []
+    if not os.path.isdir(dir_path):
+        return lines, n_rule, n_comment, per_file
+
+    def order_key(fn):
+        """block 类优先，其次按文件名"""
+        base = fn.lower()
+        if "allow" in base:
+            return (1, base)
+        if "block" in base:
+            return (0, base)
+        return (0, base)
+
+    for fn in sorted((f for f in os.listdir(dir_path) if f.endswith(".txt")), key=order_key):
+        f_lines, f_rule, f_comment = load_verbatim_rules(os.path.join(dir_path, fn))
+        if not f_lines:
+            continue
+        if lines:
+            lines.append("")
+        lines.append(f"# ==== {fn} ====")
+        n_comment += 1
+        lines.extend(f_lines)
+        n_rule += f_rule
+        n_comment += f_comment
+        per_file.append((fn, f_rule, f_comment))
+
+    return lines, n_rule, n_comment, per_file
 
 
 RULE_DOMAIN_RE = re.compile(r"^\|\|([^/^$|]+)")

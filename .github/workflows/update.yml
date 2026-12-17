@@ -37,6 +37,7 @@ jobs:
             Cache/raw
             Cache/sources
             Cache/sources_pro
+            Cache/append
           key: dns-sources-${{ github.run_id }}
           restore-keys: |
             dns-sources-

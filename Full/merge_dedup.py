@@ -28,8 +28,8 @@ OUT_FILE = os.path.join(OUT_DIR, "merged_dns_rules.txt")
 # 复用公共模块中的手写名单解析逻辑（Lite / Slim 同样使用它）
 sys.path.insert(0, ROOT_DIR)
 from integrate_sources import (                                   # noqa: E402
-    WHITELIST_FILE, BLOCKLIST_FILE, APPEND_FILE,
-    parse_domain, load_manual_list, load_verbatim_rules,
+    WHITELIST_FILE, BLOCKLIST_FILE, APPEND_FILE, APPEND_SRC_DIR,
+    parse_domain, load_manual_list, load_verbatim_rules, load_append_sources,
     rule_domain, domain_is_whitelisted, whitelist_rule,
 )
 
@@ -98,15 +98,18 @@ def main(out_file=None, sources=None, title=None, description=None):
     all_blocks, all_whites = set(), set()
 
     # ---- 手动维护的名单（优先级高于上游）----
-    # 优先级：whitelist.txt > Append.txt 的 @@ 放行 > blocklist.txt
-    #         > Append.txt 的拦截 > 上游源
+    # 优先级：whitelist.txt > 追加段的 @@ 放行 > blocklist.txt
+    #         > 追加段的拦截 > 上游源
     #
-    # Append.txt 采用「原样透传」：其中的规则（含 $important 等修饰符、
-    # * 通配符、@@ 前缀）不经过域名解析，直接原文写入产物，交由 AdGuard Home
-    # 判定。这样它能作为 AGH 自定义规则的完整副本，能力不受本项目格式限制。
+    # 追加段有两部分，都采用「原样透传」：其中的规则（含 $important 等修饰符、
+    # * 通配符、@@ 前缀）不经过域名解析，直接原文写入产物，交由 AdGuard Home 判定。
+    #   1. 上游追加源 Cache/append/*.txt（如 shiyi），随上游自动更新
+    #   2. 自用规则 Lists/Append.txt，手动维护
     manual_whitelist, wl_bad = load_manual_list(WHITELIST_FILE)
     manual_blocklist, bl_bad = load_manual_list(BLOCKLIST_FILE)
-    append_vlines, append_nrules, append_ncomments = load_verbatim_rules(APPEND_FILE)
+    append_vlines, append_nrules, append_ncomments, append_per_file = \
+        load_append_sources(APPEND_SRC_DIR)
+    local_vlines, local_nrules, local_ncomments = load_verbatim_rules(APPEND_FILE)
 
     for path, bad in ((WHITELIST_FILE, wl_bad), (BLOCKLIST_FILE, bl_bad)):
         for lineno, text in bad:
@@ -182,20 +185,25 @@ def main(out_file=None, sources=None, title=None, description=None):
     header += [
         f"! Manual whitelist: Lists/whitelist.txt  ({len(manual_whitelist)} domains)",
         f"! Manual blocklist: Lists/blocklist.txt  ({len(manual_blocklist)} domains)",
-        f"! Manual append   : Lists/Append.txt  "
+        f"! Upstream append : Cache/append/  "
         f"({append_nrules} rules / {append_ncomments} comments, passed through verbatim)",
+        f"! Local append    : Lists/Append.txt  "
+        f"({local_nrules} rules / {local_ncomments} comments, passed through verbatim)",
     ]
     header.append("!")
 
     body = sorted_blocks + sorted_whites
 
-    # Append.txt 的**全部行**（含注释分组与带修饰符的规则）原样追加到文件末尾，
-    # 保持与源文件一致的顺序，由 AdGuard Home 自行判定优先级。
+    # 追加段：上游追加源 + 自用 Append.txt，全部行（含注释分组与带修饰符的规则）
+    # 原样追加到文件末尾，保持与源文件一致的顺序，由 AdGuard Home 自行判定优先级。
     # 它们不参与上面的去重统计。
     append_section = []
     if append_vlines:
-        append_section = ["", "! ==== Lists/Append.txt (verbatim) ===="]
+        append_section = ["", "! ==== Upstream append sources (Cache/append/, verbatim) ===="]
         append_section += append_vlines
+    if local_vlines:
+        append_section += ["", "! ==== Lists/Append.txt (verbatim) ===="]
+        append_section += local_vlines
 
     new_text = "\n".join(header + body + append_section + [""])
 
@@ -227,7 +235,11 @@ def main(out_file=None, sources=None, title=None, description=None):
     print("==== Merge dedup result ====")
     print(f"Manual whitelist domains     : {len(manual_whitelist)}  (Lists/whitelist.txt)")
     print(f"Manual blocklist domains     : {len(manual_blocklist)}  (Lists/blocklist.txt)")
-    print(f"Manual append (verbatim)     : {append_nrules} rules / {append_ncomments} comments"
+    print(f"Upstream append (verbatim)   : {append_nrules} rules / {append_ncomments} comments"
+          f"  (Cache/append/)")
+    for fn, fr, fc in append_per_file:
+        print(f"    {fn:<24} rules={fr:>5}  comments={fc:>4}")
+    print(f"Local append (verbatim)      : {local_nrules} rules / {local_ncomments} comments"
           f"  (Lists/Append.txt)")
     if manual_conflict:
         print(f"  whitelist/blocklist clashes: {len(manual_conflict)}  (whitelist wins)")

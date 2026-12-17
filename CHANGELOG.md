@@ -6,6 +6,91 @@
 
 ---
 
+## [2.7.0] - 2026-12-17
+
+**新增上游追加源**：[shiyi](https://github.com/liuzq2002/shiyi)。`Lists/Append.txt` 转为纯自用规则。
+
+### 背景
+
+`Lists/Append.txt` 原有的 1164 条规则提取自 `liuzq2002/Adguard-Home-For-Magisk-Mod` 的 release。该项目的作者已把这批自定义规则独立成新仓库 **shiyi**（GOODBYEADS 补充集，MIT），并持续维护。
+
+### 新增
+
+#### 追加源机制
+
+产物末尾的追加段现在由**两个来源**组成，都在清洗与去重之外、原样写入：
+
+| 来源 | 位置 | 维护方式 |
+|---|---|---|
+| 上游追加源 | `Cache/append/*.txt` | 脚本自动下载，随上游更新 |
+| 自用规则 | `Lists/Append.txt` | 手动维护，不被上游覆盖 |
+
+`fetch_sources.py` 新增 `APPEND_SOURCES` 与 `Cache/append/` 目录：
+
+```python
+APPEND_SOURCES = (
+    ("shiyi-block.txt", ".../liuzq2002/shiyi/main/shiyi-block.txt"),
+    ("shiyi-allow.txt", ".../liuzq2002/shiyi/main/shiyi-allow.txt"),
+)
+```
+
+`integrate_sources.py` 新增 `load_append_sources(dir_path)`：读整个目录、按「block 在前，allow 在后」排序、合并成一份原样透传列表，文件之间插入 `# ==== 文件名 ====` 分隔注释。
+
+三个构建脚本（Full / Lite / Slim）均改为分别读取两个来源，产物结构：
+
+```
+! ==== Upstream append sources (Cache/append/, verbatim) ====
+# ==== shiyi-block.txt ====
+...1081 条拦截规则...
+# ==== shiyi-allow.txt ====
+...116 条放行规则...
+! ==== Lists/Append.txt (verbatim) ====
+...自用规则...
+```
+
+#### shiyi 内容
+
+| 文件 | 条数 | 说明 |
+|---|---|---|
+| `shiyi-block.txt` | 1081 | 拦截，统一带 `$important` |
+| `shiyi-allow.txt` | 116 | 放行，统一带 `$important` |
+
+与原 Append 的重叠度实测：**1151 条重叠，46 条 shiyi 独有，13 条 Append 独有**。
+
+### 变更
+
+#### `Lists/Append.txt` 清空为自用模板
+
+原 1164 条规则已由 shiyi 上游提供，故清空，只保留 38 行说明性注释（介绍用途、支持的语法、与上游追加源的区别、`$dnsrewrite` 写法示例）。
+
+后续该文件用于**纯自用规则**，包括将来可能的 hosts 指定 IP 场景。
+
+#### 产物头部
+
+```text
+! Manual append   : Lists/Append.txt  (1164 rules / 153 comments, passed through verbatim)
+```
+改为
+```text
+! Upstream append : Cache/append/  (1197 rules / 125 comments, passed through verbatim)
+! Local append    : Lists/Append.txt  (0 rules / 38 comments, passed through verbatim)
+```
+
+#### 工作流
+
+`actions/cache` 路径新增 `Cache/append`。
+
+### 验证
+
+| 项 | 结果 |
+|---|---|
+| 5 个脚本语法 | 全部通过 |
+| `load_append_sources` 单元测试 | 1197 规则 / 125 注释，顺序 block → allow 正确 |
+| 三份产物结构 | 上游追加段在前、本地 Append 在后，`rup4a04` 4 条规则都在 |
+| 幂等性 | Full / Lite / Slim 均为 `unchanged` |
+
+---
+
 ## [2.6.3] - 2026-11-26
 
 **移除硬编码放行**：代码不再对任何特定域名做特殊处理，放行统一走 `Lists/whitelist.txt`。

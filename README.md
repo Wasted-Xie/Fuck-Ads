@@ -45,11 +45,12 @@
 ├── Cache/                    # 上游源缓存（自动拉取，不入库）
 │   ├── raw/                  #   主源 + Lite 专用源
 │   ├── sources/              #   18 个附加源（Full 用）
-│   └── sources_pro/          #   10 个 Pro 专用源
+│   ├── sources_pro/          #   10 个 Pro 专用源
+│   └── append/               #   追加源（shiyi），原样追加到产物末尾
 ├── Lists/                    # 手动名单（入库，参与全部四版）
 │   ├── whitelist.txt         #   只放行（裸域名即可，参与清洗）
 │   ├── blocklist.txt         #   只拦截（裸域名即可，参与清洗）
-│   └── Append.txt            #   扩展区：原样追加到产物末尾，不参与清洗
+│   └── Append.txt            #   自用追加规则：原样追加到产物末尾，不参与清洗
 ├── out/                      # 最终产物（入库，供订阅）
 ├── docs/
 │   ├── rules-and-license.md  # 数据处理规则、优先级、许可说明
@@ -152,15 +153,26 @@ AGH 对过滤器源有超时判定：**某次拉取超时或连接被重置，�
 |---|---|---|
 | `whitelist.txt` | **放行**（参与清洗） | 裸域名，如 `example.com` |
 | `blocklist.txt` | **拦截**（参与清洗） | 裸域名，如 `example.com` |
-| `Append.txt` | **原样追加**到产物末尾（不参与清洗） | 完整 AdGuard 语法 |
+| `Append.txt` | **自用追加规则**（不参与清洗） | 完整 AdGuard 语法 |
 
-**放行一个域名**：写进 `Lists/whitelist.txt`，一行一个。产物会输出为 `@@||example.com^$important`——最高优先级，能压过任何拦截规则（含 `Append.txt` 里的 `||d^$important`）。
+**放行一个域名**：写进 `Lists/whitelist.txt`，一行一个。产物会输出为 `@@||example.com^$important`——最高优先级，能压过任何拦截规则。
 
 **拦截一个域名**：写进 `Lists/blocklist.txt`。
 
-**Append.txt 是"扩展区"，不是名单**：内容逐行原样追加，脚本不解析、不清洗、不做冲突检查。写什么，产物末尾就是什么，是否有效完全由 AGH 判定。因此它支持 `$important`、`*` 通配符、注释分组等全部语法。
+**需要更复杂的规则**：写进 `Lists/Append.txt`。内容逐行原样追加到产物末尾，脚本不解析、不清洗、不做冲突检查。支持 `$important`、`*` 通配符、`$dnsrewrite` 等全部 AdGuard 语法。
 
 > ⚠️ `Append.txt` 里写裸域名**不会**被自动转成 `||域名^`，请写完整语法。
+
+### 追加段的两个来源
+
+产物末尾的追加段由两部分组成，都在清洗与去重之外：
+
+| 来源 | 位置 | 维护方式 |
+|---|---|---|
+| **上游追加源** | `Cache/append/*.txt` | 脚本自动下载，随上游更新 |
+| **自用规则** | `Lists/Append.txt` | 手动维护，不会被上游覆盖 |
+
+当前上游追加源是 [shiyi](https://github.com/liuzq2002/shiyi)——GOODBYEADS 的补充集，只收录上游没有的条目与误杀修复，分 `shiyi-block.txt`（拦截 1081 条）和 `shiyi-allow.txt`（放行 116 条），均为 AdGuard 语法且拦截规则统一带 `$important`。
 
 > 优先级细节（构建时 vs 运行时、冲突判定速查表、Lite/Slim 的白名单继承）见
 > [docs/rules-and-license.md](docs/rules-and-license.md#优先级顺序)。
@@ -170,10 +182,11 @@ AGH 对过滤器源有超时判定：**某次拉取超时或连接被重置，�
 ```text
 ! Manual whitelist: Lists/whitelist.txt  (11 domains)
 ! Manual blocklist: Lists/blocklist.txt  (0 domains)
-! Manual append   : Lists/Append.txt  (1164 rules / 153 comments, passed through verbatim)
+! Upstream append : Cache/append/  (1197 rules / 125 comments, passed through verbatim)
+! Local append    : Lists/Append.txt  (0 rules / 38 comments, passed through verbatim)
 ```
 
-> 三个文件默认只有注释、无规则，初始状态对产物**零影响**。推送后 Actions 下次运行自动纳入。
+> 三个手写文件默认只有注释、无规则，初始状态对产物**零影响**。推送后 Actions 下次运行自动纳入。
 
 ## 数据处理与许可
 

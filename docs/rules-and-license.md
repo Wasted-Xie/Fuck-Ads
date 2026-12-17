@@ -46,7 +46,7 @@
 | 裸域名 | 按拦截处理 |
 
 > 上表仅适用于**上游源**与 `whitelist.txt` / `blocklist.txt`。
-> `Lists/Append.txt` 不经过上述任何清洗步骤，内容原样追加到产物末尾。
+> 追加段（`Cache/append/*.txt` 与 `Lists/Append.txt`）不经过上述任何清洗步骤，内容原样追加到产物末尾。
 
 ### 优先级顺序
 
@@ -58,7 +58,9 @@
 1. Lists/whitelist.txt        ← 最高
 2. Lists/blocklist.txt
 3. 上游源（3 主源 + 18/28 附加源）
-4. Lists/Append.txt           ← 不参与优先级判定，原样追加
+4. 追加段                     ← 不参与优先级判定，原样追加
+   ├── Cache/append/*.txt     上游追加源（shiyi），随上游更新
+   └── Lists/Append.txt       自用规则，手动维护
 ```
 
 `Full/merge_dedup.py` 的实际步骤：
@@ -71,22 +73,22 @@
 | 4 | 手写 blocklist 并入黑名单 |
 | 5 | 手写白名单 → `@@\|\|d^$important` |
 | 6 | 从上游黑名单**删除**与白名单冲突的条目（含子域） |
-| 7 | Append **原样追加**，不做任何判定 |
+| 7 | 追加段**原样追加**，不做任何判定 |
 
 **运行时（AGH 生效顺序）**：
 
-产物物理排列为「拦截规则 → 白名单规则 → Append 段」，但 AGH **不看物理顺序**，只看修饰符：
+产物物理排列为「拦截规则 → 白名单规则 → 上游追加段 → 自用追加段」，但 AGH **不看物理顺序**，只看修饰符：
 
 ```
-1. $important 例外      @@||d^$important     ← whitelist.txt 输出 + Append 里的 @@ 行
-2. $important 拦截      ||d^$important       ← Append 里的拦截规则
+1. $important 例外      @@||d^$important     ← whitelist.txt 输出 + 追加段里的 @@ 行
+2. $important 拦截      ||d^$important       ← 追加段里的拦截规则
 3. 普通例外            @@||d^              ← 上游自带的普通白名单
 4. 普通拦截            ||d^                ← 上游主源规则
 ```
 
-**Append 的真实地位**：不参与构建优先级，但参与运行时优先级——其优先级由**自己写的修饰符**决定。
+**追加段的真实地位**：不参与构建优先级，但参与运行时优先级——其优先级由**自己写的修饰符**决定。
 
-| Append 里的形态 | 运行时档位 |
+| 追加段里的形态 | 运行时档位 |
 |---|---|
 | `@@\|\|d^$important` | 第 1 档（最高） |
 | `\|\|d^$important` | 第 2 档 |
@@ -98,11 +100,11 @@
 | 场景 | 结果 | 机制 |
 |---|---|---|
 | `whitelist` 有 `d`，上游有 `\|\|d^` | 放行 | 构建时删除上游规则 + 输出 `@@\|\|d^$important` |
-| `whitelist` 有 `d`，Append 有 `\|\|d^$important` | 放行 | 不删除，靠 `$important` 例外 > `$important` 拦截 |
-| `whitelist` 有 `d`，Append 有 `\|\|d^` | 放行 | Append 不参与删除，靠 `@@$important` 压过普通拦截 |
+| `whitelist` 有 `d`，追加段有 `\|\|d^$important` | 放行 | 不删除，靠 `$important` 例外 > `$important` 拦截 |
+| `whitelist` 有 `d`，追加段有 `\|\|d^` | 放行 | 追加段不参与删除，靠 `@@$important` 压过普通拦截 |
 | `blocklist` 有 `d`，上游白名单有 `@@\|\|d^` | 放行 | 手写 blocklist 剔除（兜底） |
 | `whitelist` 与 `blocklist` 都有 `d` | 放行 | 白名单胜，打印警告 |
-| Append 内 `@@\|\|d^$important` 与 `\|\|d^$important` 并存 | 放行 | 第 1 档 > 第 2 档 |
+| 追加段内 `@@\|\|d^$important` 与 `\|\|d^$important` 并存 | 放行 | 第 1 档 > 第 2 档 |
 
 ### Lite / Slim 的白名单来源
 
@@ -117,7 +119,7 @@ stage2 = {d for d in stage1 if d not in allow_set}
 |---|---|---|
 | 白名单来源 | 直接读 `Lists/whitelist.txt` | 从 **Full 产物** 继承 |
 | blocklist | 构建时并入 | 构建时并入（白名单冲突则剔除） |
-| Append | 原样追加 | 原样追加 |
+| 追加段 | 原样追加 | 原样追加 |
 | 白名单输出形态 | `@@\|\|d^$important` | 同 |
 
 > Lite / Slim 在 Full 之后运行。若 Full 构建失败或产物缺失，它们的白名单会是空集（脚本有告警）。
@@ -141,11 +143,16 @@ stage2 = {d for d in stage1 if d not in allow_set}
 
 本项目上游中，EasyList 系（GPL-3.0 或 CC BY-SA 3.0 双许可）、URLHaus、217heidai/adblockfilters、AdguardFilters、AWAvenue、AdAway **均为 GPL-3.0**，故产物整体按 GPL-3.0 分发。
 
-### 关于 Lists/Append.txt
+### 关于追加段
 
-该文件的规则提取自 [liuzq2002/Adguard-Home-For-Magisk-Mod](https://github.com/liuzq2002/Adguard-Home-For-Magisk-Mod) 的 release（**MIT**，其规则基础 GOODBYEADS 亦为 MIT）。
+产物末尾的追加段有两个来源，均为 **MIT**：
 
-MIT 与 GPL-3.0 兼容，这部分内容可合法地并入 GPL-3.0 产物；但**单独取用 `Append.txt` 时，适用其原始 MIT 许可**。
+| 来源 | 仓库 | 说明 |
+|---|---|---|
+| 上游追加源 | [liuzq2002/shiyi](https://github.com/liuzq2002/shiyi) | GOODBYEADS 补充集，MIT；其规则基础 GOODBYEADS 亦为 MIT |
+| 自用规则 | 本仓库 `Lists/Append.txt` | 由本项目维护者编写 |
+
+MIT 与 GPL-3.0 兼容，这部分内容可合法地并入 GPL-3.0 产物；但**单独取用 shiyi 的规则时，适用其原始 MIT 许可**。
 
 ### 代码为何是 MIT
 
@@ -157,5 +164,5 @@ MIT 与 GPL-3.0 兼容，这部分内容可合法地并入 GPL-3.0 产物；但*
 |---|---|
 | 仅订阅使用 | 无需任何操作 |
 | 再分发 `out/` 列表 | 遵守 GPL-3.0，注明来源与本项目 |
-| 单独复用 `Lists/Append.txt` | 遵守 MIT，注明来源 liuzq2002 与 GOODBYEADS |
+| 单独复用 shiyi 的规则 | 遵守 MIT，注明来源 liuzq2002 与 GOODBYEADS |
 | 复用 / 修改脚本 | 遵守 MIT，保留版权声明 |
