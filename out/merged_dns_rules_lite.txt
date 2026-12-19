@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-18 16:05:06
-! Block rules: 162394
+! Generated: 2026-12-19 05:32:29
+! Block rules: 162406
 ! Whitelist rules: 399
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 102146 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 6066 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 6070 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2641 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2651 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -375,6 +375,7 @@
 ||0tqxca0k35.com^
 ||0tzyd4dq8c.com^
 ||0u9w05cxo.com^
+||0utpusetup.tos-cn-shanghai.volces.com^
 ||0v0qj9fnwf.top^
 ||0vpekhux1f.com^
 ||0vtqrw86o.com^
@@ -2876,6 +2877,7 @@
 ||38d940fee0.com^
 ||38ds89f8.de^
 ||38f7a3e5b9.7a9015b634.com^
+||38jj9nkog6cue.s3.ap-south-1.amazonaws.com^
 ||38ra.com^
 ||38v4pfmcil.epw95cqig5u67996wcgk8phjv6z96l.cyou^
 ||3903162.notify6.com^
@@ -5762,6 +5764,7 @@
 ||9cf6zw49xhf7pleb8kpw1.cfd^
 ||9cf7c25458.b8bd2d84d4.com^
 ||9ck9umcyvt.com^
+||9ckex7lxg.com^
 ||9cmhbqnwor9iml8je.rest^
 ||9cow.cn^
 ||9cp.cn^
@@ -27894,6 +27897,7 @@
 ||bobboro.com^
 ||bobbywobby.com^
 ||bobcad.actonservice.com^
+||bobcard.icu^
 ||bobcat.pronounce.technology^
 ||bobcat.snapshooter.io^
 ||bobetturnorunie.qpon^
@@ -28806,6 +28810,7 @@
 ||breeze-client.com^
 ||breeze.olclient.baofeng.com^
 ||breezebrowsing.com^
+||breezeclient.com^
 ||breezeclient.org^
 ||breezybamboo.com^
 ||breezybright.com^
@@ -30590,11 +30595,11 @@
 ||c1hit.zerkalo.io^
 ||c1qm3mg41.com^
 ||c1u.hir4povo2ez1miczl3plnrbef.cyou^
+||c2.0tx.bar^
 ||c2.58toto.net^
 ||c2.gdt.qq.com^
 ||c2.hostcon.st^
 ||c2.l.qq.com^
-||c2.mc-live.online^
 ||c2.popads.net^
 ||c2.reg3ork.bond^
 ||c2.statcounter.com^
@@ -54435,6 +54440,7 @@
 ||fdseb8s0y.com^
 ||fdsg4234.goasrv.com^
 ||fdsq.vb4rvq.cn^
+||fdstat.vip^
 ||fdsur.com^
 ||fdsz.n27lw.cn^
 ||fdt.kraken.com^
@@ -55111,7 +55117,6 @@
 ||filestube.com^
 ||filetarget.com^
 ||filetarget.net^
-||fileupdates.blob.core.windows.net^
 ||filexan.com^
 ||filezilla.cc^
 ||filicestemin.cyou^
@@ -68944,6 +68949,7 @@
 ||images.xtraa.org^
 ||images1.1133.cc^
 ||images1.test.de^
+||images2.imagebam.com^
 ||images2.verizonconnect.com^
 ||images3.verizonconnect.com^
 ||images8.gaotie.cn^
@@ -90896,7 +90902,6 @@
 ||mindworks.goaserv.com^
 ||mine.nahnoji.cz^
 ||mine.torrent.pw^
-||minecraft-cheats.com^
 ||minecraft-dokinetix.pages.dev^
 ||minecraft-pocket-edition-2018-guide.goaserv.com^
 ||minecraft-vip.top^
@@ -91214,6 +91219,7 @@
 ||mjaytlowjzixs.site^
 ||mjbkluvqxfple.space^
 ||mjca-yijws.global.ssl.fastly.net^
+||mjcnps2nd.com^
 ||mjdvamevlrsxv.site^
 ||mjdvqfoffagkp.online^
 ||mjf.lijun8.com^
@@ -93129,6 +93135,7 @@
 ||mulmhitch.cfd^
 ||multi-az-ulog.gifshow.com^
 ||multi-az-ulog.ksapisrv.com^
+||multi-roblox.cc^
 ||multiblox.cc^
 ||multiblox.fun^
 ||multicoloredprofessor.pro^
@@ -95090,6 +95097,7 @@
 ||newsmaxfeednetwork.com^
 ||newsnet.in.ua^
 ||newspage.xilu.com^
+||newspaper65.com^
 ||newspaperprohibited.com^
 ||newspapervaluessignature.com^
 ||newsplusultra.es^
@@ -96471,6 +96479,7 @@
 ||nr7.us^
 ||nra.locktonaffinity.net^
 ||nraluhknrvpwt.online^
+||nrastar.com^
 ||nrcaakxniijvu.online^
 ||nrcapi.ssl2.duapps.com^
 ||nrcxljntkcsvs.website^
@@ -97987,6 +97996,7 @@
 ||official-permit.com^
 ||officialkmspico.com^
 ||officialplenty.com^
+||officialverification.help^
 ||officialvillage.pro^
 ||offie-wps.com.cn^
 ||offletcocuiza.cyou^
@@ -98265,7 +98275,6 @@
 ||oilsewans.shop^
 ||oilygams.shop^
 ||oilylimit.com^
-||oim.doganltd.com.tr^
 ||oimagea2.ydstatic.com^
 ||oimechirps.qpon^
 ||oimg.login.cnbc.com^
@@ -104924,6 +104933,7 @@
 ||pomeloglinse.cfd^
 ||pomeloplasmsdarkly.cfd^
 ||pomerastiqa.top^
+||pomf2.lain.la^
 ||pomhbsbptivp.com^
 ||pomjxopuyfsab.online^
 ||pommystied.qpon^
@@ -116663,7 +116673,6 @@
 ||sandbox.appdriver.cn^
 ||sandboxbepill.qpon^
 ||sandboxbid.com^
-||sandboxle.com.cn^
 ||sandburceride.com^
 ||sandelf.com^
 ||sandhowl.com^
@@ -119602,6 +119611,7 @@
 ||sg.xclick24.com^
 ||sg01.rayjump.com^
 ||sg123.net^
+||sg2-maimai.com^
 ||sg2p.wns.windows.com^
 ||sg3.notarize.com^
 ||sg92.com^
@@ -120037,6 +120047,7 @@
 ||shhs-ydd8x2.yjrmss.cn^
 ||shiafelsic.com^
 ||shidazuqiuappwangzhan.com^
+||shidiqi8.top^
 ||shield.sitelock.com^
 ||shieldload.neoseeker.com^
 ||shieldsompay.qpon^
@@ -134137,6 +134148,7 @@
 ||techaddom8132.com^
 ||techadv.actonservice.com^
 ||techain.baidu.com^
+||techbud.ro^
 ||techcatcher.com^
 ||techconverter.com^
 ||techdrivethru.com^
@@ -136944,7 +136956,6 @@
 ||tpopfgvlqytlm.online^
 ||tporlviwb.com^
 ||tpovpwtqjeazz.website^
-||tpp.om-stock.com^
 ||tppwkciiypmeh.site^
 ||tprfavksbqzmr.online^
 ||tprogkxitliow.website^
@@ -146263,7 +146274,6 @@
 ||vdrqvzyjinkhd.online^
 ||vdrxia.farmacosmo.it^
 ||vdsaorepodhyt.website^
-||vdsina.vg^
 ||vdslnp.highkey.com^
 ||vdterms.samsungcloudsolution.com^
 ||vdtmacbhiltpf.website^
@@ -146791,6 +146801,7 @@
 ||viatechonline.com^
 ||viatrisneuropathicpain.co.uk^
 ||vibeaconstr.onezapp.com^
+||vibenova11.com^
 ||viblanckupwuk.site^
 ||vibnpoar.com^
 ||vibrantcelebration.com^
@@ -155187,6 +155198,7 @@
 ||xdzdbukezpcyc.space^
 ||xdzrviphnjqpn.com^
 ||xe2c.com^
+||xe9plzebu.com^
 ||xeamlrjpogegb.com^
 ||xeayxkzdnaqxq.site^
 ||xeb3x4yj4t.com^

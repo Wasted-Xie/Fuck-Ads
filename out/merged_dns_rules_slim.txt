@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-18 16:05:08
-! Block rules: 146006
+! Generated: 2026-12-19 05:32:31
+! Block rules: 146010
 ! Whitelist rules: 399
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 102146
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6066
+!   - easylistchina [w=3] block 6070
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -4317,6 +4317,7 @@
 ||9cf6zw49xhf7pleb8kpw1.cfd^
 ||9cf7c25458.b8bd2d84d4.com^
 ||9ck9umcyvt.com^
+||9ckex7lxg.com^
 ||9cmhbqnwor9iml8je.rest^
 ||9cow.cn^
 ||9cp.cn^
@@ -81296,6 +81297,7 @@
 ||mjaytlowjzixs.site^
 ||mjbkluvqxfple.space^
 ||mjca-yijws.global.ssl.fastly.net^
+||mjcnps2nd.com^
 ||mjdvamevlrsxv.site^
 ||mjdvqfoffagkp.online^
 ||mjf.lijun8.com^
@@ -84881,6 +84883,7 @@
 ||newsmaxfeednetwork.com^
 ||newsnet.in.ua^
 ||newspage.xilu.com^
+||newspaper65.com^
 ||newspaperprohibited.com^
 ||newspapervaluessignature.com^
 ||newsplusultra.es^
@@ -139267,6 +139270,7 @@
 ||xdzdbukezpcyc.space^
 ||xdzrviphnjqpn.com^
 ||xe2c.com^
+||xe9plzebu.com^
 ||xeamlrjpogegb.com^
 ||xeayxkzdnaqxq.site^
 ||xeb3x4yj4t.com^
