@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-19 05:32:31
-! Block rules: 146010
+! Generated: 2026-12-19 11:19:03
+! Block rules: 146015
 ! Whitelist rules: 399
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 102146
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6070
+!   - easylistchina [w=3] block 6075
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -1768,6 +1768,7 @@
 ||2rmifan7n.de^
 ||2s2enegt0.de^
 ||2s5rm8cz8p.com^
+||2s834jr0a.com^
 ||2smarttracker.com^
 ||2smt6mfgo.de^
 ||2spdo6g9h.de^
@@ -22307,6 +22308,7 @@
 ||bloomsend.com^
 ||bloomsuncoyduoviri.qpon^
 ||bloopromaika.cfd^
+||blossomfx.cn^
 ||blossomrainbow.pro^
 ||blossoms.com^
 ||blossomstorm.com^
@@ -97248,6 +97250,7 @@
 ||qhbetzsrzzslg.site^
 ||qhchh.com^
 ||qhdhtd.com^
+||qhdjhsc.com^
 ||qhdjhw.com^
 ||qhdlakajcgcul.space^
 ||qhdzljxsb.cn^
@@ -97893,6 +97896,7 @@
 ||qrfdaxoxjwgyu.space^
 ||qrfgfqrokccwh.site^
 ||qrgetitbngtiz.online^
+||qrh7yf3hj.com^
 ||qri2r94eeajr.innovationcast.com^
 ||qrigpyenjfbcv.site^
 ||qring-tms.qq.com^
@@ -127516,6 +127520,7 @@
 ||tsjt0k8wa.com^
 ||tsk4.com^
 ||tsk5.com^
+||tskmnawb.com^
 ||tsksseenie.qpon^
 ||tsliat.medme.pl^
 ||tslkd9ygnh.com^
