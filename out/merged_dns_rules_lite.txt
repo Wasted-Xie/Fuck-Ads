@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-19 22:41:17
-! Block rules: 163237
+! Generated: 2026-12-20 01:36:06
+! Block rules: 163265
 ! Whitelist rules: 399
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 103025 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 6075 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 6079 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2687 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 2703 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -1077,7 +1077,6 @@
 ||176a7dbbe4.5355b252cf.com^
 ||177o.com^
 ||177tvbxs.com^
-||178.248.3.202.ll.sta.mana.pf^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
 ||1797wan.com^
@@ -3510,6 +3509,7 @@
 ||48f0bc78f9.com^
 ||48qi31o7wrj9i.s3.ap-south-1.amazonaws.com^
 ||48r3l2u5l2.com^
+||48t6yytvz9q8.s3.ap-south-1.amazonaws.com^
 ||48z7wyjdsywu.www.revistaferramental.com.br^
 ||490i1rrbd.com^
 ||492733704185584515.academyforconsciousculture.com^
@@ -3927,6 +3927,7 @@
 ||56f76ea24e.com^
 ||56fba.cn^
 ||56gwxudcy1.com^
+||56l6vcgq49wzk3k.s3.ap-south-1.amazonaws.com^
 ||56l9o1j3lk.com^
 ||56n78kho.te5vvi8fylu8gzj2m48to8.cyou^
 ||56pxywt379.com^
@@ -4085,6 +4086,7 @@
 ||5etv.com^
 ||5eyal1g5a9.com^
 ||5eyz.flzee.com^
+||5ez1vpzobv.com^
 ||5f1qyi04vz.com^
 ||5f5afb50fa.com^
 ||5f6dmzflgqso.com^
@@ -4123,6 +4125,7 @@
 ||5jj6zcxpo.com^
 ||5jzltt2nx.com^
 ||5k1cyldc9.com^
+||5k88z26lrtlj74.s3.ap-south-1.amazonaws.com^
 ||5kflgiu.eg59mvbxykwqqf4i3x.cyou^
 ||5kjpa028wo.com^
 ||5kmm.top^
@@ -4414,6 +4417,7 @@
 ||68s8.com^
 ||68td4yete.com^
 ||68tkaiaji.com^
+||69-165-75-105.sslip.io^
 ||69-74.net.jumia.sn^
 ||690f8a4082.com^
 ||693o1wu7266lzxowx4xv.rest^
@@ -15109,6 +15113,7 @@
 ||adsv.cki.name^
 ||adsv2.autodaily.vn^
 ||adsvert.com^
+||adsvertcheckcl.com^
 ||adsview.qq.com^
 ||adsview2.qq.com^
 ||adsvolum.com^
@@ -22447,6 +22452,7 @@
 ||as3.io^
 ||as5.tubesexcity.com^
 ||as5000.com^
+||as7z2xdctymx.s3.ap-south-1.amazonaws.com^
 ||asa.adulttubez.net^
 ||asacdn.com^
 ||asafesite.com^
@@ -27468,6 +27474,7 @@
 ||blistereasily.com^
 ||blisterpompey.com^
 ||blistest.xyz^
+||blit.co.za^
 ||blitz-analytics-batch-server.blitz.gg^
 ||blitzcampaigns.com^
 ||blitzedyer.cyou^
@@ -28179,6 +28186,7 @@
 ||bookbannershop.com^
 ||bookbeef.com^
 ||bookbless.com^
+||bookchins.com^
 ||bookersclar.com^
 ||bookerywhishmishear.cfd^
 ||booking.getwaitnot.com^
@@ -31750,6 +31758,7 @@
 ||castordevata.cyou^
 ||castorswhicken.com^
 ||castplatform.com^
+||castroycontadores.com^
 ||casual-flirt-hub1.com^
 ||casual-sweetsite.com^
 ||casualcitrus.biz^
@@ -32378,6 +32387,7 @@
 ||cdn.fedykr.com^
 ||cdn.fegivja.com^
 ||cdn.fexyop.com^
+||cdn.file6.goodid.com^
 ||cdn.flurry.com^
 ||cdn.ftwpcn.com^
 ||cdn.g.wan.douyu.com^
@@ -35457,7 +35467,6 @@
 ||cn.adpinfo.com^
 ||cn.adriver.ru^
 ||cn.bidushe.com^
-||cn.devglobal.biz^
 ||cn.go-static.info^
 ||cn.hotclips.click^
 ||cn.innity-asia.com^
@@ -46203,6 +46212,7 @@
 ||down.laomaotao.net^
 ||down.nishuoa.com^
 ||down.pcclear.com^
+||down.qqfarmer.com.cn^
 ||down.rising.net.cn^
 ||down.ruanmei.com^
 ||down.sandai.net^
@@ -46240,6 +46250,7 @@
 ||download.bav.baidu.com^
 ||download.bitbrowser-cn.cyou^
 ||download.bonnti.com^
+||download.caihong.com^
 ||download.changhong.upgrade2.huan.tv^
 ||download.coinseed.co^
 ||download.connectie.com^
@@ -46657,6 +46668,7 @@
 ||drmcmm.baidu.cn^
 ||drmcmm.baidu.com^
 ||drmgsqxgfhgtf.website^
+||dro.pm^
 ||droghvadutsov.space^
 ||drogueagreedcabling.qpon^
 ||droichandante.cfd^
@@ -66466,6 +66478,7 @@
 ||hqzrswhulbiue.site^
 ||hr.adp.ca^
 ||hr79hfw9nln4en9fktl8oe2c.cfd^
+||hr9ybtxgwv.com^
 ||hra.nyp.org^
 ||hraayzvvjlead.site^
 ||hramiseocsztd.site^
@@ -72188,6 +72201,7 @@
 ||ispuxelmvitav.space^
 ||isqrunylbxfpp.space^
 ||israelicoelome.com^
+||isrh8hj675.com^
 ||isrqowalzkdzf.site^
 ||isrv07.com^
 ||issonruvxcgpp.website^
@@ -92942,6 +92956,7 @@
 ||mparivahanchallan0001.duckdns.org^
 ||mparivahangovt.org^
 ||mparivahannextgenm.org^
+||mparivahannxtgen-mm.net^
 ||mparivahannxtgen.org^
 ||mparivahanviewdash.digital^
 ||mparivahna.duckdns.org^
@@ -94582,6 +94597,7 @@
 ||nalwrqcaigdgu.website^
 ||nalwvxnmmtfjy.space^
 ||namaacont.com^
+||namagil.com^
 ||namastedharma.com^
 ||namcah.alipearlhair.com^
 ||namdableed.com^
@@ -94747,6 +94763,7 @@
 ||naulageoutbeam.cfd^
 ||naupsithizeekee.com^
 ||nauseamouths.com^
+||nauseated06.com^
 ||nauseousemerge.com^
 ||nauseousrocketjosephine.com^
 ||nausitygrimly.com^
@@ -96383,6 +96400,7 @@
 ||noafechu.xyz^
 ||noahicformerindiges.qpon^
 ||noamaddons.com^
+||noamskyblock.com^
 ||noapeveety.top^
 ||noavoahevugrib.com^
 ||nobbiermamelon.com^
@@ -98233,6 +98251,7 @@
 ||odinclient.net^
 ||odinclient.st^
 ||odinitedetraytopmaul.cyou^
+||odinmod.net^
 ||odinmod.org^
 ||odipgsswzzzju.online^
 ||odj3j8dsff.com^
@@ -99980,7 +99999,6 @@
 ||ops.zibov.com^
 ||opsdretraog.in^
 ||opsec-mod.com^
-||opsecmod.st^
 ||opsijirlpcnap.online^
 ||opskiwzwtvfic.store^
 ||opsktp.com^
@@ -106264,7 +106282,6 @@
 ||prestige-client.live^
 ||prestige-client.lovable.app^
 ||prestigeclient.net^
-||prestigeclient.st^
 ||prestigeclient.xyz^
 ||prestigeestimatemobile.com^
 ||prestigemoisturerefutation.com^
@@ -110873,6 +110890,7 @@
 ||ravenouspetition.com^
 ||ravenrainbow.com^
 ||ravenwaterfall.com^
+||raveparty.tv^
 ||raversdowdily.shop^
 ||raverssestian.shop^
 ||ravktufmpgula.site^
@@ -110996,6 +111014,7 @@
 ||rbxaimbot.com^
 ||rbxhub.app^
 ||rbxhub.pro^
+||rbxlock.pro^
 ||rbxmulti.at^
 ||rbxmulti.club^
 ||rbxmulti.co^
@@ -111008,6 +111027,7 @@
 ||rbxo.net^
 ||rbxshade.com^
 ||rbxtensions.com^
+||rbxtool.lat^
 ||rbxtool.me^
 ||rbxtools.to^
 ||rbxtrk.com^
@@ -113796,6 +113816,7 @@
 ||romsxqicvnbvx.store^
 ||romulti.app^
 ||romulti.me^
+||romulti.net^
 ||romwdc1mv.com^
 ||ronelmer.cyou^
 ||ronfjvonmo.com^
@@ -113868,7 +113889,9 @@
 ||rosenberg.appmetrica.webvisor.com^
 ||rosetpurins.com^
 ||rosettybastarddioxids.cfd^
+||roshade-download.icu^
 ||roshade.app^
+||roshade.to^
 ||roshadedownload.icu^
 ||roshadedownloader.icu^
 ||roshaders.cc^
@@ -121729,6 +121752,7 @@
 ||skyblocker.st^
 ||skyblockermod.net^
 ||skyblockextras.org^
+||skyblockop.site^
 ||skyblockoverhaul.org^
 ||skyblockprofileviewer.com^
 ||skyblockriftmod.com^
@@ -121752,7 +121776,6 @@
 ||skymedia.co.uk^
 ||skymedia7.me^
 ||skymobi.agency^
-||skymoders.top^
 ||skymods.download^
 ||skymods.top^
 ||skynetwork.lat^
@@ -126939,6 +126962,7 @@
 ||splendlddates.com^
 ||splendlddates.net^
 ||splhepaqauqdz.site^
+||splice.wtf^
 ||splicebook.com^
 ||spliceclub.com^
 ||splicky.com^
@@ -134404,7 +134428,6 @@
 ||taughtloudlydemise.com^
 ||taujxhyhmgwbd.website^
 ||taulanogging.com^
-||taunahi.client.farm^
 ||taunahi.sbs^
 ||taunahi.st^
 ||taunahi.us^
@@ -135252,6 +135275,7 @@
 ||test.go.provident.bank^
 ||test.gogoinflight.com^
 ||test.handy-alarm.com^
+||test.lbcdelivery.com^
 ||test.legitcode.ws^
 ||test.links.emails.br.discoveryplus.com^
 ||test.links.emails.ca.discoveryplus.com^
@@ -136066,6 +136090,7 @@
 ||tigpmt.com^
 ||tigroidtanger.com^
 ||tihmjppaavrmz.site^
+||tihzr8ij9z0dcfoz.s3.ap-south-1.amazonaws.com^
 ||tiikfflapzomu.online^
 ||tikemainpin.cyou^
 ||tikhomira.link^
@@ -143232,6 +143257,7 @@
 ||ue.mhqvqhi3w1kopjhn4kr.cyou^
 ||ue.ueadlian.com^
 ||ue.yeyoucdn.com^
+||ue31722etg9n0f0p.s3.ap-northeast-1.amazonaws.com^
 ||ue8im.com^
 ||ueaczqcyrvval.online^
 ||ueadlian.com^
@@ -148470,6 +148496,7 @@
 ||voculebatel.com^
 ||vod-cash.com^
 ||vod-mplayer.sooplive.com^
+||vodkalauncher.com^
 ||vodlog.m1905.cn^
 ||vodobyve.pro^
 ||vodone.com^
@@ -150572,6 +150599,7 @@
 ||web3ads.net^
 ||web5603.brandnewapp.pro^
 ||web605.cn^
+||web67.top^
 ||web8.net^
 ||web8.perkinelmer.com^
 ||webads.*^
@@ -157897,6 +157925,7 @@
 ||xodsxvirtuanw.space^
 ||xoeekttjkifhz.online^
 ||xofnqfle.com^
+||xoghlgkw09rx.s3.ap-south-1.amazonaws.com^
 ||xogogowebcams.com^
 ||xogpashkeftic.net^
 ||xogqhldyfnpvy.website^
@@ -161815,7 +161844,6 @@
 ||zhongzicili.cc^
 ||zhongzijidi.co^
 ||zhorihsvqdcll.space^
-||zhostz.com^
 ||zhougong.info^
 ||zhownsplpphyu.online^
 ||zhoytqwswnmtp.site^
