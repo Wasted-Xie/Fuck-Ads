@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-21 06:42:20
-! Block rules: 146850
+! Generated: 2026-12-21 16:30:02
+! Block rules: 146853
 ! Whitelist rules: 399
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 103025
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6093
+!   - easylistchina [w=3] block 6096
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -103989,6 +103989,7 @@
 ||ryxpsssrmbhzl.site^
 ||ryytqnbvuclhd.com^
 ||rz0f7uxv9.com^
+||rz1q6whab.com^
 ||rz261.cn^
 ||rz2xtcvuy.com^
 ||rz38db915.com^
@@ -129174,6 +129175,7 @@
 ||u4fz8j3j8trjqelw.cfd^
 ||u4h8saw19.com^
 ||u4q3l5ksmw.com^
+||u4y8boveo.com^
 ||u5.k1xw3m4v2mnjml7jiq7z1utu2.cyou^
 ||u5.y42izyewz9t2j74fe1bkiw9nw.cyou^
 ||u51.me^
@@ -143037,6 +143039,7 @@
 ||ye.tsdlp.com^
 ||ye3q5kjp8s.com^
 ||ye4e5zkg4u6zi6x3p7rzz59wqrviqgq.cfd^
+||ye4h1o2mg.com^
 ||yeabble.com^
 ||yeah.qq.com^
 ||yeah1publishing.com^
