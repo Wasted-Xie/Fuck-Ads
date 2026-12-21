@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-20 18:05:45
-! Block rules: 146843
+! Generated: 2026-12-21 00:52:11
+! Block rules: 146845
 ! Whitelist rules: 399
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 103025
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6086
+!   - easylistchina [w=3] block 6088
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -82638,6 +82638,7 @@
 ||montpdp.top^
 ||monu.delivery^
 ||monugkcokxrjb.online^
+||monument33.com^
 ||monumental-equipment.com^
 ||monumentsmaterialeasel.com^
 ||monxserver.com^
@@ -103880,6 +103881,7 @@
 ||rxbmckvoxesqa.online^
 ||rxdqldqeltnsz.space^
 ||rxdqwjvztsork.site^
+||rxdvrdd7t.com^
 ||rxejlzilribwc.online^
 ||rxeosevsso.com^
 ||rxesfcmmlyqso.site^
