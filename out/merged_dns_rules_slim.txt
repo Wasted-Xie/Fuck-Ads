@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-21 00:52:11
-! Block rules: 146845
+! Generated: 2026-12-21 06:42:20
+! Block rules: 146850
 ! Whitelist rules: 399
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 103025
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6088
+!   - easylistchina [w=3] block 6093
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -4382,6 +4382,7 @@
 ||9h1111.com^
 ||9h3s1ew2qn.com^
 ||9h4lchgwh.com^
+||9hjs6w68y.com^
 ||9i5x05ovp7.com^
 ||9ibbcq2d.sina.cn^
 ||9ics.cn^
@@ -15405,6 +15406,7 @@
 ||aoooccc.lizhuizhui.cn^
 ||aooptout.zoominformation.com^
 ||aoovqo8t.stats.lncld.net^
+||aop0xe8jy.com^
 ||aopcoms.aoptec.com^
 ||aopikqzneorvp.site^
 ||aoprnvcldvvhh.website^
@@ -68711,6 +68713,7 @@
 ||kwxxuqnikarny.site^
 ||kwxytrygpcmxu.space^
 ||kwyiknngshfhg.site^
+||kwyw3fg6o.com^
 ||kx4.firstsexfilm.com^
 ||kxaazgvdumsle.site^
 ||kxapewakwxtyy.site^
@@ -73256,6 +73259,7 @@
 ||lopwds.shop^
 ||lopwhrvtmmhck.store^
 ||loqeuzassx.icu^
+||loqeyxunsf.icu^
 ||loqnomgwbsiel.site^
 ||loquatsbilker.cfd^
 ||loquentgauk.cyou^
@@ -145909,6 +145913,7 @@
 ||zmrzlin.amateurswild.com^
 ||zmtqdeijsqyjj.website^
 ||zmtvjgitqnjjl.website^
+||zmvntjml7.com^
 ||zmvwfd.icu^
 ||zmwmxspippbip.online^
 ||zmwoclhxaxwuc.website^
