@@ -3,16 +3,16 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-23 11:42:53
-! Block rules: 147774
-! Whitelist rules: 399
+! Generated: 2026-12-23 18:30:17
+! Block rules: 147777
+! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
 !   - adblockdnslite [w=5] block 8480
 !   - anti-ad [w=5] block 104001
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5734
+!   - easylistchina [w=3] block 5737
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -1054,6 +1054,7 @@
 ||1990tu.com^
 ||1991482557.rsc.cdn77.org^
 ||1999019.com^
+||199taiirg.com^
 ||19b48064cd.com^
 ||19d28d847e.b3beca4e4a.com^
 ||19dkfu1wg.com^
@@ -32443,6 +32444,7 @@
 ||cs43.pikabu.ru^
 ||cs44.pikabu.ru^
 ||csad.cc^
+||csagy26co.com^
 ||csaibzsnbxpym.site^
 ||csaimall.com^
 ||csalhh.okay.cz^
@@ -135919,6 +135921,7 @@
 ||vyhvdpjjgxqup.site^
 ||vyilmellyqbfs.online^
 ||vyis.net^
+||vyjpuhny.com^
 ||vyjwxc.elemis.com^
 ||vykdpvwyyxrtt.space^
 ||vykndaikpqysi.space^
@@ -147973,6 +147976,7 @@
 @@||grp07.ias.rakuten.co.jp^$important
 @@||grpc.biliapi.net^$important
 @@||gs.statcounter.com^$important
+@@||hanimeone.me^$important
 @@||hb.afl.rakuten.co.jp^$important
 @@||health.halodoc.com^$important
 @@||hidive.com^$important
