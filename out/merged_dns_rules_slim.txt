@@ -3,7 +3,7 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-22 23:38:10
+! Generated: 2026-12-23 11:42:53
 ! Block rules: 147774
 ! Whitelist rules: 399
 ! Max limit: none (lossless dedup only)
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104001
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 6108
+!   - easylistchina [w=3] block 5734
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -1157,7 +1157,6 @@
 ||1fp9k4zrm.com^
 ||1freecounter.com^
 ||1futnsio0.com^
-||1fxs.com^
 ||1g.8un3nbur69v8vvnn.cyou^
 ||1g46ls536.de^
 ||1gbjadpsq.de^
@@ -1542,7 +1541,6 @@
 ||25710b5d95.com^
 ||2588a5b922.com^
 ||258pcf.com^
-||258zw.com^
 ||25d1852507.87983c6742.com^
 ||25ix8gm8ien.sandbox.panprices.com^
 ||25kkp.ymnu59pw4f96yo1ie2cv2ixwj2.cyou^
@@ -25325,6 +25323,7 @@
 ||c.youdao.com^
 ||c.ypcdn.com^
 ||c.zheare.com^
+||c.zlongad.com^
 ||c.zmjuan.org^
 ||c.zoepb.cn^
 ||c.zxyywdj.org^
@@ -64199,6 +64198,7 @@
 ||j4u2ndz50a.com^
 ||j59g6ff5k.com^
 ||j5gv7t9sv.com^
+||j5pqggnjc.com^
 ||j5sgdum5n4.com^
 ||j694fx3bp.com^
 ||j6gi9jgjpb.com^
@@ -99881,6 +99881,7 @@
 ||r.wz.de^
 ||r.z2.fm^
 ||r.z3.fm^
+||r.zlongad.com^
 ||r.zpnlh2qkvxzqjkln8yv1k4tq97ppozo4izi.cyou^
 ||r0.mail.ru^
 ||r0.mradx.net^
@@ -105089,6 +105090,7 @@
 ||s.zlinkr.com^
 ||s.zlinkt.com^
 ||s.zlinkw.com^
+||s.zlongad.com^
 ||s.zzcdn.me^
 ||s0-2mdn-net.l.google.com^
 ||s0-greate.net^
@@ -131270,7 +131272,6 @@
 ||uniforminjury.shop^
 ||unifywithstatistics.net^
 ||unigpmgsuffwj.site^
-||uniicreative.com^
 ||unildldftytap.space^
 ||unilobepoha.com^
 ||unimhk.com^
@@ -146740,7 +146741,6 @@
 ||zlne800.com^
 ||zlnitethia.com^
 ||zlnzioxqvzfxp.store^
-||zlongad.com^
 ||zlotnkcwzwjpc.site^
 ||zlp6s.pw^
 ||zlqanhqrtjair.website^
