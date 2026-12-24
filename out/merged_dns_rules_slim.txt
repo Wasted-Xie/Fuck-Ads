@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-24 11:06:34
-! Block rules: 147785
+! Generated: 2026-12-24 17:52:10
+! Block rules: 147789
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104001
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5745
+!   - easylistchina [w=3] block 5749
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -2516,6 +2516,7 @@
 ||4h44.com^
 ||4h83ylr5j4y44ehf7ytj6mtr.cfd^
 ||4h87y9pc59.com^
+||4h9jxsx97z.com^
 ||4hcp984mqygh3pt.cfd^
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
@@ -24093,6 +24094,7 @@
 ||bs.serving-sys.ru^
 ||bs.yandex.ru^
 ||bs14.9669.cn^
+||bs2c383zj3.com^
 ||bs2site.at^
 ||bsa1.grandcoulee.com^
 ||bsaatcopwsmjy.website^
@@ -88230,6 +88232,7 @@
 ||ocbv0.baiyangzs.com^
 ||ocbwmegh.in^
 ||ocbzhqjomdmxa.space^
+||occ4gaa8on.com^
 ||occasional-draft.pro^
 ||occasionforfeitarray.com^
 ||occaspapered.click^
@@ -129889,6 +129892,7 @@
 ||u1n7qcy9tnkfc54jbww7.cfd^
 ||u1sdata.webullfintech.com^
 ||u1u738wyr5liojf.rest^
+||u1x6vx7psj.com^
 ||u22011.com^
 ||u22066.com^
 ||u22088.com^
