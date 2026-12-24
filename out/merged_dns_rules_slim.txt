@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-23 23:25:18
-! Block rules: 147779
+! Generated: 2026-12-24 03:33:24
+! Block rules: 147783
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104001
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5739
+!   - easylistchina [w=3] block 5743
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -25360,6 +25360,7 @@
 ||c1.wfinterface.com^
 ||c101f81619.com^
 ||c1313.f28014.cn^
+||c13yw0ft3l.com^
 ||c166fuy29o.com^
 ||c16cp358.com^
 ||c17e7f4aa9.com^
@@ -62846,6 +62847,7 @@
 ||interclics.com^
 ||interdependentvaluable.com^
 ||interest.truvenhealth.com^
+||interesting29.com^
 ||interesting44.com^
 ||interestphysics.com^
 ||interestspawnmulticultural.com^
@@ -86978,6 +86980,7 @@
 ||now.wealthmanagement.com^
 ||nowaymail.com^
 ||nowbtnuyljyvw.website^
+||nowcuebnkd.icu^
 ||nowfantasypostman.com^
 ||nowfavourable.com^
 ||nowherepretentiousscissors.com^
@@ -135197,6 +135200,7 @@
 ||vogozae.ru^
 ||vogttonight.cyou^
 ||vogueoval.com^
+||vohhkihneg.icu^
 ||voice.thewealthadvisor.com^
 ||voiceads.cn^
 ||voiceads.com^
