@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-25 02:41:30
-! Block rules: 147794
+! Generated: 2026-12-25 09:45:17
+! Block rules: 147796
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104001
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5754
+!   - easylistchina [w=3] block 5756
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -47502,6 +47502,7 @@
 ||ff12e2369d.com^
 ||ff2528e9d8.com^
 ||ff31fdce72.com^
+||ff9nqlpgk.com^
 ||ffaputraiwvox.online^
 ||ffb.feihuo.com^
 ||ffbbbdc6d3c353211fe2ba39c9f744cd.com^
@@ -74156,6 +74157,7 @@
 ||lrjejzefyzbac.space^
 ||lrjgllzgqdnbi.website^
 ||lrjnbf.sabon.co.jp^
+||lrk5mekhb.com^
 ||lrkpzmuxgqbip.space^
 ||lrkt-in.com^
 ||lrl56jv4vnnn2bnl3321.k16qbmbpj5luxo54we.cyou^
