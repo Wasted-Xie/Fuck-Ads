@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-26 01:57:58
-! Block rules: 148576
+! Generated: 2026-12-26 08:12:28
+! Block rules: 148583
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104850
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5759
+!   - easylistchina [w=3] block 5766
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -4214,6 +4214,7 @@
 ||95gf4i15ntjp.chc294ry22iru14mx2r3w6h.cyou^
 ||95instances.net^
 ||95ktftpt6.com^
+||95m7senopw.com^
 ||95nnw4ut4jbf119f83.rest^
 ||95ppq87g.de^
 ||95tfxmtiijq5hh97ubrkbo4t7.cfd^
@@ -4477,6 +4478,7 @@
 ||9xob25oszs.com^
 ||9xu.com^
 ||9xxne23lm.com^
+||9xya5lr3o.com^
 ||9yad.com^
 ||9yspkomgq.com^
 ||9ywl0cwf7e37m5yi.tapin.gg^
@@ -35261,6 +35263,7 @@
 ||dallavel.com^
 ||dalleeclats.com^
 ||daloqvkiw.in^
+||dalrltdnc6.com^
 ||dalrmayksroqa.online^
 ||dalteenductus.cyou^
 ||dam.corel.com^
@@ -57113,6 +57116,7 @@
 ||hhtzqdpufbpnl.online^
 ||hhuaxquqbnpwd.online^
 ||hhuobnajd.com^
+||hhv2yvch1v.com^
 ||hhvhpxvuu.com^
 ||hhvip86.com^
 ||hhvip87.com^
@@ -58051,6 +58055,7 @@
 ||honeycomb.wps.cn^
 ||honeycomb.wpscdn.cn^
 ||honeycombastrayabound.com^
+||honeymoon25.com^
 ||honeymoondecidedlymanual.com^
 ||honeymoongaudyhereditary.com^
 ||honeyscene.com^
@@ -89340,6 +89345,7 @@
 ||oia.zhihu.com^
 ||oiat.dow.com^
 ||oiawfriejnfbv.site^
+||oibpawormg.com^
 ||oicfkmbppdusr.website^
 ||oicmda.ugyismegveszel.hu^
 ||oidgctozcfsrr.site^
@@ -91604,6 +91610,7 @@
 ||owovfdbpuymfa.online^
 ||owp-sg-prop.americanexpress.com^
 ||owp-tw.americanexpress.com^
+||owpey1jjvm.com^
 ||owpty9m68kunl.il8mxrlp2g39ry5fqjjrb3wc.cyou^
 ||owpush.rabbit.click^
 ||owpysc.lampenundleuchten.at^
