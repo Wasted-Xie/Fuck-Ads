@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-26 08:12:28
-! Block rules: 148583
+! Generated: 2026-12-26 15:02:06
+! Block rules: 148588
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104850
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5766
+!   - easylistchina [w=3] block 5771
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -2499,6 +2499,7 @@
 ||4eclient.com^
 ||4ef55c331f.6dca8ddc4d.com^
 ||4ef8c1bbed.223001ca2c.com^
+||4ejx0m68ka.com^
 ||4eyn3s9wj.com^
 ||4f1z98lfk.com^
 ||4f2sm1y1ss.com^
@@ -11819,6 +11820,7 @@
 ||afj.cc^
 ||afj0.com^
 ||afjihibzfmiqq.online^
+||afkfolvy.cn^
 ||afknfnosaxyps.website^
 ||afksesonhbwsv.online^
 ||afkwa.com^
@@ -85151,6 +85153,7 @@
 ||mzpsfiywbkijp.online^
 ||mzrawmzkdtbvd.online^
 ||mzsodbvjicria.site^
+||mzt92iv8dt.com^
 ||mztecqbedrxpi.site^
 ||mztkbkcrvlrwv.site^
 ||mztqcqhdbujiw.space^
@@ -137511,6 +137514,7 @@
 ||wcizvpsuxqznv.website^
 ||wcjendkjxhrja.site^
 ||wcjrxcrferwnf.site^
+||wckotr.com^
 ||wcl.shinhancard.com^
 ||wclpvybetahei.site^
 ||wcmcs.net^
@@ -143364,6 +143368,7 @@
 ||xnzmfrfoqihja.space^
 ||xo2ra1fu7.com^
 ||xo60kab7yv.com^
+||xoafgponwe.icu^
 ||xoalt.com^
 ||xoanonpacking.com^
 ||xoaveubcbdpld.com^
