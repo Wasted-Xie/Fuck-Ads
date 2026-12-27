@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-27 09:42:39
-! Block rules: 148594
+! Generated: 2026-12-27 16:45:22
+! Block rules: 148598
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104850
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5777
+!   - easylistchina [w=3] block 5781
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -84194,6 +84194,7 @@
 ||mspurksuduwog.online^
 ||msqivylzpgpzn.online^
 ||msr.p-antiaging.com^
+||msrg1wh3k.com^
 ||msrnwqmoqkzkn.online^
 ||msrvt.net^
 ||mssdk-bu.bytedance.com^
@@ -103388,6 +103389,7 @@
 ||rlzxejmnaxkht.website^
 ||rm.sina.com.cn^
 ||rm358.com^
+||rm6e90ktz.com^
 ||rmads.eu.msn.com^
 ||rmads.msn.com^
 ||rmajfshtdeoko.space^
@@ -133941,6 +133943,7 @@
 ||v120733.dpvps.com.au^
 ||v12group.com^
 ||v13-reading-ad.qznovelvod.com^
+||v15j7fju9.com^
 ||v16-ad.byteoversea.com^
 ||v16.56.com^
 ||v16m-default.akamaized.net.iberostar.com^
@@ -139978,6 +139981,7 @@
 ||wpymvtahjqlxv.site^
 ||wpyvue.idealwine.com^
 ||wq26xa0tr.com^
+||wq8rvjdy7.com^
 ||wqahdceczbxar.com^
 ||wqalnytxkurow.space^
 ||wqbeavbpztwsm.website^
