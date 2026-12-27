@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-27 02:42:27
-! Block rules: 165393
+! Generated: 2026-12-27 09:42:38
+! Block rules: 165396
 ! Whitelist rules: 400
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 104850 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5774 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5777 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -1327,6 +1327,7 @@
 ||1k454r76mqi5x3.s3.ap-south-1.amazonaws.com^
 ||1k5vz1ejbcx.staging.probemas.com^
 ||1kb5alcna8.com^
+||1kbo6pgdp.com^
 ||1kiaxb3kl.com^
 ||1kifhow92hozc7qwireue.cfd^
 ||1knhg4mmq.de^
@@ -106887,6 +106888,7 @@
 ||pop800.com^
 ||popads.media^
 ||popads.net^
+||popailhncb.icu^
 ||popander.com^
 ||popblockergold.com^
 ||popbounty.com^
@@ -144624,6 +144626,7 @@
 ||u660.theheraldreview.com^
 ||u67qpnaexu.com^
 ||u6ev4n.m43ly4u7yfq4yx1kg1tnf2.cfd^
+||u6gfrh3p5.com^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
