@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-28 01:27:17
-! Block rules: 148601
+! Generated: 2026-12-28 19:39:16
+! Block rules: 148607
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104850
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5784
+!   - easylistchina [w=3] block 5790
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -4453,6 +4453,7 @@
 ||9s4l9nik.de^
 ||9s6q.cn^
 ||9sgckbc7e.com^
+||9skt5zqres.com^
 ||9soefyenw.com^
 ||9swovqnp52.com^
 ||9t5.me^
@@ -32627,6 +32628,7 @@
 ||csnyoydcaayfs.site^
 ||csom844jkc.com^
 ||csotbarel.com^
+||csowgaef7f.com^
 ||csp-collector.appspot.com^
 ||csp-reporting.cloudflare.com^
 ||csp.godaddy.com^
@@ -55721,6 +55723,7 @@
 ||h27aq0mc6.com^
 ||h2bw8mf933ikjzquoruig.cfd^
 ||h2m1op6zw.com^
+||h2qusyzac3.com^
 ||h2rxtb2c7g5t66k.cfd^
 ||h2sry.site^
 ||h2tcbox.baidu.com^
@@ -57933,6 +57936,7 @@
 ||hoebultow.cfd^
 ||hoeg5rfqxvwlphpo95hh64k53.cfd^
 ||hoeinstitutionbye.com^
+||hoeishbniy.icu^
 ||hoerenjs.b-cdn.net^
 ||hoernaegait.qpon^
 ||hoeshinkc.com^
@@ -74435,6 +74439,7 @@
 ||lphdoggqkmwvd.site^
 ||lphzghnxjvujh.online^
 ||lpiclzjsiwsaw.online^
+||lpiiqi.cn^
 ||lpipua.kcar.com^
 ||lpjnugxqeofzm.site^
 ||lpjxlnldaryvk.online^
@@ -88068,6 +88073,7 @@
 ||nvxntvdttjbrg.site^
 ||nvxxspkywoqig.space^
 ||nw-rail-03.com^
+||nw5di44rrt.com^
 ||nw6qe1o79p94fjr7jc.cfd^
 ||nwafilfwaas.in^
 ||nwajdf.zakzak.co.jp^
