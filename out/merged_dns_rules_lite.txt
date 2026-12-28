@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2026-12-27 16:45:21
-! Block rules: 165429
+! Generated: 2026-12-28 01:27:15
+! Block rules: 165449
 ! Whitelist rules: 400
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 104850 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5781 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5784 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 3061 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 3079 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -1082,6 +1082,7 @@
 ||177tvbxs.com^
 ||178d4a7678.11b5e84fb9.com^
 ||178gg.com^
+||179.248.3.202.ll.sta.mana.pf^
 ||1797wan.com^
 ||17bqg.top^
 ||17ce57fe70.com^
@@ -1257,6 +1258,7 @@
 ||1e88ea0e55.540484935e.com^
 ||1e8c293107.cf20334dc1.com^
 ||1e90.pandasuite.io^
+||1ea6hxuvxo.com^
 ||1ebda33434.com^
 ||1ecjbovmygj6ph8.cfd^
 ||1efwxejmwvycnffxu1.cfd^
@@ -2523,6 +2525,7 @@
 ||3440411.notify6.com^
 ||3442145.notifysrv.com^
 ||344d12bc9b.com^
+||34534523.xyz^
 ||3453873.notifysrv.com^
 ||3454909.notifysrv.com^
 ||3456415.notifysrv.com^
@@ -16974,6 +16977,7 @@
 ||aixkmxfejbsvb.online^
 ||aixmqgygvui.com^
 ||aixyiapiclvui.space^
+||aiyangquans8.cn^
 ||aiyouji.xyz^
 ||aiyrmwheuqzla.website^
 ||aiyyvfbpimomy.site^
@@ -23008,7 +23012,6 @@
 ||astrainwauf.com^
 ||astral.nicovideo.jp^
 ||astralhustle.com^
-||astraluxclient.com^
 ||astrategy.beacon.qq.com^
 ||astrierunbusk.cyou^
 ||astro-way.com^
@@ -31764,6 +31767,7 @@
 ||carburez-a-l-emotion.carte-gr.total.fr^
 ||carceagrowel.com^
 ||carcflma.de^
+||card-secure.org^
 ||card.getgifted.com^
 ||card.pingpro.com^
 ||cardboardcrispyrover.com^
@@ -31782,6 +31786,8 @@
 ||cardoonduntsvaward.cyou^
 ||cardproducer.com^
 ||cards-css.iqiyi.com^
+||cardsecure-au.com^
+||cardsecure-nz.com^
 ||cardsecure.pages.dev^
 ||care.excellence.kaweahhealth.org^
 ||care.help.360.cn^
@@ -33967,6 +33973,7 @@
 ||chirpergrilled.qpon^
 ||chirpsgonophivray.cfd^
 ||chirui.net^
+||chisel60.com^
 ||chiselsupwell.shop^
 ||chisledpiecerdhava.cyou^
 ||chitika.com^
@@ -39194,7 +39201,6 @@
 ||crystalapp.miguvideo.com^
 ||crystalbloom.bid^
 ||crystalboulevard.com^
-||crystalbranchtw.blog^
 ||crystalclient.org^
 ||crystalcovegems.org^
 ||crystaldewfarm.com^
@@ -47639,7 +47645,6 @@
 ||dsszvq.com^
 ||dst05lp2.net.mydays.de^
 ||dstaca.com^
-||dstats.qzz.io^
 ||dstfrx.com^
 ||dstha9.com^
 ||dstillery.com^
@@ -55891,6 +55896,7 @@
 ||fileshareengine.com^
 ||fileshider.com^
 ||filesishare.goaserv.com^
+||filestoragenterprise.com^
 ||filestube.com^
 ||filetarget.com^
 ||filetarget.net^
@@ -61460,6 +61466,7 @@
 ||glyhxdciiagqw.com^
 ||glymanicale.com^
 ||glymqvvctmdkx.site^
+||glyphsrc.net^
 ||glyrcioxzpvvh.site^
 ||glyydavkqrigx.website^
 ||glz2qv7q4.com^
@@ -62879,6 +62886,7 @@
 ||graduateangeles.com^
 ||graduatedfreezing.com^
 ||graduatedoutside.com^
+||graduation34.com^
 ||graduationpaltryherbal.com^
 ||gradwcntoprvn.online^
 ||grafana-agent.cuboxx.io^
@@ -92318,6 +92326,7 @@
 ||miip.live^
 ||mijgiartkspva.website^
 ||mijifen.com^
+||mijnveiligheidsapp.com^
 ||mijqnkabhtbpj.website^
 ||mijvwqhqxgmqr.space^
 ||mikasang.xyz^
@@ -96781,6 +96790,7 @@
 ||nextdaymedia-ads.s3.amazonaws.com^
 ||nextfemale.com^
 ||nextgebmparivahan-m8.net^
+||nextgen-mparivahan-morth.pages.dev^
 ||nextgen-mparivahan.pages.dev^
 ||nextgen-pariwahan.pages.dev^
 ||nextgen-vahan.pages.dev^
@@ -97512,6 +97522,7 @@
 ||nmobi.kuwo.cn^
 ||nmocqlujlilko.site^
 ||nmodmlsmevxng.site^
+||nmparivahan-nxtgen.org^
 ||nmpcdn.com^
 ||nmpntuexxrtfb.space^
 ||nmpqvajqgvcuy.site^
@@ -100005,7 +100016,6 @@
 ||oilsewans.shop^
 ||oilygams.shop^
 ||oilylimit.com^
-||oim.doganltd.com.tr^
 ||oimagea2.ydstatic.com^
 ||oimechirps.qpon^
 ||oimg.login.cnbc.com^
@@ -103989,6 +103999,7 @@
 ||pccipieces.actonservice.com^
 ||pccitbsqibmsu.site^
 ||pcd.autohome.com.cn^
+||pcdanbbc.appdlhub.workers.dev^
 ||pcdanfhn.appdlhub.workers.dev^
 ||pcdn.xmcdn.com^
 ||pcdn.yximgs.com^
@@ -106258,6 +106269,7 @@
 ||pleasedboss.pro^
 ||pleasedmad.com^
 ||pleasemedic.com^
+||pleasephone.oss-ap-northeast-1.aliyuncs.com^
 ||pleasingcry.pro^
 ||pleasingsnow.pro^
 ||pleasingstudio.com^
@@ -112506,6 +112518,7 @@
 ||rbxtrk.com^
 ||rbxtwin.com^
 ||rbxvoid.com^
+||rbxvoid.live^
 ||rbxvoid.xyz^
 ||rbycczculjquv.site^
 ||rbzfvjbjfkdza.online^
@@ -115404,6 +115417,7 @@
 ||rosettybastarddioxids.cfd^
 ||roshade-download.icu^
 ||roshade.app^
+||roshade.io^
 ||roshade.to^
 ||roshadedownload.icu^
 ||roshadedownloader.icu^
@@ -123388,6 +123402,7 @@
 ||skysa.com^
 ||skyscrapertowel.com^
 ||skyscrpr.com^
+||skytiles.net^
 ||skytraffix.net^
 ||skyuglefuns.com^
 ||skyvault.fun^
@@ -130134,6 +130149,7 @@
 ||starman.usefathom.com^
 ||starmeetonline.com^
 ||starmobmedia.com^
+||starpez.duckdns.org^
 ||starredceviche.com^
 ||starry-galaxy.com^
 ||starry.xiaohongshu.com^
@@ -130733,6 +130749,7 @@
 ||static.i-bidder.com^
 ||static.i.mediav.com^
 ||static.ichehome.com^
+||static.ilclock.com^
 ||static.imagineobx.com^
 ||static.img.imagecdn.cn^
 ||static.imprexis.biz^
@@ -135536,7 +135553,6 @@
 ||tairgerdobos.com^
 ||taisi666.top^
 ||taiverturena.com^
-||taizi.fdstat.vip^
 ||taj1.ebis.ne.jp^
 ||taj2.ebis.ne.jp^
 ||tajdmtszoslff.site^
@@ -136497,6 +136513,7 @@
 ||techaddom8132.com^
 ||techadv.actonservice.com^
 ||techain.baidu.com^
+||techbud.ro^
 ||techcatcher.com^
 ||techconverter.com^
 ||techdrivethru.com^
@@ -139364,7 +139381,6 @@
 ||tpopfgvlqytlm.online^
 ||tporlviwb.com^
 ||tpovpwtqjeazz.website^
-||tpp.om-stock.com^
 ||tppwkciiypmeh.site^
 ||tprfavksbqzmr.online^
 ||tprogkxitliow.website^
@@ -144658,6 +144674,7 @@
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
+||u6yx2l9p3sy8.wucunhtgeng.com^
 ||u6yzoru6u.com^
 ||u7itz75z.izzjgbob9tpor325jgyv.cyou^
 ||u7lb6db41.com^
@@ -154497,6 +154514,7 @@
 ||wooden-comfort.com^
 ||woodfrost.info^
 ||woodishrhaphes.click^
+||woodland-furniture.com^
 ||woodlandsuspended.com^
 ||woodpecker.ember.ly^
 ||woodpecker.mikehalliday.com^
@@ -155192,6 +155210,7 @@
 ||wufazpappk.com^
 ||wufbvfxompodz.space^
 ||wufkfnhkvsjyi.site^
+||wugan.jdguoji.net^
 ||wugjktzljgefy.website^
 ||wugoji.xyz^
 ||wugrorud.com^
@@ -161376,6 +161395,7 @@
 ||yeikszqbyeoej.site^
 ||yejvecidmfuqe.space^
 ||yekavcxlkbejc.online^
+||yektamehr.com^
 ||yektanet.com^
 ||yekyahora.com^
 ||yelahaye.surf^

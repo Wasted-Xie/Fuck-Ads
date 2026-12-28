@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-27 16:45:22
-! Block rules: 148598
+! Generated: 2026-12-28 01:27:17
+! Block rules: 148601
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 104850
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5781
+!   - easylistchina [w=3] block 5784
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -1134,6 +1134,7 @@
 ||1e3ddf28e0.com^
 ||1e8c293107.cf20334dc1.com^
 ||1e90.pandasuite.io^
+||1ea6hxuvxo.com^
 ||1ebda33434.com^
 ||1ecjbovmygj6ph8.cfd^
 ||1efwxejmwvycnffxu1.cfd^
@@ -12523,6 +12524,7 @@
 ||aixkmxfejbsvb.online^
 ||aixmqgygvui.com^
 ||aixyiapiclvui.space^
+||aiyangquans8.cn^
 ||aiyouji.xyz^
 ||aiyrmwheuqzla.website^
 ||aiyyvfbpimomy.site^
@@ -54439,6 +54441,7 @@
 ||graduateangeles.com^
 ||graduatedfreezing.com^
 ||graduatedoutside.com^
+||graduation34.com^
 ||graduationpaltryherbal.com^
 ||gradwcntoprvn.online^
 ||grafana-agent.cuboxx.io^
