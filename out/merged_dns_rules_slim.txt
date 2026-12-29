@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-29 10:18:36
-! Block rules: 149704
+! Generated: 2026-12-29 18:11:51
+! Block rules: 149709
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,11 +12,11 @@
 !   - anti-ad [w=5] block 106653
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5802
+!   - easylistchina [w=3] block 5806
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
-!   - xinggsf-rule [w=2] block 92
+!   - xinggsf-rule [w=2] block 93
 !   - xinggsf-mv [w=2] block 27
 !   - 1024_hosts [w=1] block 3240
 ! Excluded international sources:
@@ -22075,6 +22075,7 @@
 ||biqqavjzrmmkr.store^
 ||biqtlcqiutnjk.online^
 ||biqubao.com^
+||biquge7.top^
 ||biqytuzhmxprl.website^
 ||birbmcmp.icu^
 ||bircherlycium.click^
@@ -50425,6 +50426,7 @@
 ||fsosaocjrfcql.site^
 ||fspark-ap.com^
 ||fspcixhvcmsrd.website^
+||fspglsm.com^
 ||fsqgocmhgaikr.site^
 ||fsqhqgskfadly.site^
 ||fsqmmzzeimsgi.online^
@@ -58115,6 +58117,7 @@
 ||hly.com^
 ||hlygsp.modivo.ro^
 ||hlzad.com^
+||hlzmour.com^
 ||hlzz3qt35ko683.rest^
 ||hlzzjtdghrvak.online^
 ||hm.baidu.cn^
@@ -60795,6 +60798,7 @@
 ||ikiif.com^
 ||ikikigxywqcrf.site^
 ||ikkakvnicwguw.store^
+||ikldjra.com^
 ||iklparx8i.com^
 ||ikluiuqwbajcv.website^
 ||ikmkwdeciaszs.website^
@@ -89065,6 +89069,7 @@
 ||o7hjuft89e7oruy844lxuxo.48gl5yf2jroz5lb65.cyou^
 ||o8.hyatt.com^
 ||o8agbq0qwm.com^
+||o8aztu8uc.com^
 ||o8qqf5yyllggpjhifre.rest^
 ||o8u3n4q7fe.com^
 ||o911o.com^
