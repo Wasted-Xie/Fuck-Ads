@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-29 02:43:24
-! Block rules: 149698
+! Generated: 2026-12-29 10:18:36
+! Block rules: 149704
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 106653
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5796
+!   - easylistchina [w=3] block 5802
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -273,6 +273,7 @@
 ||0etmx4b4o.com^
 ||0f857e584a.com^
 ||0f85bcb09c.97f477047f.com^
+||0f8zvjr1i.com^
 ||0fa43ea1de.com^
 ||0fa6d5f434.com^
 ||0fae9be8f1.com^
@@ -3725,6 +3726,7 @@
 ||7tbs5iz3q6.com^
 ||7tm.nuibkb6t38m1k5.cyou^
 ||7tshsz6k1.com^
+||7tze4m2zx.com^
 ||7u56ymmz9f6imft6jnhf5w.rest^
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
@@ -6810,6 +6812,7 @@
 ||ab.fanatical.com^
 ||ab.fapnado.xxx^
 ||ab.gaoguang.com^
+||ab.hc23.com^
 ||ab.lesbianbliss.com^
 ||ab.oney.es^
 ||ab.pchat.com^
@@ -85809,6 +85812,7 @@
 ||n2.clips4sale.com^
 ||n2.zuoyebang.cc^
 ||n2050.com^
+||n205l0wlt.com^
 ||n2725f1oq.8u2vt9i5zijbup4qq7ccy3.cyou^
 ||n2bqyqg5u3.com^
 ||n2d79v41a3.com^
@@ -134879,6 +134883,7 @@
 ||v120733.dpvps.com.au^
 ||v12group.com^
 ||v13-reading-ad.qznovelvod.com^
+||v13hm902a.com^
 ||v15j7fju9.com^
 ||v16-ad.byteoversea.com^
 ||v16.56.com^
@@ -135886,6 +135891,7 @@
 ||vhmengine.com^
 ||vhmewg.edreams.fr^
 ||vhmjci.edreams.co.uk^
+||vhmrgc9ve.com^
 ||vhnhtrsswypzj.site^
 ||vhnmfrkruzdqg.space^
 ||vhnuaatydmqeg.site^
