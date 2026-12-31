@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2026-12-30 19:47:56
-! Block rules: 149718
+! Generated: 2026-12-31 00:47:12
+! Block rules: 149722
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 106653
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5815
+!   - easylistchina [w=3] block 5819
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -38370,6 +38370,7 @@
 ||directlysmother.com^
 ||directnavbt.com^
 ||directone.xyz^
+||directory88.com^
 ||directorydessert.com^
 ||directorym.com^
 ||directprimal.com^
@@ -82491,6 +82492,7 @@
 ||mg09.zhaopin.com^
 ||mg0pfou5o.com^
 ||mg2connext.com^
+||mg2pevzr4.com^
 ||mg4376.cc^
 ||mg58.com^
 ||mgage.com^
@@ -142362,6 +142364,7 @@
 ||x9.shinobi.jp^
 ||x94pjnejo.com^
 ||x9cyu364.xyz^
+||x9flmz1gp.com^
 ||x9flqeptn.com^
 ||x9lxz5bz.i9czfiyk9rrylbw48l.cyou^
 ||x9mig9p2t.1xjqnc1qtn2ct1ghh.cyou^
@@ -143201,6 +143204,7 @@
 ||xkcsdxyexvzgj.site^
 ||xkdcvahtww.com^
 ||xkddvf.gigantti.fi^
+||xkfrhal.com^
 ||xkfygwyqbecbr.online^
 ||xkgjebxajbgom.online^
 ||xkgtxj.edomator.pl^
