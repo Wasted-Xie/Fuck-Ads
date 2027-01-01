@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2027-01-01 09:59:02
-! Block rules: 150674
+! Generated: 2027-01-01 17:58:29
+! Block rules: 150678
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 108070
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5833
+!   - easylistchina [w=3] block 5837
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -2898,6 +2898,7 @@
 ||5dhnv8.ru^
 ||5dycay3rr.com^
 ||5e00.pandasuite.io^
+||5e0styd60.com^
 ||5e1jng5u4lfi5i9qqi.rest^
 ||5e2hf0q3a.com^
 ||5e56217cd5.396d8aaa17.com^
@@ -65351,6 +65352,7 @@
 ||j7b5e91q85i2kw7lcpjxxeoeio756.cfd^
 ||j7kuo30qtn.com^
 ||j7kv55pr70.com^
+||j7yfj0pn6.com^
 ||j83ad.speedrun.com^
 ||j85izots6.com^
 ||j8inn1zektoe.com^
@@ -66466,6 +66468,7 @@
 ||jknkhhrjglcsh.site^
 ||jknrwe.cn^
 ||jknvpcojupygi.space^
+||jko6qst83.com^
 ||jkocuhxama.in^
 ||jkodbweyhuhis.online^
 ||jkpbx8fq49iwiue56gbw4h3vtyel2.cfd^
@@ -93377,6 +93380,7 @@
 ||p7tycr5jcw42r2pflvo7.cfd^
 ||p7w3bmhmns.com^
 ||p8.tribution.mobi^
+||p86ynzme7.com^
 ||p8q4zf3r59nnbpz5vp2f2.cfd^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^

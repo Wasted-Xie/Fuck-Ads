@@ -2,14 +2,14 @@
 ! Title: Merged DNS blocklist - LITE (China-focused)
 ! Description: 面向极低配置软路由的精简规则，优先保留国内域名拦截；
 !              已排除翻墙类内容，白名单与全量版 merged_dns_rules.txt 保持一致
-! Generated: 2027-01-01 09:59:01
-! Block rules: 167533
+! Generated: 2027-01-01 17:58:28
+! Block rules: 167534
 ! Whitelist rules: 400
 ! Sources (China-focused only):
 !   - adblockdnslite: 217 Lite（仅国内域名） (block 8480 / white 16, priority 1)
 !   - anti-ad: anti-AD（国内优质） (block 108070 / white 49, priority 2)
 !   - adgk: ADgk（国内） (block 3209 / white 29, priority 2)
-!   - easylistchina: EasyList China (block 5833 / white 11, priority 2)
+!   - easylistchina: EasyList China (block 5837 / white 11, priority 2)
 !   - yhosts: yhosts（国内站点） (block 6419 / white 0, priority 2)
 !   - ad-wars: 大圣净化（国内视频） (block 1645 / white 0, priority 2)
 !   - cjx-annoyance: CJX's Annoyance (block 159 / white 0, priority 3)
@@ -17,7 +17,7 @@
 !   - xinggsf-mv: 乘风视频规则 (block 27 / white 0, priority 3)
 !   - goodbyeads_dns: GOODBYEADS（国内项目） (block 121721 / white 0, priority 3)
 !   - 1024_hosts: 1024_hosts（成人/赌博站点） (block 3240 / white 0, priority 4)
-!   - filter_11: URLHaus（恶意网站/钓鱼） (block 3184 / white 0, priority 5)
+!   - filter_11: URLHaus（恶意网站/钓鱼） (block 3176 / white 0, priority 5)
 !
 ||*-analytics*.huami.com^
 ||*.biz5.sandai.net^
@@ -277,6 +277,7 @@
 ||0bfn6.redirectvoluum.com^
 ||0bhl1k9hi.com^
 ||0c2bddd1f6.com^
+||0c341048.lazyrabbit.pages.dev^
 ||0c35bb1b81.030363cc95.com^
 ||0c3ff350ec.com^
 ||0c43ec936e.d1e223a9f2.com^
@@ -386,6 +387,7 @@
 ||0water.tattoo^
 ||0wk6gdkg8r.com^
 ||0wpfe0duo.com^
+||0wvgrcrsf82k.youranjushgds.com^
 ||0x01n2ptpuz3.com^
 ||0x2jt61f3l.com^
 ||0x5.me^
@@ -4110,6 +4112,7 @@
 ||5dhnv8.ru^
 ||5dycay3rr.com^
 ||5e00.pandasuite.io^
+||5e0styd60.com^
 ||5e1jng5u4lfi5i9qqi.rest^
 ||5e2hf0q3a.com^
 ||5e56217cd5.396d8aaa17.com^
@@ -4496,7 +4499,6 @@
 ||6aec26cade.917d078238.com^
 ||6aerim5udv.com^
 ||6af3227a926b60443dfa4412.imgix.net^
-||6ak-tehnik.si^
 ||6angebot.ch^
 ||6aontlsdf.com^
 ||6aoodbdx94.com^
@@ -5995,6 +5997,7 @@
 ||9wushuo.com^
 ||9ww.h5xz4c5mj2f833n448nebgoq531jwb.cyou^
 ||9xeqynu3gt7c.com^
+||9xmf8sx4gd8rpmz7.s3.ap-south-1.amazonaws.com^
 ||9xnmcpxyznhmtp81x4kw514il4cc6zvty.cfd^
 ||9xob25oszs.com^
 ||9xpkghf.8vu8uth3yp3r545ki1q7g1ytuq2.cfd^
@@ -6564,6 +6567,7 @@
 ||a065b8f217.com^
 ||a07ccac956.com^
 ||a09861247b.com^
+||a09ledwlo361f4wh.s3.ap-south-1.amazonaws.com^
 ||a0b11.com^
 ||a0c.cn^
 ||a0c00.com^
@@ -23682,7 +23686,6 @@
 ||autobild.adsame.com^
 ||autoconfig.directory.notifysrv.com^
 ||autoeffort.com^
-||autoflotte-vergabe.de^
 ||autographmarquisbuffet.com^
 ||autohaus-bender.de^
 ||autohaus-neumann24.de^
@@ -24052,6 +24055,7 @@
 ||aws-br-pic.kwai.net.iberostar.com^
 ||aws-edge-10273753.io^
 ||aws-itcloud.net^
+||aws-v2-cdn.token.im^
 ||aws.dsp.madserving.com^
 ||aws.userlogsanalytics.com^
 ||awsexam.quantresear.ch^
@@ -24854,7 +24858,6 @@
 ||ba6174e1cd.com^
 ||ba69a24a2a.com^
 ||baahnj.bezokularow.pl^
-||baainbw-vergabe.de^
 ||baalistlipemiastoled.qpon^
 ||baarspo.ru^
 ||baauefhlsruga.online^
@@ -31191,6 +31194,7 @@
 ||c1hit.zerkalo.io^
 ||c1qm3mg41.com^
 ||c1u.hir4povo2ez1miczl3plnrbef.cyou^
+||c2-stage0-counter.intkhabhaik.workers.dev^
 ||c2.0tx.bar^
 ||c2.58toto.net^
 ||c2.gdt.qq.com^
@@ -35808,7 +35812,6 @@
 ||clownfish.onvard.de^
 ||clownfish.philipkiely.com^
 ||clownfish.wrestlingiq.com^
-||clownguard.us^
 ||cloydultiembori.cyou^
 ||cloyerpapaw.click^
 ||clp-mms.cloudpro.co.uk^
@@ -39776,7 +39779,6 @@
 ||cts.tradepub.com^
 ||cts.vresp.com^
 ||ctsdwm.com^
-||ctsfactory.com^
 ||ctsunpcmtdozi.site^
 ||cttest.branch.rocks^
 ||cttnmjpplccxm.website^
@@ -42403,7 +42405,6 @@
 ||daliantong.com.cn^
 ||dallas-content.cresa.com^
 ||dallasnorth.place.go-static.info^
-||dallaswebserv.com^
 ||dallavel.com^
 ||dalleeclats.com^
 ||daloqvkiw.in^
@@ -50501,7 +50502,6 @@
 ||eduancm.com^
 ||eduavtmgjithj.website^
 ||edubhsffaoqcw.site^
-||educacom.com.br^
 ||education.bendigotafe.edu.au^
 ||education.brettdanko.com^
 ||education.eatoncambridge.com^
@@ -51349,7 +51349,6 @@
 ||ellkjurzvzfti.online^
 ||ellypsio.net.jumia.com.ng^
 ||elmasistatistik.com.tr^
-||elmejorlocal.com.co^
 ||elmerpmsd.com^
 ||elmierbevy.cyou^
 ||elmiestclamb.com^
@@ -52029,6 +52028,7 @@
 ||emltrk.com^
 ||emm.ca.puma.com^
 ||emm.us.puma.com^
+||emmacustomrifles.com^
 ||emmi-findet.de^
 ||emmiugyfelszolgalat.goaserv.com^
 ||emmmbed.com^
@@ -52108,7 +52108,6 @@
 ||emungemuzarab.qpon^
 ||emv3qtl986wv6q.cfd^
 ||emwksqauungjg.website^
-||emwqkekwqmekwq.work.gd^
 ||emxdgt.com^
 ||emxipsmjhingj.website^
 ||emxwfkzddyrbh.website^
@@ -54443,7 +54442,6 @@
 ||expilaclkdir.com^
 ||expiredtexaco.com^
 ||expirevane.com^
-||expirience.icu^
 ||explatspurner.cyou^
 ||explodasclksec.com^
 ||explodclikmn.com^
@@ -54995,7 +54993,6 @@
 ||fabwefnidsxul.site^
 ||fac.fanucamerica.com^
 ||fac2.oadz.com^
-||facai.makaaop.cc^
 ||face-push.com^
 ||face2.ishoppingapp.com^
 ||facebook-ads.hara.vn^
@@ -55082,7 +55079,6 @@
 ||fahrenheitshippingquandary.com^
 ||fahrenheittoneclaim.com^
 ||fahrschule.goasrv.com^
-||fahrzeugvergabe.de^
 ||faibl.org^
 ||faigltfjxzqog.online^
 ||faiirylove.net^
@@ -55707,7 +55703,6 @@
 ||fdseb8s0y.com^
 ||fdsg4234.goasrv.com^
 ||fdsq.vb4rvq.cn^
-||fdstat.vip^
 ||fdsur.com^
 ||fdsz.n27lw.cn^
 ||fdt.kraken.com^
@@ -56386,6 +56381,7 @@
 ||file.ipinyou.com.cn^
 ||file.iporngay.com^
 ||file.ppbk9.com^
+||file.uhsea.com^
 ||file3size.com^
 ||file47.goaserv.com^
 ||filegoat.s3.de.io.cloud.ovh.net^
@@ -60352,6 +60348,7 @@
 ||gchqofbpwsvhz.website^
 ||gcion.com^
 ||gcjg3ry7m.com^
+||gcjlx.tronim.vip^
 ||gclusruywbyap.online^
 ||gcm.lhhxlj.com^
 ||gcmjujmizyphz.space^
@@ -69414,7 +69411,6 @@
 ||ico.58pic.com^
 ||icoffeecloud.com^
 ||icoktb.onygo.com^
-||icomsa.com.mx^
 ||icon.cnmo.com^
 ||icon.cnzz.com^
 ||icon.eu.afmndx.com^
@@ -70218,7 +70214,6 @@
 ||ilolvlalbyqfm.space^
 ||ilonte.xyz^
 ||iloptrex.com^
-||iloveanal.work.gd^
 ||ilovecheating.com^
 ||ilovego.org^
 ||ilovemobi.com^
@@ -72968,7 +72963,6 @@
 ||intelledox.actonservice.com^
 ||intelli-direct.com^
 ||intelli-shop.actonservice.com^
-||intelli-sys.co.zw^
 ||intelliad.de^
 ||intelliads.com^
 ||intellibanners.com^
@@ -74517,6 +74511,7 @@
 ||j7kuo30qtn.com^
 ||j7kv55pr70.com^
 ||j7tracker.gb.net^
+||j7yfj0pn6.com^
 ||j83ad.speedrun.com^
 ||j85izots6.com^
 ||j8inn1zektoe.com^
@@ -75685,6 +75680,7 @@
 ||jknkhhrjglcsh.site^
 ||jknrwe.cn^
 ||jknvpcojupygi.space^
+||jko6qst83.com^
 ||jkocuhxama.in^
 ||jkodbweyhuhis.online^
 ||jkpbx8fq49iwiue56gbw4h3vtyel2.cfd^
@@ -75928,6 +75924,7 @@
 ||joc9wbe7btizk2gepcjv.cfd^
 ||jockerspraich.com^
 ||jockosigh.com^
+||jocmi.tronim.vip^
 ||jocularbuy.cyou^
 ||joda.corriereadriatico.it^
 ||joda.ilgazzettino.it^
@@ -80361,7 +80358,6 @@
 ||lagzrikroxbac.online^
 ||lah37iglmp09sovg.s3.ap-south-1.amazonaws.com^
 ||lahoregabbled.cfd^
-||lahoreshoes.com^
 ||lahsxicxicuvp.store^
 ||lahtavpk.in^
 ||lahwsusoarmbk.site^
@@ -83727,6 +83723,7 @@
 ||loanersblusher.click^
 ||loanersethenesvelumen.cyou^
 ||loaninlams.click^
+||loanoffer.co.in^
 ||loans.rategenius.com^
 ||loansales.cbre.com^
 ||loathesparkledisperse.com^
@@ -90919,6 +90916,7 @@
 ||mediaxchange.co^
 ||mediaz.asia^
 ||mediaz.vn^
+||medica-me.com^
 ||medical-aid.net^
 ||medicalbeer.pro^
 ||medicalcandid.com^
@@ -92937,6 +92935,7 @@
 ||metrozubr.com^
 ||mettend-hamous.xyz^
 ||mettlesclyses.com^
+||meu-inss-4677.pages.dev^
 ||meuteuvre.cfd^
 ||meuxdcfzpyipb.space^
 ||mevents.trusteer.com^
@@ -93545,7 +93544,6 @@
 ||minionssuccor.com^
 ||minipage.2345.com^
 ||minippa.cn^
-||minishop.in^
 ||minishotx.top^
 ||minisite.letv.com^
 ||minisite.vidown.cn^
@@ -95425,6 +95423,7 @@
 ||mrsbengrfwhun.online^
 ||mrskincash.com^
 ||mrsqtkhcwwezw.online^
+||mrsweaterltd.com^
 ||mrtdjelutrffv.space^
 ||mrtnsvr.com^
 ||mrufifvitzuf.in^
@@ -95601,6 +95600,7 @@
 ||mssp.baidu.com^
 ||msspjh.emarbox.com^
 ||msspsvr.emarbox.com^
+||mssqlok.load230713.ru^
 ||mssuzyhqlqjwj.site^
 ||mstat.acestream.net^
 ||mstat.mos.ru^
@@ -98945,7 +98945,6 @@
 ||nordics.atradius.com^
 ||nordics.sharpmarketing.eu^
 ||nordicsbtaenrolment.americanexpress.co.uk^
-||nordmann-automobilgruppe.de^
 ||nordpane.xyz^
 ||norelinwins.cfd^
 ||noretia.com^
@@ -103032,7 +103031,6 @@
 ||oss.weread.qq.com^
 ||ossgogoaton.com^
 ||osshydreigonan.com^
-||osskksuxcb.com^
 ||ossoqzkvyjrst.site^
 ||osspalkiaom.com^
 ||osstneludrsho.space^
@@ -104208,6 +104206,7 @@
 ||p7w3bmhmns.com^
 ||p8.95558000.com^
 ||p8.tribution.mobi^
+||p86ynzme7.com^
 ||p8q4zf3r59nnbpz5vp2f2.cfd^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
@@ -106328,7 +106327,6 @@
 ||physicallysuddenassail.com^
 ||physicalrole.com^
 ||physiciancowardly.com^
-||physicsbyfiziks.org^
 ||physicsdiswontkeepers.cfd^
 ||physicspresume.com^
 ||physicstees.com^
@@ -107920,6 +107918,7 @@
 ||pntra.com^
 ||pntrac.com^
 ||pntrs.com^
+||pnuco.tronim.vip^
 ||pnuhondppw.com^
 ||pnuufbbwdiody.site^
 ||pnvgvddcxpczr.space^
@@ -108407,6 +108406,7 @@
 ||portshighest.shop^
 ||portslocked.com^
 ||pos.baidu.com^
+||pos.nittosupport.ca^
 ||pos23t6jw.com^
 ||posablebrawlie.com^
 ||poseunprofessionalspecific.com^
@@ -117185,6 +117185,7 @@
 ||rrjzyj.lepage.fr^
 ||rrkvgegrywbkf.site^
 ||rrlpfsdammzii.site^
+||rrmeoptv92a6.s3.ap-south-1.amazonaws.com^
 ||rrmlejjwebmv.top^
 ||rrmxobbousdsf.online^
 ||rrnkmzaflln.com^
@@ -119940,7 +119941,6 @@
 ||sagcoreedge.com^
 ||sageanalyst.net^
 ||sagemosaicart.com^
-||sagescasebytes.com^
 ||sageststolas.qpon^
 ||sagetrack.net^
 ||sagetrc.com^
@@ -120589,6 +120589,7 @@
 ||sausagefaithfemales.com^
 ||sauteglycideenvenom.cfd^
 ||sauterelais.cyou^
+||sav4n1o8335yv.s3.ap-south-1.amazonaws.com^
 ||savageavowmidland.com^
 ||savamea.org^
 ||save-roshade.lol^
@@ -129658,6 +129659,7 @@
 ||sov.stream^
 ||sovbqlhzoajtw.site^
 ||sovereignlooarm.com^
+||sovhlw.tronim.vip^
 ||sovietcontaminate.com^
 ||sovietgolds.cyou^
 ||sovietsite.com^
@@ -138179,7 +138181,6 @@
 ||techaddom8132.com^
 ||techadv.actonservice.com^
 ||techain.baidu.com^
-||techbud.ro^
 ||techcatcher.com^
 ||techconverter.com^
 ||techdrivethru.com^
@@ -145129,7 +145130,6 @@
 ||trustyfine.com^
 ||trustyfruit.com^
 ||trustzonevpn.info^
-||truswallet.foundation^
 ||trutheyesstab.com^
 ||truthful-game.com^
 ||truthful-kiss.pro^
@@ -146330,6 +146330,7 @@
 ||u066.ocregister.com^
 ||u082.wapt.com^
 ||u0crsrah75fy.camberlion.com^
+||u0g26i9j0bta8kg5.s3.ap-south-1.amazonaws.com^
 ||u0h2psmoz.com^
 ||u1.2048sj.com^
 ||u1.i9qhu26p57h35ziegw74mg1b.cyou^
@@ -156921,6 +156922,7 @@
 ||wsbjknoa.com^
 ||wsd.guonongllc.com^
 ||wsdazglmaboql.store^
+||wsdku.tronim.vip^
 ||wsdpepznqkrzy.space^
 ||wsds.cn^
 ||wsezwshs.com^
@@ -157138,7 +157140,6 @@
 ||wulliequiapoclaxons.cyou^
 ||wumii.cn^
 ||wumii.com^
-||wuming0.tech^
 ||wumllfgjnzkqw.site^
 ||wumufama.com^
 ||wunbeigy.cyou^
