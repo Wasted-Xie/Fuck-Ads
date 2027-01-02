@@ -3,8 +3,8 @@
 ! Description: 面向 229MB 级内存软路由的极简规则集；仅使用国内规则源，
 !              已做父域无损收敛 + 白名单冲突消除 + 价值排序裁剪；
 !              与全量/lite 版共用同一份白名单
-! Generated: 2027-01-02 03:34:31
-! Block rules: 150974
+! Generated: 2027-01-02 11:00:17
+! Block rules: 150981
 ! Whitelist rules: 400
 ! Max limit: none (lossless dedup only)
 ! Sources (China only):
@@ -12,7 +12,7 @@
 !   - anti-ad [w=5] block 108368
 !   - yhosts [w=4] block 6419
 !   - adgk [w=3] block 3209
-!   - easylistchina [w=3] block 5844
+!   - easylistchina [w=3] block 5851
 !   - ad-wars [w=3] block 1645
 !   - goodbyeads_dns [w=3] block 121721
 !   - cjx-annoyance [w=2] block 159
@@ -966,6 +966,7 @@
 ||16m.cc^
 ||16mzw9gff.com^
 ||16pr72tb5.de^
+||16semiaoym.com^
 ||16xxq8lb4g.com^
 ||17.huanqiu.com^
 ||1717.1000uc.com^
@@ -2775,6 +2776,7 @@
 ||55eebe8585.com^
 ||55labs.com^
 ||55nw8b63i.com^
+||55rkctdqnl.com^
 ||55vt5u2bvojyryyc7mgkph.cfd^
 ||5603.net^
 ||562fe635d3.e5bbd2cdb0.com^
@@ -61254,6 +61256,7 @@
 ||ijwedylvbjgdx.space^
 ||ijysugjcq.com^
 ||ijyyunqcjscfa.website^
+||ik01duhp02.com^
 ||ik8f68pffhmbhxc89wg8z.cfd^
 ||ik928ikvz6841u.b9ff98gtizix1j31vjv7cv6f7.cyou^
 ||ikahnruntx.com^
@@ -107536,6 +107539,7 @@
 ||s615419487.sc.origins.en25.com^
 ||s6cfki4v4.com^
 ||s6ctxsmoaj.com^
+||s6jjsr6ou4.com^
 ||s6k.hypstock.info^
 ||s6ujh3ynv.com^
 ||s7227wuo.xyz^
@@ -132522,6 +132526,7 @@
 ||u1g98fo6b.com^
 ||u1n.top^
 ||u1n7qcy9tnkfc54jbww7.cfd^
+||u1s5lj1fj2.com^
 ||u1sdata.webullfintech.com^
 ||u1u738wyr5liojf.rest^
 ||u1x6vx7psj.com^
@@ -143225,6 +143230,7 @@
 ||wxfdmri.xyz^
 ||wxfxfvqqtudkf.online^
 ||wxggtg.dre8.com^
+||wxgjplyvmj.com^
 ||wxgmca.orthofeet.com^
 ||wxhawk.aoscdn.com^
 ||wxhbmaksealdf.online^
@@ -150966,6 +150972,7 @@
 ||zzqyxd.smartpozyczka.pl^
 ||zzrazrolqaqmo.top^
 ||zzrcz.com^
+||zzs0m102e2.com^
 ||zzsdtzb.com^
 ||zzsnwfzklzdzk.site^
 ||zzsqqx.shopjapan.co.jp^
